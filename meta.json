@@ -4,31 +4,31 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1795938124,
- "last_change": 1795853018,
- "last_result": "ok-no-change",
+ "last_run": 1796039547,
+ "last_change": 1796039547,
+ "last_result": "ok",
  "feed": {
-  "records": 18342,
-  "active": 3166,
-  "fetched_at": 1795938124,
+  "records": 18196,
+  "active": 3119,
+  "fetched_at": 1796039547,
   "attempts": 1
  },
  "counts": {
-  "active": 195,
-  "closed": 118,
+  "active": 193,
+  "closed": 121,
   "untracked": 0,
-  "groups": 168,
+  "groups": 166,
   "companies": 42,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 0,
+  "closed_this_run": 3,
   "untracked_this_run": 0
  },
  "rejects": {
   "category": 129,
   "phd": 157,
   "title": 14,
-  "region": 36,
+  "region": 35,
   "sponsorship": 0,
   "age": 136
  },
@@ -394,7 +394,7 @@
    "denied": 0
   },
   "google": {
-   "active": 2,
+   "active": 1,
    "all_time": 2,
    "names": [
     "Google"
@@ -566,7 +566,7 @@
    "denied": 0
   },
   "nvidia": {
-   "active": 4,
+   "active": 3,
    "all_time": 10,
    "names": [
     "NVIDIA"
@@ -623,7 +623,7 @@
   },
   "perplexity": {
    "active": 1,
-   "all_time": 3,
+   "all_time": 4,
    "names": [
     "Perplexity AI"
    ],
