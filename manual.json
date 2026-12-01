@@ -5293,5 +5293,21 @@
   "locations": [
    "San Francisco"
   ]
+ },
+ {
+  "id": "manual:tn7u6cpvia23gx",
+  "company": "Slash Financial",
+  "title": "Software Engineer, Product",
+  "url": "https://jobs.ashbyhq.com/slash-financial/4867bcc7-e437-40f5-ab33-3b75869cca52",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796144400,
+  "active": true,
+  "manual": true,
+  "added": 1796144400,
+  "locations": [
+   "San Francisco"
+  ]
  }
 ]
