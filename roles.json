@@ -47,6 +47,31 @@
   "reason": null
  },
  {
+  "id": "simplify:bd8218bc-d8fc-4228-9db2-0e017f743011",
+  "first_seen": 1796165428,
+  "company": "NVIDIA",
+  "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization",
+  "location": "Remote in USA, United States",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
+  "category": "ML",
+  "posted": "2026-11-30",
+  "date_posted": 1795996800,
+  "active": true,
+  "locations": [
+   "Remote in USA",
+   "United States"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "nvidia|deep learning software engineer new grad inference and model optimization",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:5a82b32e-ad48-4cee-9768-d32b98646db0",
   "first_seen": 1796039547,
   "company": "Perplexity AI",
@@ -257,30 +282,6 @@
   ],
   "sponsorship": "Other",
   "group": "amazon|software development engineer robotics",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:a1090125-5984-4a8a-9e90-a82f10f7491d",
-  "first_seen": 1795853018,
-  "company": "xAI",
-  "title": "AI Tutor – Chinese",
-  "location": "Remote in USA, Remote in UK, Remote in Australia",
-  "url": "https://job-boards.greenhouse.io/xai/jobs/5090180007",
-  "category": "ML",
-  "posted": "2026-11-11",
-  "date_posted": 1794440636,
-  "active": true,
-  "locations": [
-   "Remote in USA",
-   "Remote in UK",
-   "Remote in Australia",
-   "Remote in Canada"
-  ],
-  "region": "US",
-  "degrees": [],
-  "sponsorship": "Other",
-  "group": "xai|ai tutor chinese",
   "in_feed": true,
   "reason": null
  },
@@ -668,29 +669,6 @@
   "in_feed": true,
   "reason": null,
   "last_seen": 1794762949
- },
- {
-  "id": "simplify:45c3b7e6-ab17-438a-8639-6e361d0cb2bd",
-  "first_seen": 1794389731,
-  "company": "Shield AI",
-  "title": "Software Engineer 1 New Grad - Internal Tools",
-  "location": "Seattle, WA",
-  "url": "https://jobs.ashbyhq.com/shield/986a26e9-0597-4402-85ee-0f05a6012902/application?embed=true",
-  "category": "SWE",
-  "posted": "2026-11-07",
-  "date_posted": 1794009600,
-  "active": true,
-  "locations": [
-   "Seattle, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "shield ai|software engineer 1 new grad internal tools",
-  "in_feed": true,
-  "reason": null
  },
  {
   "id": "simplify:5b152919-6dd2-49e1-9338-9bec77d7fdd3",
@@ -2283,28 +2261,6 @@
   "reason": null
  },
  {
-  "id": "simplify:d4c19c36-ef9a-4709-85c2-e54045c626b7",
-  "first_seen": 1792475283,
-  "company": "Cerebras",
-  "title": "Software Engineer - Kernel Reliability",
-  "location": "Canada, United States",
-  "url": "https://jobs.ashbyhq.com/cerebras/8cb78937-ac30-4ab2-98d0-680228ea5e6f/application?embed=true",
-  "category": "SWE",
-  "posted": "2026-09-15",
-  "date_posted": 1789511063,
-  "active": true,
-  "locations": [
-   "Canada",
-   "United States"
-  ],
-  "region": "US",
-  "degrees": [],
-  "sponsorship": "Other",
-  "group": "cerebras|software engineer kernel reliability",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:82c69acd-73ca-4a6f-b334-fd16a295ccbf",
   "first_seen": 1792475283,
   "company": "Apple",
@@ -2440,31 +2396,6 @@
   ],
   "sponsorship": "Other",
   "group": "tesla|data statistician",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:7458ceb8-c0db-44e7-ae5e-41fb157b2104",
-  "first_seen": 1792475283,
-  "company": "Two Sigma",
-  "title": "Software Engineer",
-  "location": "Houston, TX",
-  "url": "https://twosigma.avature.net/careers/JobDetail/14018",
-  "category": "SWE",
-  "posted": "2026-09-08",
-  "date_posted": 1788906536,
-  "active": true,
-  "locations": [
-   "Houston, TX"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "group": "two sigma|software engineer",
   "in_feed": true,
   "reason": null
  },
@@ -2611,30 +2542,6 @@
   ],
   "sponsorship": "Other",
   "group": "applied intuition|forward deployed engineer new grad",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:551ab6e9-715d-4111-9de9-e888a5dd2718",
-  "first_seen": 1792475283,
-  "company": "Anduril",
-  "title": "Early Career Flight Software Engineer",
-  "location": "Costa Mesa, CA",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5228868007",
-  "category": "HW",
-  "posted": "2026-09-03",
-  "date_posted": 1788402460,
-  "active": true,
-  "locations": [
-   "Costa Mesa, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "anduril|early career flight software engineer",
   "in_feed": true,
   "reason": null
  },
@@ -4834,6 +4741,32 @@
   "last_seen": 1794987718
  },
  {
+  "id": "simplify:a1090125-5984-4a8a-9e90-a82f10f7491d",
+  "first_seen": 1795853018,
+  "company": "xAI",
+  "title": "AI Tutor – Chinese",
+  "location": "Remote in USA, Remote in UK, Remote in Australia",
+  "url": "https://job-boards.greenhouse.io/xai/jobs/5090180007",
+  "category": "ML",
+  "posted": "2026-11-11",
+  "date_posted": 1794440636,
+  "active": false,
+  "locations": [
+   "Remote in USA",
+   "Remote in UK",
+   "Remote in Australia",
+   "Remote in Canada"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "xai|ai tutor chinese",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796165428,
+  "last_seen": 1796165428
+ },
+ {
   "id": "simplify:f626c3a1-0755-4d04-aa67-00c39408902e",
   "first_seen": 1794444630,
   "company": "Shield AI",
@@ -5124,6 +5057,31 @@
   "reason": "closed",
   "closed_at": 1796039547,
   "last_seen": 1796039547
+ },
+ {
+  "id": "simplify:45c3b7e6-ab17-438a-8639-6e361d0cb2bd",
+  "first_seen": 1794389731,
+  "company": "Shield AI",
+  "title": "Software Engineer 1 New Grad - Internal Tools",
+  "location": "Seattle, WA",
+  "url": "https://jobs.ashbyhq.com/shield/986a26e9-0597-4402-85ee-0f05a6012902/application?embed=true",
+  "category": "SWE",
+  "posted": "2026-11-07",
+  "date_posted": 1794009600,
+  "active": false,
+  "locations": [
+   "Seattle, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "shield ai|software engineer 1 new grad internal tools",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796165428,
+  "last_seen": 1796165428
  },
  {
   "id": "simplify:ae0259f6-a081-4a42-8a14-c855b03e92f6",
@@ -7392,6 +7350,30 @@
   "last_seen": 1796092590
  },
  {
+  "id": "simplify:d4c19c36-ef9a-4709-85c2-e54045c626b7",
+  "first_seen": 1792475283,
+  "company": "Cerebras",
+  "title": "Software Engineer - Kernel Reliability",
+  "location": "Canada, United States",
+  "url": "https://jobs.ashbyhq.com/cerebras/8cb78937-ac30-4ab2-98d0-680228ea5e6f/application?embed=true",
+  "category": "SWE",
+  "posted": "2026-09-15",
+  "date_posted": 1789511063,
+  "active": false,
+  "locations": [
+   "Canada",
+   "United States"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "cerebras|software engineer kernel reliability",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796165428,
+  "last_seen": 1796165428
+ },
+ {
   "id": "simplify:b4e7a187-9537-4e72-8b27-c8d54faf0118",
   "first_seen": 1793948361,
   "company": "Microsoft",
@@ -7549,6 +7531,33 @@
   "last_seen": 1794283847
  },
  {
+  "id": "simplify:7458ceb8-c0db-44e7-ae5e-41fb157b2104",
+  "first_seen": 1792475283,
+  "company": "Two Sigma",
+  "title": "Software Engineer",
+  "location": "Houston, TX",
+  "url": "https://twosigma.avature.net/careers/JobDetail/14018",
+  "category": "SWE",
+  "posted": "2026-09-08",
+  "date_posted": 1788906536,
+  "active": false,
+  "locations": [
+   "Houston, TX"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "two sigma|software engineer",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796165428,
+  "last_seen": 1796165428
+ },
+ {
   "id": "simplify:03bcc190-297d-4f25-b85d-749b57da6016",
   "first_seen": 1792475283,
   "company": "Microsoft",
@@ -7574,6 +7583,32 @@
   "reason": "closed",
   "closed_at": 1792797232,
   "last_seen": 1792797232
+ },
+ {
+  "id": "simplify:551ab6e9-715d-4111-9de9-e888a5dd2718",
+  "first_seen": 1792475283,
+  "company": "Anduril",
+  "title": "Early Career Flight Software Engineer",
+  "location": "Costa Mesa, CA",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5228868007",
+  "category": "HW",
+  "posted": "2026-09-03",
+  "date_posted": 1788402460,
+  "active": false,
+  "locations": [
+   "Costa Mesa, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "anduril|early career flight software engineer",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796165428,
+  "last_seen": 1796165428
  },
  {
   "id": "simplify:2aaa1a15-920f-4253-b75b-54b3cb438dbe",
