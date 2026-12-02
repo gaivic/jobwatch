@@ -1,5 +1,76 @@
 [
  {
+  "id": "simplify:8e0d5348-1daa-4067-bb02-d5f4da33e06a",
+  "first_seen": 1796247814,
+  "company": "Microsoft",
+  "title": "Software Engineer",
+  "location": "Redmond, WA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+  "category": "SWE",
+  "posted": "2026-12-02",
+  "date_posted": 1796197963,
+  "active": true,
+  "locations": [
+   "Redmond, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:4c7913ef-eae2-41a0-99be-27f42e791a56",
+  "first_seen": 1796247814,
+  "company": "ByteDance",
+  "title": "Software Engineer Graduate - Infrastructure Distributed Storage",
+  "location": "San Jose, CA",
+  "url": "https://jobs.bytedance.com/en/position/7714132455716948277/detail",
+  "category": "SWE",
+  "posted": "2026-12-02",
+  "date_posted": 1796179016,
+  "active": true,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "bytedance|software engineer graduate infrastructure distributed storage",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:cff3ff4e-4715-480b-b754-520ffd3968d5",
+  "first_seen": 1796247814,
+  "company": "Amazon",
+  "title": "Member of Technical Staff - Frontier AI & Robotics",
+  "location": "United States",
+  "url": "https://amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far",
+  "category": "ML",
+  "posted": "2026-12-02",
+  "date_posted": 1796169856,
+  "active": true,
+  "locations": [
+   "United States"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "amazon|member of technical staff frontier ai robotics",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:f40b30d4-bec6-411a-88e9-7307cfbd07f8",
   "first_seen": 1796092590,
   "company": "Apple",
@@ -358,30 +429,6 @@
   ],
   "sponsorship": "Other",
   "group": "amazon|software development engineer early career amazon dedicated cloud",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:ca395a24-b9ab-4e88-8638-0a2610af77fe",
-  "first_seen": 1794444630,
-  "company": "Adobe",
-  "title": "Data Scientist New Grad",
-  "location": "San Jose, CA",
-  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Data-Scientist_R173462",
-  "category": "ML",
-  "posted": "2026-11-11",
-  "date_posted": 1794355200,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "adobe|data scientist new grad",
   "in_feed": true,
   "reason": null
  },
@@ -1300,32 +1347,6 @@
   ],
   "sponsorship": "Other",
   "group": "amazon|software development engineer 1 early career annapurna labs",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:beb3809f-7e70-4921-8048-c14921c4ba78",
-  "first_seen": 1792741312,
-  "company": "Amazon",
-  "title": "Software Development Engineer - Prime Video Personalization & Discovery",
-  "location": "Seattle, WA, NYC, Sunnyvale, CA",
-  "url": "https://amazon.jobs/en/jobs/10576161/software-dev-engineer-prime-video-personalization-discovery",
-  "category": "SWE",
-  "posted": "2026-10-23",
-  "date_posted": 1792720171,
-  "active": true,
-  "locations": [
-   "Seattle, WA",
-   "NYC",
-   "Sunnyvale, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "amazon|software development engineer prime video personalization discovery",
   "in_feed": true,
   "reason": null
  },
@@ -2331,6 +2352,31 @@
   "in_feed": true,
   "reason": null,
   "last_seen": 1792867862
+ },
+ {
+  "id": "simplify:b4e7a187-9537-4e72-8b27-c8d54faf0118",
+  "first_seen": 1793948361,
+  "company": "Microsoft",
+  "title": "Software Engineering - Commercial Engineering & AI - Ceai",
+  "location": "Redmond, WA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393556914839",
+  "category": "SWE",
+  "posted": "2026-09-14",
+  "date_posted": 1789425238,
+  "active": true,
+  "locations": [
+   "Redmond, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineering commercial engineering ai ceai",
+  "in_feed": true,
+  "reason": null,
+  "last_seen": 1794922665
  },
  {
   "id": "simplify:02ca659d-9ee1-4e08-a05b-2ddce897fa74",
@@ -4794,6 +4840,32 @@
   "last_seen": 1794613266
  },
  {
+  "id": "simplify:ca395a24-b9ab-4e88-8638-0a2610af77fe",
+  "first_seen": 1794444630,
+  "company": "Adobe",
+  "title": "Data Scientist New Grad",
+  "location": "San Jose, CA",
+  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Data-Scientist_R173462",
+  "category": "ML",
+  "posted": "2026-11-11",
+  "date_posted": 1794355200,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "adobe|data scientist new grad",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796247814,
+  "last_seen": 1796247814
+ },
+ {
   "id": "simplify:8317de49-cf07-44e3-9ff1-0de4a824662a",
   "first_seen": 1794477391,
   "company": "Shield AI",
@@ -6067,6 +6139,34 @@
   "reason": "closed",
   "closed_at": 1794613266,
   "last_seen": 1794613266
+ },
+ {
+  "id": "simplify:beb3809f-7e70-4921-8048-c14921c4ba78",
+  "first_seen": 1792741312,
+  "company": "Amazon",
+  "title": "Software Development Engineer - Prime Video Personalization & Discovery",
+  "location": "Seattle, WA, NYC, Sunnyvale, CA",
+  "url": "https://amazon.jobs/en/jobs/10576161/software-dev-engineer-prime-video-personalization-discovery",
+  "category": "SWE",
+  "posted": "2026-10-23",
+  "date_posted": 1792720171,
+  "active": false,
+  "locations": [
+   "Seattle, WA",
+   "NYC",
+   "Sunnyvale, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "amazon|software development engineer prime video personalization discovery",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796247814,
+  "last_seen": 1796247814
  },
  {
   "id": "simplify:99e8b672-5e35-4fbe-a857-fa9a8fece7a5",
@@ -7372,32 +7472,6 @@
   "reason": "closed",
   "closed_at": 1796165428,
   "last_seen": 1796165428
- },
- {
-  "id": "simplify:b4e7a187-9537-4e72-8b27-c8d54faf0118",
-  "first_seen": 1793948361,
-  "company": "Microsoft",
-  "title": "Software Engineering - Commercial Engineering & AI - Ceai",
-  "location": "Redmond, WA",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393556914839",
-  "category": "SWE",
-  "posted": "2026-09-14",
-  "date_posted": 1789425238,
-  "active": false,
-  "locations": [
-   "Redmond, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "microsoft|software engineering commercial engineering ai ceai",
-  "in_feed": false,
-  "reason": "closed",
-  "last_seen": 1794922665,
-  "closed_at": 1794922665
  },
  {
   "id": "simplify:a5015239-b0f5-4194-ba7b-fc8c2eac8c28",
