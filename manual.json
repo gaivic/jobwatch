@@ -5485,5 +5485,69 @@
   "locations": [
    "Berlin"
   ]
+ },
+ {
+  "id": "manual:tn2j68cjmlbzxe",
+  "company": "Smartsheet",
+  "title": "Software Engineer I",
+  "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8347710",
+  "location": "Remote, USA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796230800,
+  "active": true,
+  "manual": true,
+  "added": 1796230800,
+  "locations": [
+   "Remote USA"
+  ]
+ },
+ {
+  "id": "manual:tnvk2y0zl4udtb",
+  "company": "Faraday Future",
+  "title": "SDK Platform Engineer",
+  "url": "https://job-boards.greenhouse.io/faradayfuture/jobs/8036218003",
+  "location": "El Segundo, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796230800,
+  "active": true,
+  "manual": true,
+  "added": 1796230800,
+  "locations": [
+   "El Segundo"
+  ]
+ },
+ {
+  "id": "manual:tnn6ull3t0sutk",
+  "company": "Zefr",
+  "title": "Site Reliability Engineer",
+  "url": "https://jobs.ashbyhq.com/zefr/4e71ac5e-0785-4d2a-a752-fe23740250d1",
+  "location": "Marina del Rey, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796230800,
+  "active": true,
+  "manual": true,
+  "added": 1796230800,
+  "locations": [
+   "Marina del Rey"
+  ]
+ },
+ {
+  "id": "manual:tnnsaurcsp036s",
+  "company": "Hive",
+  "title": "Systems Engineer / DevOps",
+  "url": "https://jobs.lever.co/hive/2c362789-c417-4d8c-bef5-d5fe1a5969ac",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796230800,
+  "active": true,
+  "manual": true,
+  "added": 1796230800,
+  "locations": [
+   "San Francisco"
+  ]
  }
 ]
