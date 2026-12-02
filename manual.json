@@ -5405,5 +5405,37 @@
   "locations": [
    "London"
   ]
+ },
+ {
+  "id": "manual:tn257jdhy2lj6v",
+  "company": "Jane Street",
+  "title": "Cybersecurity Engineer",
+  "url": "https://job-boards.greenhouse.io/janestreet/jobs/8613910002",
+  "location": "New York, NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796230800,
+  "active": true,
+  "manual": true,
+  "added": 1796230800,
+  "locations": [
+   "New York"
+  ]
+ },
+ {
+  "id": "manual:tnmitu5z5wbmbx",
+  "company": "Jane Street",
+  "title": "Hardware Engineer (FPGA/ASIC)",
+  "url": "https://job-boards.greenhouse.io/janestreet/jobs/8646893002",
+  "location": "New York, NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796230800,
+  "active": true,
+  "manual": true,
+  "added": 1796230800,
+  "locations": [
+   "New York"
+  ]
  }
 ]
