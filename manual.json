@@ -5437,5 +5437,21 @@
   "locations": [
    "New York"
   ]
+ },
+ {
+  "id": "manual:tnfr8ipus2ht4p",
+  "company": "Wayflyer",
+  "title": "Graduate Software Engineer",
+  "url": "https://jobs.ashbyhq.com/wayflyer/60b6dc63-bce1-407f-a5a7-023fde0d58e8",
+  "location": "Dublin, Ireland",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796230800,
+  "active": true,
+  "manual": true,
+  "added": 1796230800,
+  "locations": [
+   "Dublin"
+  ]
  }
 ]
