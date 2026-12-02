@@ -5309,5 +5309,101 @@
   "locations": [
    "San Francisco"
   ]
+ },
+ {
+  "id": "manual:tn03octlg962wr",
+  "company": "Build AI",
+  "title": "Software Engineer, Generalist",
+  "url": "https://jobs.ashbyhq.com/build-ai/30e6ec54-c689-4b47-b8d2-6a0df9128e4e",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796230800,
+  "active": true,
+  "manual": true,
+  "added": 1796230800,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tngp06ods9dr36",
+  "company": "Novita AI",
+  "title": "Forward Deployed Engineer New Grad",
+  "url": "https://jobs.ashbyhq.com/novita-ai/0d9d673e-0753-4a38-bbf2-4ec019a0b26e",
+  "location": "San Mateo, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796230800,
+  "active": true,
+  "manual": true,
+  "added": 1796230800,
+  "locations": [
+   "San Mateo"
+  ]
+ },
+ {
+  "id": "manual:tn4x8wp99aktze",
+  "company": "Skild AI",
+  "title": "Robotics Systems Engineer",
+  "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5473817008",
+  "location": "San Mateo, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796230800,
+  "active": true,
+  "manual": true,
+  "added": 1796230800,
+  "locations": [
+   "San Mateo"
+  ]
+ },
+ {
+  "id": "manual:tns52syi3eo0xl",
+  "company": "Aurora",
+  "title": "Software Engineer, Performance Engineering Optimization",
+  "url": "https://jobs.ashbyhq.com/aurora-operations-inc/b755dc84-3600-4a44-ae04-0f366883d553",
+  "location": "Mountain View, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796230800,
+  "active": true,
+  "manual": true,
+  "added": 1796230800,
+  "locations": [
+   "Mountain View"
+  ]
+ },
+ {
+  "id": "manual:tnaybdhi52o88w",
+  "company": "Hive",
+  "title": "Forward Deployed Software Engineer",
+  "url": "https://jobs.lever.co/hive/55154d4d-bd3e-4f83-9ec3-982da1e8da42",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796230800,
+  "active": true,
+  "manual": true,
+  "added": 1796230800,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tncg9cftb5v8f5",
+  "company": "algo1",
+  "title": "Graduate Machine Learning Engineer",
+  "url": "https://jobs.ashbyhq.com/algo1/72ab70ec-fd98-44e5-97fc-a18588c88a04",
+  "location": "London, UK",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796230800,
+  "active": true,
+  "manual": true,
+  "added": 1796230800,
+  "locations": [
+   "London"
+  ]
  }
 ]
