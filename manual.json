@@ -5453,5 +5453,37 @@
   "locations": [
    "Dublin"
   ]
+ },
+ {
+  "id": "manual:tnsrzixx3o3pby",
+  "company": "Snowflake",
+  "title": "AI Associate, Office of the CEO",
+  "url": "https://jobs.ashbyhq.com/snowflake/88348d29-0ec4-475f-a54e-c6b247cbc6a8",
+  "location": "Menlo Park, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796230800,
+  "active": true,
+  "manual": true,
+  "added": 1796230800,
+  "locations": [
+   "Menlo Park"
+  ]
+ },
+ {
+  "id": "manual:tnstrf7uls21j5",
+  "company": "think-cell",
+  "title": "C++ Developer",
+  "url": "https://job-boards.eu.greenhouse.io/thinkcell/jobs/4844701101",
+  "location": "Berlin, Germany",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796230800,
+  "active": true,
+  "manual": true,
+  "added": 1796230800,
+  "locations": [
+   "Berlin"
+  ]
  }
 ]
