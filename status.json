@@ -124,10 +124,15 @@
    {
     "s": "applied",
     "t": 1789401600
+   },
+   {
+    "s": "interview",
+    "t": 1796224172
    }
   ],
-  "s": "applied",
-  "t": 1789401600
+  "s": "interview",
+  "t": 1796224172,
+  "note": "Recruiter screen: Anne Ngo (Sr. Recruiter) asked Nov 22 for a 30-min chat; followed up Dec 2; not booked yet — https://meet.goodtime.io/w/atoms/anne.ngo/30-min-phone"
  },
  "manual:tn6yhm1z9urc": {
   "h": [
