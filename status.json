@@ -2619,8 +2619,8 @@
    }
   ],
   "s": "oa",
-  "t": 1795907076,
-  "note": "OA: Coderbyte C++, 4 challenges, 1h35m, webcam, one attempt; link sent Nov 24, re-sent Nov 27 (old Nov 13 link dead); safe due date ~Dec 1 AM, possibly ~Dec 4 (7 days from Nov 27 resend) unless recruiter confirms"
+  "t": 1796319275,
+  "note": "Coderbyte C++ OA, re-sent Nov 27; no completion email yet; latest window ends ~Fri Dec 4 11 AM ET (if the Nov 27 resend counts as day 1) — https://coderbyte.com/sl-candidate?inviteKey=WIQxHyRUOF"
  },
  "manual:tnmvvvp2bdq1my": {
   "h": [
@@ -2757,10 +2757,19 @@
    {
     "s": "applied",
     "t": 1793814809
+   },
+   {
+    "s": "oa",
+    "t": 1795021200
+   },
+   {
+    "s": "rejected",
+    "t": 1796312760
    }
   ],
-  "s": "applied",
-  "t": 1793814809
+  "s": "rejected",
+  "t": 1796319275,
+  "note": "Nov 18 next-stage email (Classmarker MCQ + Codility invites Nov 23); application closed Dec 3 10:46 AM ET because the OAs weren't completed in time."
  },
  "manual:tnmw2f8a8krj2u": {
   "h": [
