@@ -5549,5 +5549,37 @@
   "locations": [
    "San Francisco"
   ]
+ },
+ {
+  "id": "manual:tnizgqtwikennd",
+  "company": "Mendix (Siemens)",
+  "title": "Enterprise AI Engineer – Americas – Intelligence Center X",
+  "url": "https://jobs.lever.co/mendix/cd55ab39-b30a-4b90-8881-52b8811c9dcf",
+  "location": "Remote, Americas",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796317200,
+  "active": true,
+  "manual": true,
+  "added": 1796317200,
+  "locations": [
+   "Remote Americas"
+  ]
+ },
+ {
+  "id": "manual:tnnyf22m6hcbvi",
+  "company": "Multi Media LLC",
+  "title": "Software Engineer",
+  "url": "https://apply.workable.com/multi-media-llc/j/24DBCDDF27/",
+  "location": "Remote",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796317200,
+  "active": true,
+  "manual": true,
+  "added": 1796317200,
+  "locations": [
+   "Remote"
+  ]
  }
 ]
