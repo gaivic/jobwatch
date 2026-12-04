@@ -5581,5 +5581,21 @@
   "locations": [
    "Remote"
   ]
+ },
+ {
+  "id": "manual:tnmtpyj4jfleli",
+  "company": "Affirm",
+  "title": "Software Engineer I, Backend",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
+  "location": "Remote US",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796403600,
+  "active": true,
+  "manual": true,
+  "added": 1796403600,
+  "locations": [
+   "Remote US"
+  ]
  }
 ]
