@@ -1,47 +1,123 @@
 [
  {
-  "id": "simplify:dbb07a3f-5d8e-4780-a9d1-5ba224ebc7de",
-  "first_seen": 1796333787,
-  "company": "Microsoft",
-  "title": "Software Engineer - Red Team",
-  "location": "Redmond, WA",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
+  "id": "simplify:9d565854-e38d-4ddd-aca0-b1bebd056765",
+  "first_seen": 1796382359,
+  "company": "Aurora Innovation",
+  "title": "Software Engineer - Customer Experience",
+  "location": "Dallas, TX",
+  "url": "https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e/application?embed=true",
   "category": "SWE",
   "posted": "2026-12-03",
-  "date_posted": 1796265600,
+  "date_posted": 1796256000,
   "active": true,
   "locations": [
-   "Redmond, WA"
+   "Dallas, TX"
   ],
   "region": "US",
   "degrees": [
    "Bachelor's"
   ],
   "sponsorship": "Other",
-  "group": "microsoft|software engineer red team",
+  "group": "aurora innovation|software engineer customer experience",
   "in_feed": true,
   "reason": null
  },
  {
-  "id": "simplify:86b0406b-d6a9-463d-91b1-26f51cfb8bf9",
-  "first_seen": 1796333787,
-  "company": "TikTok",
-  "title": "AI Data Strategy Program Manager Graduate - AI Data Service and Operations",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7714311398222809397",
-  "category": "ML",
-  "posted": "2026-12-02",
-  "date_posted": 1796254216,
+  "id": "simplify:2c0f820f-97a7-45ec-a07f-bd36b10cb00b",
+  "first_seen": 1796382359,
+  "company": "NVIDIA",
+  "title": "AI and Quant Devtech Engineer New Grad",
+  "location": "California, NYC",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894",
+  "category": "SWE",
+  "posted": "2026-12-03",
+  "date_posted": 1796256000,
   "active": true,
   "locations": [
-   "San Jose, CA"
+   "California",
+   "NYC"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "nvidia|ai and quant devtech engineer new grad",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:90df4d1e-e693-439a-b982-e7feab918993",
+  "first_seen": 1796382359,
+  "company": "NVIDIA",
+  "title": "Applied AI Engineer New Grad - Hardware Infrastructure",
+  "location": "United States",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766",
+  "category": "SWE",
+  "posted": "2026-12-03",
+  "date_posted": 1796256000,
+  "active": true,
+  "locations": [
+   "United States"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "nvidia|applied ai engineer new grad hardware infrastructure",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:268ed9d8-f151-4032-84d8-a484bce71f78",
+  "first_seen": 1796382359,
+  "company": "NVIDIA",
+  "title": "C++ Software Engineer New Grad - Chip Design Tools",
+  "location": "United States",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661",
+  "category": "SWE",
+  "posted": "2026-12-03",
+  "date_posted": 1796256000,
+  "active": true,
+  "locations": [
+   "United States"
   ],
   "region": "US",
   "degrees": [
    "Bachelor's"
   ],
   "sponsorship": "Other",
-  "group": "tiktok|ai data strategy program manager graduate ai data service and operations",
+  "group": "nvidia|c software engineer new grad chip design tools",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:ef5b5cb2-c184-49d6-a91d-0acfaa5c9839",
+  "first_seen": 1796382359,
+  "company": "NVIDIA",
+  "title": "Developer Technology Engineer - Compute Compression and Data Processing",
+  "location": "Canada, Santa Clara, CA, United States",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999",
+  "category": "SWE",
+  "posted": "2026-12-03",
+  "date_posted": 1796256000,
+  "active": true,
+  "locations": [
+   "Canada",
+   "Santa Clara, CA",
+   "United States"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "nvidia|developer technology engineer compute compression and data processing",
   "in_feed": true,
   "reason": null
  },
@@ -306,29 +382,6 @@
   "reason": null
  },
  {
-  "id": "simplify:b4da1054-8bb0-4994-ab28-a7d8190f5116",
-  "first_seen": 1795617385,
-  "company": "TikTok",
-  "title": "Backend Software Engineer - Data Lifecycle Management",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7710030288165996805",
-  "category": "SWE",
-  "posted": "2026-11-25",
-  "date_posted": 1795590887,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|backend software engineer data lifecycle management",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:16c2d7a3-1fe5-4717-afa8-6f92a77428c4",
   "first_seen": 1795574173,
   "company": "Amazon",
@@ -471,29 +524,6 @@
   ],
   "sponsorship": "Other",
   "group": "amazon|software development engineer robotics",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:42c18703-03b0-4206-9280-c89c414cffec",
-  "first_seen": 1794444630,
-  "company": "Amazon",
-  "title": "Software Development Engineer 1 - Inference models optimization - AWS Neuron Inference",
-  "location": "Cupertino, CA",
-  "url": "https://amazon.jobs/en/jobs/10598223/software-development-engineer-i-inference-models-optimization-aws-neuron-inference",
-  "category": "ML",
-  "posted": "2026-11-11",
-  "date_posted": 1794438290,
-  "active": true,
-  "locations": [
-   "Cupertino, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "amazon|software development engineer 1 inference models optimization aws neuron inference",
   "in_feed": true,
   "reason": null
  },
@@ -859,30 +889,6 @@
   "in_feed": true,
   "reason": null,
   "last_seen": 1794669067
- },
- {
-  "id": "simplify:8d9f37dc-7e91-4b54-8583-f266af7d0c8a",
-  "first_seen": 1793980783,
-  "company": "TikTok",
-  "title": "Research Engineer - Agentic Video Editing",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7704036750285867269",
-  "category": "SWE",
-  "posted": "2026-11-06",
-  "date_posted": 1793950131,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|research engineer agentic video editing",
-  "in_feed": true,
-  "reason": null
  },
  {
   "id": "simplify:02f41834-2a2e-4964-8780-2ad1148d6a18",
@@ -1648,30 +1654,6 @@
   "reason": null
  },
  {
-  "id": "simplify:c440c071-0612-4db0-b149-50dcb1876b45",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Software Engineer Graduate - Data Ecosystem - 2027 Start",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7685769994391832837",
-  "category": "SWE",
-  "posted": "2026-10-14",
-  "date_posted": 1792017648,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|software engineer graduate data ecosystem 2027 start",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:3c75f0ca-29e4-400d-8e74-9adafaebcc9c",
   "first_seen": 1792475283,
   "company": "Figure",
@@ -1689,30 +1671,6 @@
   "degrees": [],
   "sponsorship": "Other",
   "group": "figure|data quality analyst",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:22b439fe-1f57-4be3-b47f-046920ffad7a",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Research Scientist Graduate",
-  "location": "Seattle, WA",
-  "url": "https://lifeattiktok.com/search/7695929967028750645",
-  "category": "ML",
-  "posted": "2026-10-13",
-  "date_posted": 1791854064,
-  "active": true,
-  "locations": [
-   "Seattle, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|research scientist graduate",
   "in_feed": true,
   "reason": null
  },
@@ -1765,124 +1723,6 @@
   "in_feed": true,
   "reason": null,
   "last_seen": 1792568905
- },
- {
-  "id": "simplify:9f92b24f-ac56-4f00-9aa8-355eb21841bd",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Machine Learning Engineer Graduate - Conversational AI",
-  "location": "Seattle, WA",
-  "url": "https://lifeattiktok.com/search/7670685495206857013",
-  "category": "ML",
-  "posted": "2026-10-09",
-  "date_posted": 1791584202,
-  "active": true,
-  "locations": [
-   "Seattle, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|machine learning engineer graduate conversational ai",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:40476e00-e6a1-484f-9b0e-f965b658d768",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Machine Learning Engineer Graduate - Conversational AI",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7670686314588801333",
-  "category": "ML",
-  "posted": "2026-10-09",
-  "date_posted": 1791584201,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|machine learning engineer graduate conversational ai",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:8dc8094b-3378-4b61-b2e0-e96ca5a69fc5",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Machine Learning Engineer Graduate - E-Commerce User Growth",
-  "location": "Seattle, WA",
-  "url": "https://lifeattiktok.com/search/7694353236283935029",
-  "category": "ML",
-  "posted": "2026-10-08",
-  "date_posted": 1791497917,
-  "active": true,
-  "locations": [
-   "Seattle, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|machine learning engineer graduate e commerce user growth",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:e2182c1b-5804-476c-b3e7-fd9a76bfa949",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Machine Learning Engineer New Grad - E-Commerce User Growth",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7694352871949682997",
-  "category": "ML",
-  "posted": "2026-10-08",
-  "date_posted": 1791497917,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|machine learning engineer new grad e commerce user growth",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:edc4278f-b222-4879-adc6-0a1a97a007a6",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Machine Learning Engineer Graduate - E-Commerce Knowledge Graph",
-  "location": "Seattle, WA",
-  "url": "https://lifeattiktok.com/search/7694054165508557109",
-  "category": "ML",
-  "posted": "2026-10-08",
-  "date_posted": 1791422026,
-  "active": true,
-  "locations": [
-   "Seattle, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|machine learning engineer graduate e commerce knowledge graph",
-  "in_feed": true,
-  "reason": null
  },
  {
   "id": "simplify:eba32eeb-b7a1-4b27-b3c2-1fdaa04d3bd9",
@@ -2030,29 +1870,6 @@
   "degrees": [],
   "sponsorship": "Other",
   "group": "anthropic|claude corps",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:7d9873a2-afea-4254-9ea2-9239888b1e16",
-  "first_seen": 1794362338,
-  "company": "Anduril",
-  "title": "Data Analyst - Quality",
-  "location": "Ashville, OH",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5251234007",
-  "category": "ML",
-  "posted": "2026-09-29",
-  "date_posted": 1790662837,
-  "active": true,
-  "locations": [
-   "Ashville, OH"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "anduril|data analyst quality",
   "in_feed": true,
   "reason": null
  },
@@ -2209,29 +2026,6 @@
   ],
   "sponsorship": "Other",
   "group": "anduril|early career firmware engineer",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:a339dae3-c079-4987-a6be-c0b863c83fb6",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Video",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7686999927260105013",
-  "category": "ML",
-  "posted": "2026-09-18",
-  "date_posted": 1789770552,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|machine learning engineer graduate e commerce recommendation video",
   "in_feed": true,
   "reason": null
  },
@@ -2495,29 +2289,6 @@
   "reason": null
  },
  {
-  "id": "simplify:43339d05-bf89-462e-9cbd-fb089126366b",
-  "first_seen": 1792475283,
-  "company": "Tesla",
-  "title": "Data Statistician",
-  "location": "Fremont, CA",
-  "url": "https://www.tesla.com/careers/search/job/282286",
-  "category": "ML",
-  "posted": "2026-09-09",
-  "date_posted": 1788993336,
-  "active": true,
-  "locations": [
-   "Fremont, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tesla|data statistician",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:281fb399-0f01-46dc-9b50-d761b69e53ab",
   "first_seen": 1792475283,
   "company": "Two Sigma",
@@ -2539,30 +2310,6 @@
   ],
   "sponsorship": "Other",
   "group": "two sigma|software engineer",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:4c2c8e7d-cddf-48d9-b0cc-075ea6d1d6ff",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Data Engineer Graduate",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7681779180341709109",
-  "category": "ML",
-  "posted": "2026-09-07",
-  "date_posted": 1788769693,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|data engineer graduate",
   "in_feed": true,
   "reason": null
  },
@@ -2779,30 +2526,6 @@
   "reason": null
  },
  {
-  "id": "simplify:924a8e94-4f3a-475e-93ea-e8208d857766",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Machine Learning Engineer Graduate - E-Commerce Knowledge Graph",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7679156878833682693",
-  "category": "ML",
-  "posted": "2026-08-29",
-  "date_posted": 1787963507,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|machine learning engineer graduate e commerce knowledge graph",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:bd50ff7c-e21f-427c-87ad-4a45b42e134c",
   "first_seen": 1792475283,
   "company": "IMC Trading",
@@ -2849,29 +2572,6 @@
   "reason": null
  },
  {
-  "id": "simplify:6832fd60-4dd3-44e2-a1a5-1e80106a41a1",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Video",
-  "location": "Seattle, WA",
-  "url": "https://lifeattiktok.com/search/7678145401619237173",
-  "category": "ML",
-  "posted": "2026-08-27",
-  "date_posted": 1787790979,
-  "active": true,
-  "locations": [
-   "Seattle, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|machine learning engineer graduate e commerce recommendation video",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:2c1a920f-ed76-4384-9a74-6cf0d01a9123",
   "first_seen": 1793279942,
   "company": "Bridgewater Associates",
@@ -2913,54 +2613,6 @@
   "degrees": [],
   "sponsorship": "Other",
   "group": "marshall wace|quant research quantitative associate programme",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:f3037d73-79f8-4a62-8699-7aa72f598e50",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Data Engineer Graduate - Data Platform E-commerce",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7676253726624024837",
-  "category": "ML",
-  "posted": "2026-08-26",
-  "date_posted": 1787704449,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|data engineer graduate data platform e commerce",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:014a66bd-015e-44a4-9b1a-32d3b69c73ca",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Data Engineer Graduate - Data Platform Global Live",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7678120538997098805",
-  "category": "ML",
-  "posted": "2026-08-26",
-  "date_posted": 1787704445,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|data engineer graduate data platform global live",
   "in_feed": true,
   "reason": null
  },
@@ -3109,30 +2761,6 @@
   "reason": null
  },
  {
-  "id": "simplify:cbf7d7ce-dde5-4b9b-a5e3-9663654dbc2e",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Graduate Software Engineer - TikTok Search Data Infra",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7675829388634392837",
-  "category": "SWE",
-  "posted": "2026-08-20",
-  "date_posted": 1787190346,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|graduate software engineer tiktok search data infra",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:03168c7d-a3ff-4da7-9e0a-378b83a7de04",
   "first_seen": 1792475283,
   "company": "Susquehanna International Group",
@@ -3249,101 +2877,6 @@
   ],
   "sponsorship": "Other",
   "group": "anduril|software engineer tracking",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:20a58aca-229f-4e97-b6ae-6ffb0759e594",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Data Engineer Graduate - Data Platform - Global Live",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7675484418022181173",
-  "category": "ML",
-  "posted": "2026-08-19",
-  "date_posted": 1787102089,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|data engineer graduate data platform global live",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:4d762004-fbe7-46b2-bdcf-3c4e02d54b87",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Machine Learning Engineer Graduate - E-Commerce Governance",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7674023327725373701",
-  "category": "ML",
-  "posted": "2026-08-17",
-  "date_posted": 1786972919,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|machine learning engineer graduate e commerce governance",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:a4647510-ce85-43c7-af8c-50d890fbd299",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Machine Learning Engineer Graduate - E-Commerce Governance",
-  "location": "Seattle, WA",
-  "url": "https://lifeattiktok.com/search/7674025781001062709",
-  "category": "ML",
-  "posted": "2026-08-17",
-  "date_posted": 1786972915,
-  "active": true,
-  "locations": [
-   "Seattle, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|machine learning engineer graduate e commerce governance",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:8b2ac290-4592-4349-9f0f-52381aae132f",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Data Scientist Graduate - Multimedia",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7673672141010815237",
-  "category": "ML",
-  "posted": "2026-08-15",
-  "date_posted": 1786754854,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|data scientist graduate multimedia",
   "in_feed": true,
   "reason": null
  },
@@ -3494,98 +3027,6 @@
   "reason": null
  },
  {
-  "id": "simplify:44cfae05-3432-4ad6-9b3d-a72958d87695",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Software Engineer Graduate - Foundation Platform",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7673674252889246005",
-  "category": "SWE",
-  "posted": "2026-08-14",
-  "date_posted": 1786745334,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|software engineer graduate foundation platform",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:7378026f-0707-48bb-8570-ac926d5ca53f",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Software Engineer Graduate - Ads Infra",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7673409179353139461",
-  "category": "SWE",
-  "posted": "2026-08-14",
-  "date_posted": 1786745320,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|software engineer graduate ads infra",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:87d1b39d-5c83-431c-9e1f-bc13469fde4b",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Software Engineer Graduate - Video-on-Demand Algorithm",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7673674249270839557",
-  "category": "SWE",
-  "posted": "2026-08-14",
-  "date_posted": 1786745320,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|software engineer graduate video on demand algorithm",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:f2855012-e2cd-499e-acf4-000f068e1489",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "LLM Post-Training Engineer Graduate - Research & Product",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7673672141012093189",
-  "category": "ML",
-  "posted": "2026-08-14",
-  "date_posted": 1786745318,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|llm post training engineer graduate research product",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:a69d666d-f9d3-4321-9a63-85962cfda0a2",
   "first_seen": 1792475283,
   "company": "ByteDance",
@@ -3655,98 +3096,6 @@
   "reason": null
  },
  {
-  "id": "simplify:47a11f8e-c096-4cad-ba59-7807a675d2c7",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Software Engineer Graduate - Media Engine",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7673667938889009461",
-  "category": "SWE",
-  "posted": "2026-08-14",
-  "date_posted": 1786698611,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|software engineer graduate media engine",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:99d4157b-10cb-42d0-88ff-db290cc271f9",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Backend Software Engineer Graduate - Creation Platform",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7673669198965278981",
-  "category": "SWE",
-  "posted": "2026-08-14",
-  "date_posted": 1786698606,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|backend software engineer graduate creation platform",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:823dc91a-f895-469a-b516-b3be2e1894e7",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Software Engineer Graduate - Recommendation Infrastructure",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7673284715407886597",
-  "category": "SWE",
-  "posted": "2026-08-13",
-  "date_posted": 1786612220,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|software engineer graduate recommendation infrastructure",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:495ef837-6877-48bd-9606-a506661f9f5c",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Data Scientist Graduate - Multimedia",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7670288355678177589",
-  "category": "ML",
-  "posted": "2026-08-13",
-  "date_posted": 1786612218,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|data scientist graduate multimedia",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:8f0f4a4f-19f8-4ae3-8cb4-d69de28aefba",
   "first_seen": 1792475283,
   "company": "ByteDance",
@@ -3770,52 +3119,6 @@
   "reason": null
  },
  {
-  "id": "simplify:ae31bcf5-3524-4c9f-8b9e-361d60f9fa17",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Backend Software Engineer New Grad - Creator Strategy",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7672976491146004741",
-  "category": "SWE",
-  "posted": "2026-08-13",
-  "date_posted": 1786583338,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|backend software engineer new grad creator strategy",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:82b0f083-f346-4f10-91bf-8d21a2b88675",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Software Engineer Graduate - Recommendation Architecture - Feeds Infrastructure",
-  "location": "Seattle, WA",
-  "url": "https://lifeattiktok.com/search/7672530785573980421",
-  "category": "SWE",
-  "posted": "2026-08-13",
-  "date_posted": 1786583315,
-  "active": true,
-  "locations": [
-   "Seattle, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|software engineer graduate recommendation architecture feeds infrastructure",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:ffeca018-6c17-4e6a-8535-e22d9b7ae551",
   "first_seen": 1792475283,
   "company": "ByteDance",
@@ -3835,328 +3138,6 @@
   ],
   "sponsorship": "Other",
   "group": "bytedance|multi cloud cdn data platform engineer graduate cdn platform",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:2841155f-a6b5-417e-850c-c1fc194c2d3c",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Backend Software Engineer Graduate - Creation Platform",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7670292836050422021",
-  "category": "SWE",
-  "posted": "2026-08-12",
-  "date_posted": 1786572523,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|backend software engineer graduate creation platform",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:fe0776af-83c2-4cf6-8991-f8436b19be7e",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Graduate Software Engineer - Media Engine",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7670367152357673221",
-  "category": "SWE",
-  "posted": "2026-08-12",
-  "date_posted": 1786572513,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|graduate software engineer media engine",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:b3b345f1-09df-4662-9599-550ea9653c34",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Large Language Model Post-training Engineer Graduate - Research & Product",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7670285949976201477",
-  "category": "ML",
-  "posted": "2026-08-12",
-  "date_posted": 1786572509,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|large language model post training engineer graduate research product",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:ac849011-1197-4917-aa7b-e4870ced33fa",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Software Engineer Graduate - Foundation Platform",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7670276769459456309",
-  "category": "SWE",
-  "posted": "2026-08-12",
-  "date_posted": 1786572509,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|software engineer graduate foundation platform",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:6eee6f4b-bc6f-4aab-87e5-c10dbbfed41a",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Software Engineer Graduate - Video-on-Demand Algorithm",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7670282906426476853",
-  "category": "SWE",
-  "posted": "2026-08-12",
-  "date_posted": 1786572509,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|software engineer graduate video on demand algorithm",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:cbc9cae5-131c-4da5-9664-90601d74f6de",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Software Engineer Graduate - Recommendation",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7672517471946000645",
-  "category": "SWE",
-  "posted": "2026-08-12",
-  "date_posted": 1786545323,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|software engineer graduate recommendation",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:8676c704-b2ee-4643-8fbc-9ad19fa89fa4",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Mall",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7672915427278457141",
-  "category": "ML",
-  "posted": "2026-08-12",
-  "date_posted": 1786545123,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|machine learning engineer graduate e commerce recommendation mall",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:4ec8e592-f297-479a-ab56-d80abf24fa27",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Machine Learning Engineer Graduate - TikTok Vertical Recommendation",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7672532275557583157",
-  "category": "ML",
-  "posted": "2026-08-12",
-  "date_posted": 1786545122,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|machine learning engineer graduate tiktok vertical recommendation",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:a09f224d-f684-4fb4-915b-6dbc5f486570",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Mall",
-  "location": "Seattle, WA",
-  "url": "https://lifeattiktok.com/search/7672911151560296709",
-  "category": "ML",
-  "posted": "2026-08-12",
-  "date_posted": 1786545121,
-  "active": true,
-  "locations": [
-   "Seattle, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|machine learning engineer graduate e commerce recommendation mall",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:b7fadd8a-1f88-4b03-9fa5-8befef1a3a26",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Backend Engineer Graduate - TikTok Vertical Recommendation Architecture - 2027 Start",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7672532801686571317",
-  "category": "SWE",
-  "posted": "2026-08-12",
-  "date_posted": 1786545102,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|backend engineer graduate tiktok vertical recommendation architecture 2027 start",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:d18e7a7d-54ff-4946-bca8-1bdb2a671a6f",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Big Data Engineer Graduate - TikTok Recommendation Architecture",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7672518398222387461",
-  "category": "ML",
-  "posted": "2026-08-12",
-  "date_posted": 1786545102,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|big data engineer graduate tiktok recommendation architecture",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:511e7c10-e092-4a5a-8187-fe5563536b99",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "AI Infrastructure Engineer Graduate - Recommendation & LLM",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7672654026594093317",
-  "category": "ML",
-  "posted": "2026-08-12",
-  "date_posted": 1786498242,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|ai infrastructure engineer graduate recommendation llm",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:408e20cf-c3dc-45af-b899-339fc8e2925a",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Foundation",
-  "location": "Seattle, WA",
-  "url": "https://lifeattiktok.com/search/7672880386574338309",
-  "category": "ML",
-  "posted": "2026-08-12",
-  "date_posted": 1786498240,
-  "active": true,
-  "locations": [
-   "Seattle, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|machine learning engineer graduate e commerce recommendation foundation",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:d97157b9-8f0c-4cfb-be47-a801be8548ae",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Foundation",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7672882500030138629",
-  "category": "ML",
-  "posted": "2026-08-12",
-  "date_posted": 1786498238,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|machine learning engineer graduate e commerce recommendation foundation",
   "in_feed": true,
   "reason": null
  },
@@ -4278,30 +3259,6 @@
   "reason": null
  },
  {
-  "id": "simplify:d2423d18-b85e-42bc-91ad-3e14d9570554",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Recommendation Architecture AI/ML Infrastructure Engineer Graduate - Data-Arch-Tiktok Live",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7670876337129425205",
-  "category": "ML",
-  "posted": "2026-08-07",
-  "date_posted": 1786112667,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|recommendation architecture ai ml infrastructure engineer graduate data arch tiktok live",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:37eb8005-8ed0-4c9c-9441-4833520687dc",
   "first_seen": 1792475283,
   "company": "ByteDance",
@@ -4394,54 +3351,6 @@
   ],
   "sponsorship": "Other",
   "group": "bytedance|research scientist graduate ml recommendation systems",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:f555debe-b0d3-424f-b231-329a6d2df96a",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Backend Software Engineer Graduate - Data Lifecycle Management",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7670391173613160757",
-  "category": "SWE",
-  "posted": "2026-08-07",
-  "date_posted": 1786065503,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|backend software engineer graduate data lifecycle management",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:65374907-a79c-4477-928a-78fd06e99828",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Backend Software Engineer Graduate - Privacy and Security - Product",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7670387719826786565",
-  "category": "SWE",
-  "posted": "2026-08-07",
-  "date_posted": 1786065502,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|backend software engineer graduate privacy and security product",
   "in_feed": true,
   "reason": null
  },
@@ -4542,6 +3451,56 @@
   "reason": null
  },
  {
+  "id": "simplify:dbb07a3f-5d8e-4780-a9d1-5ba224ebc7de",
+  "first_seen": 1796333787,
+  "company": "Microsoft",
+  "title": "Software Engineer - Red Team",
+  "location": "Redmond, WA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
+  "category": "SWE",
+  "posted": "2026-12-03",
+  "date_posted": 1796265600,
+  "active": false,
+  "locations": [
+   "Redmond, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer red team",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:86b0406b-d6a9-463d-91b1-26f51cfb8bf9",
+  "first_seen": 1796333787,
+  "company": "TikTok",
+  "title": "AI Data Strategy Program Manager Graduate - AI Data Service and Operations",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7714311398222809397",
+  "category": "ML",
+  "posted": "2026-12-02",
+  "date_posted": 1796254216,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|ai data strategy program manager graduate ai data service and operations",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
   "id": "simplify:cff3ff4e-4715-480b-b754-520ffd3968d5",
   "first_seen": 1796247814,
   "company": "Amazon",
@@ -4591,6 +3550,31 @@
   "reason": "closed",
   "closed_at": 1796333787,
   "last_seen": 1796333787
+ },
+ {
+  "id": "simplify:b4da1054-8bb0-4994-ab28-a7d8190f5116",
+  "first_seen": 1795617385,
+  "company": "TikTok",
+  "title": "Backend Software Engineer - Data Lifecycle Management",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7710030288165996805",
+  "category": "SWE",
+  "posted": "2026-11-25",
+  "date_posted": 1795590887,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|backend software engineer data lifecycle management",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
  },
  {
   "id": "simplify:0b03f09e-f8ed-4344-8984-f9e750cc2440",
@@ -4963,6 +3947,31 @@
   "last_seen": 1794613266
  },
  {
+  "id": "simplify:42c18703-03b0-4206-9280-c89c414cffec",
+  "first_seen": 1794444630,
+  "company": "Amazon",
+  "title": "Software Development Engineer 1 - Inference models optimization - AWS Neuron Inference",
+  "location": "Cupertino, CA",
+  "url": "https://amazon.jobs/en/jobs/10598223/software-development-engineer-i-inference-models-optimization-aws-neuron-inference",
+  "category": "ML",
+  "posted": "2026-11-11",
+  "date_posted": 1794438290,
+  "active": false,
+  "locations": [
+   "Cupertino, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "amazon|software development engineer 1 inference models optimization aws neuron inference",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
   "id": "simplify:ca395a24-b9ab-4e88-8638-0a2610af77fe",
   "first_seen": 1794444630,
   "company": "Adobe",
@@ -5332,6 +4341,32 @@
   "reason": "closed",
   "closed_at": 1795370027,
   "last_seen": 1795370027
+ },
+ {
+  "id": "simplify:8d9f37dc-7e91-4b54-8583-f266af7d0c8a",
+  "first_seen": 1793980783,
+  "company": "TikTok",
+  "title": "Research Engineer - Agentic Video Editing",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7704036750285867269",
+  "category": "SWE",
+  "posted": "2026-11-06",
+  "date_posted": 1793950131,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|research engineer agentic video editing",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
  },
  {
   "id": "simplify:0559e77e-4693-4e8a-a1c3-177e65abdd9a",
@@ -6816,6 +5851,32 @@
   "last_seen": 1792670695
  },
  {
+  "id": "simplify:c440c071-0612-4db0-b149-50dcb1876b45",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Software Engineer Graduate - Data Ecosystem - 2027 Start",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7685769994391832837",
+  "category": "SWE",
+  "posted": "2026-10-14",
+  "date_posted": 1792017648,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|software engineer graduate data ecosystem 2027 start",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
   "id": "simplify:1fa2c9e1-e059-42a4-b327-8391cb6596fc",
   "first_seen": 1793279942,
   "company": "Cloudflare",
@@ -6863,6 +5924,32 @@
   "reason": "closed",
   "closed_at": 1792590975,
   "last_seen": 1792590975
+ },
+ {
+  "id": "simplify:22b439fe-1f57-4be3-b47f-046920ffad7a",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Research Scientist Graduate",
+  "location": "Seattle, WA",
+  "url": "https://lifeattiktok.com/search/7695929967028750645",
+  "category": "ML",
+  "posted": "2026-10-13",
+  "date_posted": 1791854064,
+  "active": false,
+  "locations": [
+   "Seattle, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|research scientist graduate",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
  },
  {
   "id": "simplify:1d634e6a-9473-4a3b-b0a7-4dcaec951731",
@@ -7072,6 +6159,56 @@
   "last_seen": 1794419794
  },
  {
+  "id": "simplify:9f92b24f-ac56-4f00-9aa8-355eb21841bd",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Machine Learning Engineer Graduate - Conversational AI",
+  "location": "Seattle, WA",
+  "url": "https://lifeattiktok.com/search/7670685495206857013",
+  "category": "ML",
+  "posted": "2026-10-09",
+  "date_posted": 1791584202,
+  "active": false,
+  "locations": [
+   "Seattle, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|machine learning engineer graduate conversational ai",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:40476e00-e6a1-484f-9b0e-f965b658d768",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Machine Learning Engineer Graduate - Conversational AI",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7670686314588801333",
+  "category": "ML",
+  "posted": "2026-10-09",
+  "date_posted": 1791584201,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|machine learning engineer graduate conversational ai",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
   "id": "simplify:c2037c76-5c4e-47ec-bef7-a975a226c4a1",
   "first_seen": 1792475283,
   "company": "Shield AI",
@@ -7095,6 +6232,58 @@
   "reason": "closed",
   "closed_at": 1794419794,
   "last_seen": 1794419794
+ },
+ {
+  "id": "simplify:8dc8094b-3378-4b61-b2e0-e96ca5a69fc5",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Machine Learning Engineer Graduate - E-Commerce User Growth",
+  "location": "Seattle, WA",
+  "url": "https://lifeattiktok.com/search/7694353236283935029",
+  "category": "ML",
+  "posted": "2026-10-08",
+  "date_posted": 1791497917,
+  "active": false,
+  "locations": [
+   "Seattle, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|machine learning engineer graduate e commerce user growth",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:e2182c1b-5804-476c-b3e7-fd9a76bfa949",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Machine Learning Engineer New Grad - E-Commerce User Growth",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7694352871949682997",
+  "category": "ML",
+  "posted": "2026-10-08",
+  "date_posted": 1791497917,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|machine learning engineer new grad e commerce user growth",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
  },
  {
   "id": "simplify:67f581ee-ba46-4d73-915e-8eb8377bf155",
@@ -7121,6 +6310,32 @@
   "reason": "closed",
   "closed_at": 1793734645,
   "last_seen": 1793734645
+ },
+ {
+  "id": "simplify:edc4278f-b222-4879-adc6-0a1a97a007a6",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Machine Learning Engineer Graduate - E-Commerce Knowledge Graph",
+  "location": "Seattle, WA",
+  "url": "https://lifeattiktok.com/search/7694054165508557109",
+  "category": "ML",
+  "posted": "2026-10-08",
+  "date_posted": 1791422026,
+  "active": false,
+  "locations": [
+   "Seattle, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|machine learning engineer graduate e commerce knowledge graph",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
  },
  {
   "id": "simplify:2b3eca81-2577-435b-bff1-4b7a0b5a3e9a",
@@ -7465,6 +6680,31 @@
   "last_seen": 1792670695
  },
  {
+  "id": "simplify:7d9873a2-afea-4254-9ea2-9239888b1e16",
+  "first_seen": 1794362338,
+  "company": "Anduril",
+  "title": "Data Analyst - Quality",
+  "location": "Ashville, OH",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5251234007",
+  "category": "ML",
+  "posted": "2026-09-29",
+  "date_posted": 1790662837,
+  "active": false,
+  "locations": [
+   "Ashville, OH"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "anduril|data analyst quality",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
   "id": "simplify:72f6e435-1060-4700-9b90-48d82c3b1972",
   "first_seen": 1792475283,
   "company": "Apple",
@@ -7541,6 +6781,31 @@
   "reason": "closed",
   "closed_at": 1794987718,
   "last_seen": 1794987718
+ },
+ {
+  "id": "simplify:a339dae3-c079-4987-a6be-c0b863c83fb6",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Video",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7686999927260105013",
+  "category": "ML",
+  "posted": "2026-09-18",
+  "date_posted": 1789770552,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|machine learning engineer graduate e commerce recommendation video",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
  },
  {
   "id": "simplify:5f473e5a-c08d-4e76-ae09-29c68b392aea",
@@ -7777,6 +7042,31 @@
   "last_seen": 1794283847
  },
  {
+  "id": "simplify:43339d05-bf89-462e-9cbd-fb089126366b",
+  "first_seen": 1792475283,
+  "company": "Tesla",
+  "title": "Data Statistician",
+  "location": "Fremont, CA",
+  "url": "https://www.tesla.com/careers/search/job/282286",
+  "category": "ML",
+  "posted": "2026-09-09",
+  "date_posted": 1788993336,
+  "active": false,
+  "locations": [
+   "Fremont, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tesla|data statistician",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
   "id": "simplify:7458ceb8-c0db-44e7-ae5e-41fb157b2104",
   "first_seen": 1792475283,
   "company": "Two Sigma",
@@ -7802,6 +7092,32 @@
   "reason": "closed",
   "closed_at": 1796165428,
   "last_seen": 1796165428
+ },
+ {
+  "id": "simplify:4c2c8e7d-cddf-48d9-b0cc-075ea6d1d6ff",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Data Engineer Graduate",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7681779180341709109",
+  "category": "ML",
+  "posted": "2026-09-07",
+  "date_posted": 1788769693,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|data engineer graduate",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
  },
  {
   "id": "simplify:03bcc190-297d-4f25-b85d-749b57da6016",
@@ -7880,6 +7196,57 @@
   "last_seen": 1794344060
  },
  {
+  "id": "simplify:924a8e94-4f3a-475e-93ea-e8208d857766",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Machine Learning Engineer Graduate - E-Commerce Knowledge Graph",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7679156878833682693",
+  "category": "ML",
+  "posted": "2026-08-29",
+  "date_posted": 1787963507,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|machine learning engineer graduate e commerce knowledge graph",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:6832fd60-4dd3-44e2-a1a5-1e80106a41a1",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Video",
+  "location": "Seattle, WA",
+  "url": "https://lifeattiktok.com/search/7678145401619237173",
+  "category": "ML",
+  "posted": "2026-08-27",
+  "date_posted": 1787790979,
+  "active": false,
+  "locations": [
+   "Seattle, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|machine learning engineer graduate e commerce recommendation video",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
   "id": "simplify:bbfd547f-84e0-4194-8f94-d9fd13af41da",
   "first_seen": 1793279942,
   "company": "Bridgewater Associates",
@@ -7903,6 +7270,58 @@
   "reason": "closed",
   "closed_at": 1793896399,
   "last_seen": 1793896399
+ },
+ {
+  "id": "simplify:f3037d73-79f8-4a62-8699-7aa72f598e50",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Data Engineer Graduate - Data Platform E-commerce",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7676253726624024837",
+  "category": "ML",
+  "posted": "2026-08-26",
+  "date_posted": 1787704449,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|data engineer graduate data platform e commerce",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:014a66bd-015e-44a4-9b1a-32d3b69c73ca",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Data Engineer Graduate - Data Platform Global Live",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7678120538997098805",
+  "category": "ML",
+  "posted": "2026-08-26",
+  "date_posted": 1787704445,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|data engineer graduate data platform global live",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
  },
  {
   "id": "simplify:ce9b5601-f631-40d5-93f2-c131bea80fdd",
@@ -7957,6 +7376,32 @@
   "last_seen": 1795574173
  },
  {
+  "id": "simplify:cbf7d7ce-dde5-4b9b-a5e3-9663654dbc2e",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Graduate Software Engineer - TikTok Search Data Infra",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7675829388634392837",
+  "category": "SWE",
+  "posted": "2026-08-20",
+  "date_posted": 1787190346,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|graduate software engineer tiktok search data infra",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
   "id": "simplify:c9dff2be-8f4e-4123-866d-9dac43703bd2",
   "first_seen": 1792475283,
   "company": "TikTok",
@@ -7981,6 +7426,259 @@
   "reason": "closed",
   "last_seen": 1795617385,
   "closed_at": 1795617385
+ },
+ {
+  "id": "simplify:20a58aca-229f-4e97-b6ae-6ffb0759e594",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Data Engineer Graduate - Data Platform - Global Live",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7675484418022181173",
+  "category": "ML",
+  "posted": "2026-08-19",
+  "date_posted": 1787102089,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|data engineer graduate data platform global live",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:4d762004-fbe7-46b2-bdcf-3c4e02d54b87",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Machine Learning Engineer Graduate - E-Commerce Governance",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7674023327725373701",
+  "category": "ML",
+  "posted": "2026-08-17",
+  "date_posted": 1786972919,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|machine learning engineer graduate e commerce governance",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:a4647510-ce85-43c7-af8c-50d890fbd299",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Machine Learning Engineer Graduate - E-Commerce Governance",
+  "location": "Seattle, WA",
+  "url": "https://lifeattiktok.com/search/7674025781001062709",
+  "category": "ML",
+  "posted": "2026-08-17",
+  "date_posted": 1786972915,
+  "active": false,
+  "locations": [
+   "Seattle, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|machine learning engineer graduate e commerce governance",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:8b2ac290-4592-4349-9f0f-52381aae132f",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Data Scientist Graduate - Multimedia",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7673672141010815237",
+  "category": "ML",
+  "posted": "2026-08-15",
+  "date_posted": 1786754854,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|data scientist graduate multimedia",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:44cfae05-3432-4ad6-9b3d-a72958d87695",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Software Engineer Graduate - Foundation Platform",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7673674252889246005",
+  "category": "SWE",
+  "posted": "2026-08-14",
+  "date_posted": 1786745334,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|software engineer graduate foundation platform",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:7378026f-0707-48bb-8570-ac926d5ca53f",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Software Engineer Graduate - Ads Infra",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7673409179353139461",
+  "category": "SWE",
+  "posted": "2026-08-14",
+  "date_posted": 1786745320,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|software engineer graduate ads infra",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:87d1b39d-5c83-431c-9e1f-bc13469fde4b",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Software Engineer Graduate - Video-on-Demand Algorithm",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7673674249270839557",
+  "category": "SWE",
+  "posted": "2026-08-14",
+  "date_posted": 1786745320,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|software engineer graduate video on demand algorithm",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:f2855012-e2cd-499e-acf4-000f068e1489",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "LLM Post-Training Engineer Graduate - Research & Product",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7673672141012093189",
+  "category": "ML",
+  "posted": "2026-08-14",
+  "date_posted": 1786745318,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|llm post training engineer graduate research product",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:47a11f8e-c096-4cad-ba59-7807a675d2c7",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Software Engineer Graduate - Media Engine",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7673667938889009461",
+  "category": "SWE",
+  "posted": "2026-08-14",
+  "date_posted": 1786698611,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|software engineer graduate media engine",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:99d4157b-10cb-42d0-88ff-db290cc271f9",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Backend Software Engineer Graduate - Creation Platform",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7673669198965278981",
+  "category": "SWE",
+  "posted": "2026-08-14",
+  "date_posted": 1786698606,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|backend software engineer graduate creation platform",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
  },
  {
   "id": "simplify:203b29e3-691b-4bd0-b6b9-67ee0cd10daf",
@@ -8008,6 +7706,456 @@
   "reason": "closed",
   "closed_at": 1793651066,
   "last_seen": 1793651066
+ },
+ {
+  "id": "simplify:823dc91a-f895-469a-b516-b3be2e1894e7",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Software Engineer Graduate - Recommendation Infrastructure",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7673284715407886597",
+  "category": "SWE",
+  "posted": "2026-08-13",
+  "date_posted": 1786612220,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|software engineer graduate recommendation infrastructure",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:495ef837-6877-48bd-9606-a506661f9f5c",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Data Scientist Graduate - Multimedia",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7670288355678177589",
+  "category": "ML",
+  "posted": "2026-08-13",
+  "date_posted": 1786612218,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|data scientist graduate multimedia",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:ae31bcf5-3524-4c9f-8b9e-361d60f9fa17",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Backend Software Engineer New Grad - Creator Strategy",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7672976491146004741",
+  "category": "SWE",
+  "posted": "2026-08-13",
+  "date_posted": 1786583338,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|backend software engineer new grad creator strategy",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:82b0f083-f346-4f10-91bf-8d21a2b88675",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Software Engineer Graduate - Recommendation Architecture - Feeds Infrastructure",
+  "location": "Seattle, WA",
+  "url": "https://lifeattiktok.com/search/7672530785573980421",
+  "category": "SWE",
+  "posted": "2026-08-13",
+  "date_posted": 1786583315,
+  "active": false,
+  "locations": [
+   "Seattle, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|software engineer graduate recommendation architecture feeds infrastructure",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:2841155f-a6b5-417e-850c-c1fc194c2d3c",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Backend Software Engineer Graduate - Creation Platform",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7670292836050422021",
+  "category": "SWE",
+  "posted": "2026-08-12",
+  "date_posted": 1786572523,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|backend software engineer graduate creation platform",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:fe0776af-83c2-4cf6-8991-f8436b19be7e",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Graduate Software Engineer - Media Engine",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7670367152357673221",
+  "category": "SWE",
+  "posted": "2026-08-12",
+  "date_posted": 1786572513,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|graduate software engineer media engine",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:b3b345f1-09df-4662-9599-550ea9653c34",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Large Language Model Post-training Engineer Graduate - Research & Product",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7670285949976201477",
+  "category": "ML",
+  "posted": "2026-08-12",
+  "date_posted": 1786572509,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|large language model post training engineer graduate research product",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:ac849011-1197-4917-aa7b-e4870ced33fa",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Software Engineer Graduate - Foundation Platform",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7670276769459456309",
+  "category": "SWE",
+  "posted": "2026-08-12",
+  "date_posted": 1786572509,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|software engineer graduate foundation platform",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:6eee6f4b-bc6f-4aab-87e5-c10dbbfed41a",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Software Engineer Graduate - Video-on-Demand Algorithm",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7670282906426476853",
+  "category": "SWE",
+  "posted": "2026-08-12",
+  "date_posted": 1786572509,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|software engineer graduate video on demand algorithm",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:cbc9cae5-131c-4da5-9664-90601d74f6de",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Software Engineer Graduate - Recommendation",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7672517471946000645",
+  "category": "SWE",
+  "posted": "2026-08-12",
+  "date_posted": 1786545323,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|software engineer graduate recommendation",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:8676c704-b2ee-4643-8fbc-9ad19fa89fa4",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Mall",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7672915427278457141",
+  "category": "ML",
+  "posted": "2026-08-12",
+  "date_posted": 1786545123,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|machine learning engineer graduate e commerce recommendation mall",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:4ec8e592-f297-479a-ab56-d80abf24fa27",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Machine Learning Engineer Graduate - TikTok Vertical Recommendation",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7672532275557583157",
+  "category": "ML",
+  "posted": "2026-08-12",
+  "date_posted": 1786545122,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|machine learning engineer graduate tiktok vertical recommendation",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:a09f224d-f684-4fb4-915b-6dbc5f486570",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Mall",
+  "location": "Seattle, WA",
+  "url": "https://lifeattiktok.com/search/7672911151560296709",
+  "category": "ML",
+  "posted": "2026-08-12",
+  "date_posted": 1786545121,
+  "active": false,
+  "locations": [
+   "Seattle, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|machine learning engineer graduate e commerce recommendation mall",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:b7fadd8a-1f88-4b03-9fa5-8befef1a3a26",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Backend Engineer Graduate - TikTok Vertical Recommendation Architecture - 2027 Start",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7672532801686571317",
+  "category": "SWE",
+  "posted": "2026-08-12",
+  "date_posted": 1786545102,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|backend engineer graduate tiktok vertical recommendation architecture 2027 start",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:d18e7a7d-54ff-4946-bca8-1bdb2a671a6f",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Big Data Engineer Graduate - TikTok Recommendation Architecture",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7672518398222387461",
+  "category": "ML",
+  "posted": "2026-08-12",
+  "date_posted": 1786545102,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|big data engineer graduate tiktok recommendation architecture",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:511e7c10-e092-4a5a-8187-fe5563536b99",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "AI Infrastructure Engineer Graduate - Recommendation & LLM",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7672654026594093317",
+  "category": "ML",
+  "posted": "2026-08-12",
+  "date_posted": 1786498242,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|ai infrastructure engineer graduate recommendation llm",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:408e20cf-c3dc-45af-b899-339fc8e2925a",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Foundation",
+  "location": "Seattle, WA",
+  "url": "https://lifeattiktok.com/search/7672880386574338309",
+  "category": "ML",
+  "posted": "2026-08-12",
+  "date_posted": 1786498240,
+  "active": false,
+  "locations": [
+   "Seattle, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|machine learning engineer graduate e commerce recommendation foundation",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:d97157b9-8f0c-4cfb-be47-a801be8548ae",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Foundation",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7672882500030138629",
+  "category": "ML",
+  "posted": "2026-08-12",
+  "date_posted": 1786498238,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|machine learning engineer graduate e commerce recommendation foundation",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
  },
  {
   "id": "simplify:3d753fc3-2bd4-4933-88e0-f2500926ed8b",
@@ -8108,6 +8256,84 @@
   "reason": "closed",
   "closed_at": 1792568905,
   "last_seen": 1792568905
+ },
+ {
+  "id": "simplify:d2423d18-b85e-42bc-91ad-3e14d9570554",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Recommendation Architecture AI/ML Infrastructure Engineer Graduate - Data-Arch-Tiktok Live",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7670876337129425205",
+  "category": "ML",
+  "posted": "2026-08-07",
+  "date_posted": 1786112667,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|recommendation architecture ai ml infrastructure engineer graduate data arch tiktok live",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:f555debe-b0d3-424f-b231-329a6d2df96a",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Backend Software Engineer Graduate - Data Lifecycle Management",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7670391173613160757",
+  "category": "SWE",
+  "posted": "2026-08-07",
+  "date_posted": 1786065503,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|backend software engineer graduate data lifecycle management",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
+ },
+ {
+  "id": "simplify:65374907-a79c-4477-928a-78fd06e99828",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Backend Software Engineer Graduate - Privacy and Security - Product",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7670387719826786565",
+  "category": "SWE",
+  "posted": "2026-08-07",
+  "date_posted": 1786065502,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|backend software engineer graduate privacy and security product",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796382359,
+  "last_seen": 1796382359
  },
  {
   "id": "simplify:da8a18fa-889f-40b2-aed8-e47cf70f8f15",
