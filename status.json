@@ -124,10 +124,15 @@
    {
     "s": "applied",
     "t": 1789401600
+   },
+   {
+    "s": "interview",
+    "t": 1796224172
    }
   ],
-  "s": "applied",
-  "t": 1789401600
+  "s": "interview",
+  "t": 1796224172,
+  "note": "Recruiter screen: Anne Ngo (Sr. Recruiter) asked Nov 22 for a 30-min chat; followed up Dec 2; not booked yet — https://meet.goodtime.io/w/atoms/anne.ngo/30-min-phone"
  },
  "manual:tn6yhm1z9urc": {
   "h": [
@@ -2614,7 +2619,8 @@
    }
   ],
   "s": "oa",
-  "t": 1793811087
+  "t": 1796411010,
+  "note": "Coderbyte C++ OA (re-sent Nov 27). Dec 4 12:08 PM ET: recruiter Manobi Mostafa told all candidates the new assessment was sent and to complete it now. No completion email as of Dec 4 2 PM ET. Link: https://coderbyte.com/sl-candidate?inviteKey=WIQxHyRUOF"
  },
  "manual:tnmvvvp2bdq1my": {
   "h": [
@@ -2751,10 +2757,19 @@
    {
     "s": "applied",
     "t": 1793814809
+   },
+   {
+    "s": "oa",
+    "t": 1795021200
+   },
+   {
+    "s": "rejected",
+    "t": 1796312760
    }
   ],
-  "s": "applied",
-  "t": 1793814809
+  "s": "rejected",
+  "t": 1796319275,
+  "note": "Nov 18 next-stage email (Classmarker MCQ + Codility invites Nov 23); application closed Dec 3 10:46 AM ET because the OAs weren't completed in time."
  },
  "manual:tnmw2f8a8krj2u": {
   "h": [
@@ -2996,5 +3011,805 @@
   ],
   "s": "applied",
   "t": 1792637210
+ },
+ "manual:tny6js6q3oi9cy": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1793984400
+   }
+  ],
+  "s": "applied",
+  "t": 1793984400
+ },
+ "manual:tno1mxntn1wf2x": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1793984400
+   }
+  ],
+  "s": "applied",
+  "t": 1793984400
+ },
+ "manual:tn1zxrrr0r4at9": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1793984400
+   }
+  ],
+  "s": "applied",
+  "t": 1793984400
+ },
+ "manual:tnxnllgcl6vqh9": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1793984400
+   }
+  ],
+  "s": "applied",
+  "t": 1793984400
+ },
+ "manual:tn9jv54r3ozbhb": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1793984400
+   }
+  ],
+  "s": "applied",
+  "t": 1793984400
+ },
+ "manual:tnk8qz2m5v9h4r": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1793984400
+   }
+  ],
+  "s": "applied",
+  "t": 1793984400
+ },
+ "manual:tn45a60k3ez00w": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1793984400
+   }
+  ],
+  "s": "applied",
+  "t": 1793984400
+ },
+ "manual:tnuf0r7hb0m0vr": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1793984400
+   }
+  ],
+  "s": "applied",
+  "t": 1793984400
+ },
+ "manual:tn7w2k9qx8p4zf": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1793984400
+   }
+  ],
+  "s": "applied",
+  "t": 1793984400
+ },
+ "manual:tn2xz1w40sdt1v": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1793984400
+   }
+  ],
+  "s": "applied",
+  "t": 1793984400
+ },
+ "manual:tnhu5xkgi7lmjo": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794070800
+   }
+  ],
+  "s": "applied",
+  "t": 1794070800
+ },
+ "manual:tne6wzw0pol55a": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794070800
+   }
+  ],
+  "s": "applied",
+  "t": 1794070800
+ },
+ "manual:tnk3o5ltbk6eod": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794070800
+   }
+  ],
+  "s": "applied",
+  "t": 1794070800
+ },
+ "manual:tn1l5mxhrlkgnf": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794070800
+   }
+  ],
+  "s": "applied",
+  "t": 1794070800
+ },
+ "manual:tnaja134dbt4n6": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794070800
+   }
+  ],
+  "s": "applied",
+  "t": 1794070800
+ },
+ "manual:tnb87j5asy93ta": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794070800
+   }
+  ],
+  "s": "applied",
+  "t": 1794070800
+ },
+ "manual:tn03gahu2uzvtd": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794070800
+   }
+  ],
+  "s": "applied",
+  "t": 1794070800
+ },
+ "manual:tn8fjf33w7mz6u": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794070800
+   }
+  ],
+  "s": "applied",
+  "t": 1794070800
+ },
+ "manual:tnejga8v7q7p7s": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794070800
+   }
+  ],
+  "s": "applied",
+  "t": 1794070800
+ },
+ "manual:tnb8xb2rmclgyy": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794070800
+   }
+  ],
+  "s": "applied",
+  "t": 1794070800
+ },
+ "manual:tnr9bz36dct6zd": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794070800
+   }
+  ],
+  "s": "applied",
+  "t": 1794070800
+ },
+ "manual:tnlb9w71fg2xua": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794070800
+   }
+  ],
+  "s": "applied",
+  "t": 1794070800
+ },
+ "manual:tn2kja7cqq2k6f": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794070800
+   }
+  ],
+  "s": "applied",
+  "t": 1794070800
+ },
+ "manual:tn4qs56g1pkinf": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794070800
+   }
+  ],
+  "s": "applied",
+  "t": 1794070800
+ },
+ "manual:tnixxb6nq6rsie": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794070800
+   }
+  ],
+  "s": "applied",
+  "t": 1794070800
+ },
+ "manual:tn7xn0todmds5r": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794243600
+   }
+  ],
+  "s": "applied",
+  "t": 1794243600
+ },
+ "manual:tnqnkdqt16dhsp": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794243600
+   }
+  ],
+  "s": "applied",
+  "t": 1794243600
+ },
+ "manual:tnm8kqjcaf9kbw": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794330000
+   }
+  ],
+  "s": "applied",
+  "t": 1794330000
+ },
+ "manual:tn32d9hmk6cv96": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794330000
+   }
+  ],
+  "s": "applied",
+  "t": 1794330000
+ },
+ "manual:tnkfirrifcaj87": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794330000
+   }
+  ],
+  "s": "applied",
+  "t": 1794330000
+ },
+ "manual:tn5v763qaa30hs": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794330000
+   }
+  ],
+  "s": "applied",
+  "t": 1794330000
+ },
+ "manual:tny9tl5t05i5oa": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794330000
+   }
+  ],
+  "s": "applied",
+  "t": 1794330000
+ },
+ "manual:tnd7rqcxlw7152": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794416400
+   }
+  ],
+  "s": "applied",
+  "t": 1794416400
+ },
+ "manual:tnz9je0fcieee1": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794416400
+   }
+  ],
+  "s": "applied",
+  "t": 1794416400
+ },
+ "manual:tn2c5swvhacr4x": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794416400
+   }
+  ],
+  "s": "applied",
+  "t": 1794416400
+ },
+ "manual:tn2gilei9xu39a": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794502800
+   }
+  ],
+  "s": "applied",
+  "t": 1794502800
+ },
+ "manual:tnha7017kzlga6": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794502800
+   }
+  ],
+  "s": "applied",
+  "t": 1794502800
+ },
+ "manual:tntxjzmatm6e8g": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794848400
+   }
+  ],
+  "s": "applied",
+  "t": 1794848400
+ },
+ "manual:tnpvmvb7ejvub0": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794848400
+   }
+  ],
+  "s": "applied",
+  "t": 1794848400
+ },
+ "manual:tnznoiqbqktm74": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794848400
+   }
+  ],
+  "s": "applied",
+  "t": 1794848400
+ },
+ "manual:tn7vux8ujmhvnc": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794848400
+   }
+  ],
+  "s": "applied",
+  "t": 1794848400
+ },
+ "manual:tn65j1z1g4m1v7": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794848400
+   }
+  ],
+  "s": "applied",
+  "t": 1794848400
+ },
+ "manual:tnunugpk7whhwa": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794848400
+   }
+  ],
+  "s": "applied",
+  "t": 1794848400
+ },
+ "manual:tnst81hynd56xh": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794848400
+   }
+  ],
+  "s": "applied",
+  "t": 1794848400
+ },
+ "manual:tntz4cy9fs9xbs": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794934800
+   }
+  ],
+  "s": "applied",
+  "t": 1794934800
+ },
+ "manual:tns45f9f3d76tg": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1794934800
+   }
+  ],
+  "s": "applied",
+  "t": 1794934800
+ },
+ "manual:tnebqmbx8z7ath": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1795021200
+   }
+  ],
+  "s": "applied",
+  "t": 1795021200
+ },
+ "manual:tno10drboqas03": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1795021200
+   }
+  ],
+  "s": "applied",
+  "t": 1795021200
+ },
+ "manual:tn8p27ixim8ydq": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1795021200
+   }
+  ],
+  "s": "applied",
+  "t": 1795021200
+ },
+ "manual:tnbolyefvbnm95": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1795194000
+   }
+  ],
+  "s": "applied",
+  "t": 1795194000
+ },
+ "manual:tnjhanmlty004f": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1795280400
+   }
+  ],
+  "s": "applied",
+  "t": 1795280400
+ },
+ "manual:tntyzahrydtx21": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1795280400
+   }
+  ],
+  "s": "applied",
+  "t": 1795280400
+ },
+ "manual:tn8swuj9h3oi21": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1795453200
+   }
+  ],
+  "s": "applied",
+  "t": 1795453200
+ },
+ "manual:tnx8ite3r57xm4": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1795453200
+   }
+  ],
+  "s": "applied",
+  "t": 1795453200
+ },
+ "manual:tnbbohsrlao3hm": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1795453200
+   }
+  ],
+  "s": "applied",
+  "t": 1795453200
+ },
+ "manual:tnmxmmvg9h4o52": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1795453200
+   }
+  ],
+  "s": "applied",
+  "t": 1795453200
+ },
+ "manual:tndt83yfecd860": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1795453200
+   }
+  ],
+  "s": "applied",
+  "t": 1795453200
+ },
+ "manual:tnt7h9fiz2b4xw": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1795539600
+   }
+  ],
+  "s": "applied",
+  "t": 1795539600
+ },
+ "manual:tnynfnz7kqo2ue": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1795626000
+   }
+  ],
+  "s": "applied",
+  "t": 1795626000
+ },
+ "manual:tnoexyb208r7vz": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1795626000
+   }
+  ],
+  "s": "applied",
+  "t": 1795626000
+ },
+ "manual:tncfalmv0t8rd7": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1795885200
+   }
+  ],
+  "s": "applied",
+  "t": 1795885200
+ },
+ "manual:tn7u6cpvia23gx": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796144400
+   }
+  ],
+  "s": "applied",
+  "t": 1796144400
+ },
+ "manual:tn03octlg962wr": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796230800
+   }
+  ],
+  "s": "applied",
+  "t": 1796230800
+ },
+ "manual:tngp06ods9dr36": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796230800
+   }
+  ],
+  "s": "applied",
+  "t": 1796230800
+ },
+ "manual:tn4x8wp99aktze": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796230800
+   }
+  ],
+  "s": "applied",
+  "t": 1796230800
+ },
+ "manual:tns52syi3eo0xl": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796230800
+   }
+  ],
+  "s": "applied",
+  "t": 1796230800
+ },
+ "manual:tnaybdhi52o88w": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796230800
+   }
+  ],
+  "s": "applied",
+  "t": 1796230800
+ },
+ "manual:tncg9cftb5v8f5": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796230800
+   }
+  ],
+  "s": "applied",
+  "t": 1796230800
+ },
+ "manual:tn257jdhy2lj6v": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796230800
+   }
+  ],
+  "s": "applied",
+  "t": 1796230800
+ },
+ "manual:tnmitu5z5wbmbx": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796230800
+   }
+  ],
+  "s": "applied",
+  "t": 1796230800
+ },
+ "manual:tnfr8ipus2ht4p": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796230800
+   }
+  ],
+  "s": "applied",
+  "t": 1796230800
+ },
+ "manual:tnsrzixx3o3pby": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796230800
+   }
+  ],
+  "s": "applied",
+  "t": 1796230800
+ },
+ "manual:tnstrf7uls21j5": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796230800
+   }
+  ],
+  "s": "applied",
+  "t": 1796230800
+ },
+ "manual:tn2j68cjmlbzxe": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796230800
+   }
+  ],
+  "s": "applied",
+  "t": 1796230800
+ },
+ "manual:tnvk2y0zl4udtb": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796230800
+   }
+  ],
+  "s": "applied",
+  "t": 1796230800
+ },
+ "manual:tnn6ull3t0sutk": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796230800
+   }
+  ],
+  "s": "applied",
+  "t": 1796230800
+ },
+ "manual:tnnsaurcsp036s": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796230800
+   }
+  ],
+  "s": "applied",
+  "t": 1796230800
+ },
+ "manual:tnizgqtwikennd": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796317200
+   }
+  ],
+  "s": "applied",
+  "t": 1796317200
+ },
+ "manual:tnnyf22m6hcbvi": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796317200
+   }
+  ],
+  "s": "applied",
+  "t": 1796317200
+ },
+ "manual:tnmtpyj4jfleli": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1796403600
+   }
+  ],
+  "s": "applied",
+  "t": 1796403600
  }
 }
