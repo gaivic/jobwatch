@@ -4,28 +4,28 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1796442061,
- "last_change": 1796442061,
+ "last_run": 1796477348,
+ "last_change": 1796477348,
  "last_result": "ok",
  "feed": {
-  "records": 18263,
-  "active": 3111,
-  "fetched_at": 1796442061,
+  "records": 18265,
+  "active": 3108,
+  "fetched_at": 1796477348,
   "attempts": 1
  },
  "counts": {
-  "active": 193,
-  "closed": 142,
+  "active": 192,
+  "closed": 143,
   "untracked": 0,
   "groups": 162,
   "companies": 39,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 0,
+  "closed_this_run": 1,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 134,
+  "category": 133,
   "phd": 141,
   "title": 13,
   "region": 37,
@@ -526,7 +526,7 @@
    "denied": 0
   },
   "microsoft": {
-   "active": 8,
+   "active": 7,
    "all_time": 35,
    "names": [
     "Microsoft"
