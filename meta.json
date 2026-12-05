@@ -4,33 +4,33 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1796382359,
- "last_change": 1796382359,
+ "last_run": 1796442061,
+ "last_change": 1796442061,
  "last_result": "ok",
  "feed": {
-  "records": 18289,
-  "active": 2909,
-  "fetched_at": 1796382359,
+  "records": 18263,
+  "active": 3111,
+  "fetched_at": 1796442061,
   "attempts": 1
  },
  "counts": {
-  "active": 142,
-  "closed": 190,
+  "active": 193,
+  "closed": 142,
   "untracked": 0,
-  "groups": 123,
-  "companies": 37,
+  "groups": 162,
+  "companies": 39,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 52,
+  "closed_this_run": 0,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 117,
-  "phd": 82,
+  "category": 134,
+  "phd": 141,
   "title": 13,
-  "region": 36,
+  "region": 37,
   "sponsorship": 0,
-  "age": 77
+  "age": 142
  },
  "keywords": {
   "adobe": {
@@ -54,8 +54,8 @@
    "denied": 0
   },
   "amazon": {
-   "active": 23,
-   "all_time": 33,
+   "active": 24,
+   "all_time": 34,
    "names": [
     "Amazon"
    ],
@@ -526,8 +526,8 @@
    "denied": 0
   },
   "microsoft": {
-   "active": 6,
-   "all_time": 34,
+   "active": 8,
+   "all_time": 35,
    "names": [
     "Microsoft"
    ],
@@ -768,9 +768,11 @@
    "denied": 0
   },
   "snap": {
-   "active": 0,
-   "all_time": 0,
-   "names": [],
+   "active": 1,
+   "all_time": 1,
+   "names": [
+    "Snap"
+   ],
    "denied": 0
   },
   "snowflake": {
@@ -822,9 +824,11 @@
    "denied": 0
   },
   "tiktok": {
-   "active": 0,
+   "active": 47,
    "all_time": 51,
-   "names": [],
+   "names": [
+    "TikTok"
+   ],
    "denied": 0
   },
   "together ai": {
