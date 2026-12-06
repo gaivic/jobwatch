@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[gaivic.github.io/jobwatch](https://gaivic.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_192 open new-grad roles at 39 companies · list last changed 2026-12-05 · scans every ~2 h_ · **[Open the tracker](https://gaivic.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 47 · Amazon 24 · ByteDance 22 · Apple 11 · NVIDIA 8 · Microsoft 7 · Anduril 6 · Shield AI 6 · …
+_191 open new-grad roles at 39 companies · list last changed 2026-12-06 · scans every ~2 h_ · **[Open the tracker](https://gaivic.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 47 · Amazon 24 · ByteDance 22 · Apple 11 · NVIDIA 8 · Anduril 6 · Microsoft 6 · Shield AI 6 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -324,19 +324,18 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Microsoft (7)</summary>
-
-- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [2](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [3](https://apply.careers.microsoft.com/careers/job/1970393556972217) · [4](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [5](https://apply.careers.microsoft.com/careers/job/1970393557053350) · [6](https://apply.careers.microsoft.com/careers/job/1970393557025694) — Annapolis Junction, MD; Redmond, WA; United States; Reston, VA; Redmond, WA, Reston, VA · posted 2026-12-04 · SWE · BS/MS
-- [Software Engineer-Securing AI](https://apply.careers.microsoft.com/careers/job/1970393557073425) — Redmond, WA · posted 2026-11-24 · SWE · BS/MS
-
-</details>
-<details open>
 <summary>Anduril (6)</summary>
 
 - [Early Career Firmware Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5246141007) — Costa Mesa, CA · posted 2026-09-22 · HW · BS/MS
 - [Software Engineer - Battlespace Awareness](https://boards.greenhouse.io/andurilindustries/jobs/5240165007) — Fort Collins, CO, Broomfield, CO · posted 2026-09-16 · SWE · BS
 - [Mission Software Engineer - Undersea Reconnaissance & Strike](https://boards.greenhouse.io/andurilindustries/jobs/5226473007) · [2](https://boards.greenhouse.io/andurilindustries/jobs/5226471007) · [3](https://boards.greenhouse.io/andurilindustries/jobs/5221253007) — Washington, DC; Boston, MA; Quincy, MA · posted 2026-09-01 · SWE
 - [Software Engineer - Tracking](https://boards.greenhouse.io/andurilindustries/jobs/5215629007) — Fort Collins, CO, Broomfield, CO · posted 2026-08-19 · SWE · BS
+
+</details>
+<details open>
+<summary>Microsoft (6)</summary>
+
+- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [2](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [3](https://apply.careers.microsoft.com/careers/job/1970393556972217) · [4](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [5](https://apply.careers.microsoft.com/careers/job/1970393557053350) · [6](https://apply.careers.microsoft.com/careers/job/1970393557025694) — Annapolis Junction, MD; Redmond, WA; United States; Reston, VA; Redmond, WA, Reston, VA · posted 2026-12-04 · SWE · BS/MS
 
 </details>
 <details open>
