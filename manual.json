@@ -5597,5 +5597,21 @@
   "locations": [
    "Remote US"
   ]
+ },
+ {
+  "id": "manual:tn5ysveqbnoiu3",
+  "company": "Pure Storage (Everpure)",
+  "title": "Software Engineer, Hyperscale CI and Testfleet Support",
+  "url": "https://job-boards.greenhouse.io/purestorage/jobs/8442717",
+  "location": "Santa Clara, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1796662800,
+  "active": true,
+  "manual": true,
+  "added": 1796662800,
+  "locations": [
+   "Santa Clara"
+  ]
  }
 ]
