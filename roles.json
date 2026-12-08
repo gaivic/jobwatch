@@ -1573,30 +1573,6 @@
   "reason": null
  },
  {
-  "id": "simplify:add2af69-d211-451e-87a2-8feb56317943",
-  "first_seen": 1793064693,
-  "company": "Microsoft",
-  "title": "Software Engineer",
-  "location": "Redmond, WA, Reston, VA",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557025694",
-  "category": "SWE",
-  "posted": "2026-10-26",
-  "date_posted": 1793054508,
-  "active": true,
-  "locations": [
-   "Redmond, WA",
-   "Reston, VA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "microsoft|software engineer",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:881a59a5-91b7-453d-a86e-a73f4684462e",
   "first_seen": 1793064693,
   "company": "Tesla",
@@ -6222,6 +6198,32 @@
   "reason": "closed",
   "closed_at": 1794419794,
   "last_seen": 1794419794
+ },
+ {
+  "id": "simplify:add2af69-d211-451e-87a2-8feb56317943",
+  "first_seen": 1793064693,
+  "company": "Microsoft",
+  "title": "Software Engineer",
+  "location": "Redmond, WA, Reston, VA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557025694",
+  "category": "SWE",
+  "posted": "2026-10-26",
+  "date_posted": 1793054508,
+  "active": false,
+  "locations": [
+   "Redmond, WA",
+   "Reston, VA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796755626,
+  "last_seen": 1796755626
  },
  {
   "id": "simplify:ffedf0e5-2d73-47af-aa9d-0ef0ae4b42d6",
