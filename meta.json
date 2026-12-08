@@ -4,38 +4,38 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1796658190,
- "last_change": 1796658190,
+ "last_run": 1796706662,
+ "last_change": 1796706662,
  "last_result": "ok",
  "feed": {
-  "records": 18044,
-  "active": 3089,
-  "fetched_at": 1796658190,
+  "records": 18101,
+  "active": 3107,
+  "fetched_at": 1796706662,
   "attempts": 1
  },
  "counts": {
   "active": 194,
-  "closed": 142,
+  "closed": 145,
   "untracked": 0,
   "groups": 164,
-  "companies": 39,
+  "companies": 38,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 0,
+  "closed_this_run": 3,
   "untracked_this_run": 0
  },
  "rejects": {
   "category": 134,
   "phd": 141,
-  "title": 13,
-  "region": 38,
+  "title": 15,
+  "region": 39,
   "sponsorship": 0,
   "age": 142
  },
  "keywords": {
   "adobe": {
-   "active": 5,
-   "all_time": 7,
+   "active": 7,
+   "all_time": 9,
    "names": [
     "Adobe"
    ],
@@ -85,14 +85,14 @@
   },
   "apple": {
    "active": 11,
-   "all_time": 17,
+   "all_time": 18,
    "names": [
     "Apple"
    ],
    "denied": 0
   },
   "applied intuition": {
-   "active": 5,
+   "active": 4,
    "all_time": 5,
    "names": [
     "Applied Intuition"
@@ -116,11 +116,9 @@
    "denied": 0
   },
   "aurora": {
-   "active": 1,
+   "active": 0,
    "all_time": 1,
-   "names": [
-    "Aurora Innovation"
-   ],
+   "names": [],
    "denied": 0
   },
   "balyasny": {
