@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[gaivic.github.io/jobwatch](https://gaivic.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_193 open new-grad roles at 38 companies · list last changed 2026-12-08 · scans every ~2 h_ · **[Open the tracker](https://gaivic.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 47 · Amazon 25 · ByteDance 22 · Apple 11 · NVIDIA 8 · Adobe 7 · Shield AI 7 · Anduril 6 · …
+_193 open new-grad roles at 38 companies · list last changed 2026-12-09 · scans every ~2 h_ · **[Open the tracker](https://gaivic.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 47 · Amazon 25 · ByteDance 22 · Apple 10 · NVIDIA 8 · Adobe 7 · Microsoft 7 · Shield AI 7 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -297,9 +297,8 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Apple (11)</summary>
+<summary>Apple (10)</summary>
 
-- [Home Energy Software Engineer](https://jobs.apple.com/en-us/details/200693245) — Cupertino, CA · posted 2026-12-07 · SWE · BS
 - [Engineer New Grad - Evolve - An Apple Services Rotation Program](https://jobs.apple.com/en-us/details/200695965) — Seattle, WA, NYC, Cupertino, CA · posted 2026-11-20 · SWE · BS/MS
 - [AR/VR Software Engineer - Spatial System UI - Vision Products Software](https://jobs.apple.com/en-us/details/200696147) — Sunnyvale, CA, Boulder, CO · posted 2026-11-20 · SWE · BS
 - [Darwin Runtime Engineer - Core OS](https://jobs.apple.com/en-us/details/200678840) — Cupertino, CA · posted 2026-11-11 · SWE · BS/MS
@@ -335,6 +334,13 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
+<summary>Microsoft (7)</summary>
+
+- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557113820) · [2](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [3](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [4](https://apply.careers.microsoft.com/careers/job/1970393556972217) · [5](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [6](https://apply.careers.microsoft.com/careers/job/1970393557053350) — Annapolis Junction, MD, Redmond, WA, Reston, VA; Annapolis Junction, MD; Redmond, WA; United States; Reston, VA · posted 2026-12-08 · SWE · BS/MS
+- [Software Engineering - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557114914) — United States · posted 2026-12-07 · SWE · BS/MS
+
+</details>
+<details open>
 <summary>Shield AI (7)</summary>
 
 - [Engineer 2 New Grad - Software - Autonomy Capabilities](https://jobs.ashbyhq.com/shield/24de5a65-86ce-4269-ad26-0a3e85b42eec/application?embed=true) — Arlington County, Arlington, VA, San Diego, CA · posted 2026-11-11 · HW · BS/MS/PhD
@@ -353,13 +359,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 - [Software Engineer - Battlespace Awareness](https://boards.greenhouse.io/andurilindustries/jobs/5240165007) — Fort Collins, CO, Broomfield, CO · posted 2026-09-16 · SWE · BS
 - [Mission Software Engineer - Undersea Reconnaissance & Strike](https://boards.greenhouse.io/andurilindustries/jobs/5226473007) · [2](https://boards.greenhouse.io/andurilindustries/jobs/5226471007) · [3](https://boards.greenhouse.io/andurilindustries/jobs/5221253007) — Washington, DC; Boston, MA; Quincy, MA · posted 2026-09-01 · SWE
 - [Software Engineer - Tracking](https://boards.greenhouse.io/andurilindustries/jobs/5215629007) — Fort Collins, CO, Broomfield, CO · posted 2026-08-19 · SWE · BS
-
-</details>
-<details open>
-<summary>Microsoft (6)</summary>
-
-- [Software Engineering - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557114914) — United States · posted 2026-12-07 · SWE · BS/MS
-- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [2](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [3](https://apply.careers.microsoft.com/careers/job/1970393556972217) · [4](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [5](https://apply.careers.microsoft.com/careers/job/1970393557053350) — Annapolis Junction, MD; Redmond, WA; United States; Reston, VA · posted 2026-12-04 · SWE · BS/MS
 
 </details>
 <details open>

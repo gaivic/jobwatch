@@ -4,20 +4,20 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1796755626,
- "last_change": 1796755626,
+ "last_run": 1796791974,
+ "last_change": 1796791974,
  "last_result": "ok",
  "feed": {
-  "records": 18119,
-  "active": 3113,
-  "fetched_at": 1796755626,
+  "records": 18178,
+  "active": 3139,
+  "fetched_at": 1796791974,
   "attempts": 1
  },
  "counts": {
   "active": 193,
-  "closed": 146,
+  "closed": 147,
   "untracked": 0,
-  "groups": 164,
+  "groups": 163,
   "companies": 38,
   "new_this_run": 0,
   "silent_known_this_run": 0,
@@ -25,8 +25,8 @@
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 135,
-  "phd": 141,
+  "category": 137,
+  "phd": 142,
   "title": 15,
   "region": 38,
   "sponsorship": 0,
@@ -84,7 +84,7 @@
    "denied": 0
   },
   "apple": {
-   "active": 11,
+   "active": 10,
    "all_time": 18,
    "names": [
     "Apple"
@@ -524,8 +524,8 @@
    "denied": 0
   },
   "microsoft": {
-   "active": 6,
-   "all_time": 36,
+   "active": 7,
+   "all_time": 37,
    "names": [
     "Microsoft"
    ],
