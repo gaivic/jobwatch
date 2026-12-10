@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[gaivic.github.io/jobwatch](https://gaivic.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_193 open new-grad roles at 38 companies · list last changed 2026-12-09 · scans every ~2 h_ · **[Open the tracker](https://gaivic.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 45 · Amazon 25 · ByteDance 23 · Apple 10 · Adobe 7 · Microsoft 7 · NVIDIA 7 · Shield AI 7 · …
+_196 open new-grad roles at 38 companies · list last changed 2026-12-10 · scans every ~2 h_ · **[Open the tracker](https://gaivic.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 45 · Amazon 27 · ByteDance 23 · Apple 11 · Microsoft 8 · NVIDIA 7 · Shield AI 7 · Adobe 6 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -244,8 +244,10 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details>
-<summary>Amazon (25)</summary>
+<summary>Amazon (27)</summary>
 
+- [Forward Deployed Engineer - AWS SDE Early Career](https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) — Boston, MA, Seattle, WA, East Palo Alto, CA · posted 2026-12-09 · SWE · BS
+- [Forward Deployed Engineer – Software Engineer Early Career](https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027) — Seattle, WA, Arlington County, Arlington, VA · posted 2026-12-09 · SWE · BS
 - [Software Development Engineer - AWS Neuron Graph Compiler](https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler) — Cupertino, CA · posted 2026-12-04 · SWE
 - [Software Developer Engineer](https://amazon.jobs/en/jobs/10616800/software-dev-engineer) — San Jose, CA, San José Province, San José, Costa Rica · posted 2026-11-30 · SWE · BS
 - [Front-End Engineer](https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us) — Seattle, WA · posted 2026-11-24 · SWE · BS
@@ -296,8 +298,9 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Apple (10)</summary>
+<summary>Apple (11)</summary>
 
+- [Home Energy Software Engineer](https://jobs.apple.com/en-us/details/200693245) — Cupertino, CA · posted 2026-12-07 · SWE · BS
 - [Engineer New Grad - Evolve - An Apple Services Rotation Program](https://jobs.apple.com/en-us/details/200695965) — Seattle, WA, NYC, Cupertino, CA · posted 2026-11-20 · SWE · BS/MS
 - [AR/VR Software Engineer - Spatial System UI - Vision Products Software](https://jobs.apple.com/en-us/details/200696147) — Sunnyvale, CA, Boulder, CO · posted 2026-11-20 · SWE · BS
 - [Darwin Runtime Engineer - Core OS](https://jobs.apple.com/en-us/details/200678840) — Cupertino, CA · posted 2026-11-11 · SWE · BS/MS
@@ -310,20 +313,11 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Adobe (7)</summary>
-
-- [Research Scientist New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587) — San Jose, CA · posted 2026-12-07 · ML · MS/PhD
-- [Research Scientist/Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582) — Seattle, WA · posted 2026-12-07 · ML · MS/PhD
-- [Machine Learning Engineer New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575) · [2](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085) — San Jose, CA; Seattle, WA, SF, Austin, TX · posted 2026-12-02 · ML · MS/PhD
-- [Research Scientist/Engineer New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589) · [2](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600) — San Jose, CA; SF · posted 2026-12-02 · ML · MS/PhD
-- [Software Engineer New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083) — Seattle, WA, SF, Austin, TX · posted 2026-09-24 · SWE · BS/MS
-
-</details>
-<details open>
-<summary>Microsoft (7)</summary>
+<summary>Microsoft (8)</summary>
 
 - [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557113820) · [2](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [3](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [4](https://apply.careers.microsoft.com/careers/job/1970393556972217) · [5](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [6](https://apply.careers.microsoft.com/careers/job/1970393557053350) — Annapolis Junction, MD, Redmond, WA, Reston, VA; Annapolis Junction, MD; Redmond, WA; United States; Reston, VA · posted 2026-12-08 · SWE · BS/MS
 - [Software Engineering - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557114914) — United States · posted 2026-12-07 · SWE · BS/MS
+- [Firmware Engineer](https://apply.careers.microsoft.com/careers/job/1970393557039426) — Redmond, WA, Mountain View, CA · posted 2026-10-30 · HW · BS/MS
 
 </details>
 <details open>
@@ -348,6 +342,15 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 - [Software Engineer 1 New Grad - Software - Autonomy Capabilities](https://jobs.ashbyhq.com/shield/955d48ad-9380-4621-91f4-51f3f093ac10/application?embed=true) — United States · posted 2026-11-08 · SWE · BS/MS/PhD
 - [Engineer 1 New Grad - Software Integration](https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252/application?embed=true) — Washington, DC · posted 2026-11-04 · HW · BS
 - [Autonomous Software Engineer New Grad](https://jobs.ashbyhq.com/shield/c0735824-2b3c-46a2-a888-99e7376a9606/application?embed=true) — San Diego, CA · posted 2026-11-03 · HW · BS/MS/PhD
+
+</details>
+<details open>
+<summary>Adobe (6)</summary>
+
+- [Research Scientist/Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582) — Seattle, WA · posted 2026-12-07 · ML · MS/PhD
+- [Machine Learning Engineer New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575) · [2](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085) — San Jose, CA; Seattle, WA, SF, Austin, TX · posted 2026-12-02 · ML · MS/PhD
+- [Research Scientist/Engineer New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589) · [2](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600) — San Jose, CA; SF · posted 2026-12-02 · ML · MS/PhD
+- [Software Engineer New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083) — Seattle, WA, SF, Austin, TX · posted 2026-09-24 · SWE · BS/MS
 
 </details>
 <details open>
