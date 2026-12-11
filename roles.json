@@ -1,5 +1,79 @@
 [
  {
+  "id": "simplify:d2f92f7f-1bdf-4b3d-ae01-3875a040704d",
+  "first_seen": 1796968701,
+  "company": "Apple",
+  "title": "AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software",
+  "location": "Sunnyvale, CA",
+  "url": "https://jobs.apple.com/en-us/details/200698930",
+  "category": "SWE",
+  "posted": "2026-12-11",
+  "date_posted": 1796947311,
+  "active": true,
+  "locations": [
+   "Sunnyvale, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "apple|ar vr applications engineer visionos spatial media vision products software",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:3168621f-69ad-4b8c-a676-123c23423068",
+  "first_seen": 1796968701,
+  "company": "Amazon",
+  "title": "Software Development Engineer - Robotics Manipulation and Automation",
+  "location": "Seattle, WA, North Reading, MA, Westborough, MA",
+  "url": "https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027",
+  "category": "HW",
+  "posted": "2026-12-10",
+  "date_posted": 1796945873,
+  "active": true,
+  "locations": [
+   "Seattle, WA",
+   "North Reading, MA",
+   "Westborough, MA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "amazon|software development engineer robotics manipulation and automation",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:1848ff70-3e41-44c2-9070-8e9091a9c9c8",
+  "first_seen": 1796968701,
+  "company": "Microsoft",
+  "title": "Software Engineer - Engineering Operations",
+  "location": "United States",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557113270",
+  "category": "SWE",
+  "posted": "2026-12-10",
+  "date_posted": 1796944249,
+  "active": true,
+  "locations": [
+   "United States"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer engineering operations",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:edb6c91f-a9bd-4c37-845b-ee36e97b561f",
   "first_seen": 1796898627,
   "company": "Amazon",
@@ -240,27 +314,6 @@
   "reason": null
  },
  {
-  "id": "simplify:4ddd3857-d361-49d5-8681-942b34a1fbb4",
-  "first_seen": 1796442061,
-  "company": "Amazon",
-  "title": "Software Development Engineer - AWS Neuron Graph Compiler",
-  "location": "Cupertino, CA",
-  "url": "https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler",
-  "category": "SWE",
-  "posted": "2026-12-04",
-  "date_posted": 1796425818,
-  "active": true,
-  "locations": [
-   "Cupertino, CA"
-  ],
-  "region": "US",
-  "degrees": [],
-  "sponsorship": "Other",
-  "group": "amazon|software development engineer aws neuron graph compiler",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:2d87d735-d33b-4a2f-9a1c-24a9656869f9",
   "first_seen": 1796442061,
   "company": "Snap",
@@ -305,29 +358,6 @@
   ],
   "sponsorship": "Other",
   "group": "nvidia|ai and quant devtech engineer new grad",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:268ed9d8-f151-4032-84d8-a484bce71f78",
-  "first_seen": 1796382359,
-  "company": "NVIDIA",
-  "title": "C++ Software Engineer New Grad - Chip Design Tools",
-  "location": "United States",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661",
-  "category": "SWE",
-  "posted": "2026-12-03",
-  "date_posted": 1796256000,
-  "active": true,
-  "locations": [
-   "United States"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "nvidia|c software engineer new grad chip design tools",
   "in_feed": true,
   "reason": null
  },
@@ -687,30 +717,6 @@
   ],
   "sponsorship": "Other",
   "group": "apple|engineer new grad evolve an apple services rotation program",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:b3468972-56ab-4076-a1ee-c523f1a719cd",
-  "first_seen": 1795180228,
-  "company": "Apple",
-  "title": "AR/VR Software Engineer - Spatial System UI - Vision Products Software",
-  "location": "Sunnyvale, CA, Boulder, CO",
-  "url": "https://jobs.apple.com/en-us/details/200696147",
-  "category": "SWE",
-  "posted": "2026-11-20",
-  "date_posted": 1795159460,
-  "active": true,
-  "locations": [
-   "Sunnyvale, CA",
-   "Boulder, CO"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "apple|ar vr software engineer spatial system ui vision products software",
   "in_feed": true,
   "reason": null
  },
@@ -3322,31 +3328,6 @@
   "reason": null
  },
  {
-  "id": "simplify:cbf7d7ce-dde5-4b9b-a5e3-9663654dbc2e",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Graduate Software Engineer - TikTok Search Data Infra",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7675829388634392837",
-  "category": "SWE",
-  "posted": "2026-08-20",
-  "date_posted": 1787190346,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|graduate software engineer tiktok search data infra",
-  "in_feed": true,
-  "reason": null,
-  "last_seen": 1796382359
- },
- {
   "id": "simplify:03168c7d-a3ff-4da7-9e0a-378b83a7de04",
   "first_seen": 1792475283,
   "company": "Susquehanna International Group",
@@ -4617,31 +4598,6 @@
   "reason": null
  },
  {
-  "id": "simplify:f555debe-b0d3-424f-b231-329a6d2df96a",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Backend Software Engineer Graduate - Data Lifecycle Management",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7670391173613160757",
-  "category": "SWE",
-  "posted": "2026-08-07",
-  "date_posted": 1786065503,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|backend software engineer graduate data lifecycle management",
-  "in_feed": true,
-  "reason": null,
-  "last_seen": 1796382359
- },
- {
   "id": "simplify:65374907-a79c-4477-928a-78fd06e99828",
   "first_seen": 1792475283,
   "company": "TikTok",
@@ -4789,6 +4745,29 @@
   "last_seen": 1796898627
  },
  {
+  "id": "simplify:4ddd3857-d361-49d5-8681-942b34a1fbb4",
+  "first_seen": 1796442061,
+  "company": "Amazon",
+  "title": "Software Development Engineer - AWS Neuron Graph Compiler",
+  "location": "Cupertino, CA",
+  "url": "https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler",
+  "category": "SWE",
+  "posted": "2026-12-04",
+  "date_posted": 1796425818,
+  "active": false,
+  "locations": [
+   "Cupertino, CA"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "amazon|software development engineer aws neuron graph compiler",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796968701,
+  "last_seen": 1796968701
+ },
+ {
   "id": "simplify:dbb07a3f-5d8e-4780-a9d1-5ba224ebc7de",
   "first_seen": 1796333787,
   "company": "Microsoft",
@@ -4864,6 +4843,31 @@
   "reason": "closed",
   "closed_at": 1796851346,
   "last_seen": 1796851346
+ },
+ {
+  "id": "simplify:268ed9d8-f151-4032-84d8-a484bce71f78",
+  "first_seen": 1796382359,
+  "company": "NVIDIA",
+  "title": "C++ Software Engineer New Grad - Chip Design Tools",
+  "location": "United States",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661",
+  "category": "SWE",
+  "posted": "2026-12-03",
+  "date_posted": 1796256000,
+  "active": false,
+  "locations": [
+   "United States"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "nvidia|c software engineer new grad chip design tools",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796968701,
+  "last_seen": 1796968701
  },
  {
   "id": "simplify:86b0406b-d6a9-463d-91b1-26f51cfb8bf9",
@@ -4966,6 +4970,32 @@
   "reason": "closed",
   "last_seen": 1796564522,
   "closed_at": 1796564522
+ },
+ {
+  "id": "simplify:b3468972-56ab-4076-a1ee-c523f1a719cd",
+  "first_seen": 1795180228,
+  "company": "Apple",
+  "title": "AR/VR Software Engineer - Spatial System UI - Vision Products Software",
+  "location": "Sunnyvale, CA, Boulder, CO",
+  "url": "https://jobs.apple.com/en-us/details/200696147",
+  "category": "SWE",
+  "posted": "2026-11-20",
+  "date_posted": 1795159460,
+  "active": false,
+  "locations": [
+   "Sunnyvale, CA",
+   "Boulder, CO"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "apple|ar vr software engineer spatial system ui vision products software",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796968701,
+  "last_seen": 1796968701
  },
  {
   "id": "simplify:542753ed-5d89-4aa7-855f-a20530ae5084",
@@ -8430,6 +8460,32 @@
   "last_seen": 1795574173
  },
  {
+  "id": "simplify:cbf7d7ce-dde5-4b9b-a5e3-9663654dbc2e",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Graduate Software Engineer - TikTok Search Data Infra",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7675829388634392837",
+  "category": "SWE",
+  "posted": "2026-08-20",
+  "date_posted": 1787190346,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|graduate software engineer tiktok search data infra",
+  "in_feed": false,
+  "reason": "closed",
+  "last_seen": 1796968701,
+  "closed_at": 1796968701
+ },
+ {
   "id": "simplify:c9dff2be-8f4e-4123-866d-9dac43703bd2",
   "first_seen": 1792475283,
   "company": "TikTok",
@@ -8607,6 +8663,32 @@
   "reason": "closed",
   "closed_at": 1792568905,
   "last_seen": 1792568905
+ },
+ {
+  "id": "simplify:f555debe-b0d3-424f-b231-329a6d2df96a",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Backend Software Engineer Graduate - Data Lifecycle Management",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7670391173613160757",
+  "category": "SWE",
+  "posted": "2026-08-07",
+  "date_posted": 1786065503,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|backend software engineer graduate data lifecycle management",
+  "in_feed": false,
+  "reason": "closed",
+  "last_seen": 1796968701,
+  "closed_at": 1796968701
  },
  {
   "id": "simplify:da8a18fa-889f-40b2-aed8-e47cf70f8f15",
