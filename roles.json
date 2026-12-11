@@ -1,5 +1,26 @@
 [
  {
+  "id": "simplify:20da7626-fb21-4296-9403-2ab3cd9b0492",
+  "first_seen": 1797032685,
+  "company": "Tesla",
+  "title": "Data Analyst - Production Control - Powerwall",
+  "location": "Sparks, NV",
+  "url": "https://www.tesla.com/careers/search/job/292493",
+  "category": "ML",
+  "posted": "2026-12-11",
+  "date_posted": 1797030638,
+  "active": true,
+  "locations": [
+   "Sparks, NV"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "tesla|data analyst production control powerwall",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:d2f92f7f-1bdf-4b3d-ae01-3875a040704d",
   "first_seen": 1796968701,
   "company": "Apple",
@@ -1549,30 +1570,6 @@
   ],
   "sponsorship": "Other",
   "group": "amazon|applied scientist north america sort centers amazon transportation services",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:4b410012-08f3-48f8-8a2a-d71ca89a4191",
-  "first_seen": 1793227338,
-  "company": "Amazon",
-  "title": "Software Developer Engineer - Product Knowledge Store",
-  "location": "Seattle, WA, United States",
-  "url": "https://amazon.jobs/en/jobs/10590471/software-dev-engineer-product-knowledge-store",
-  "category": "SWE",
-  "posted": "2026-10-28",
-  "date_posted": 1793226272,
-  "active": true,
-  "locations": [
-   "Seattle, WA",
-   "United States"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "amazon|software developer engineer product knowledge store",
   "in_feed": true,
   "reason": null
  },
@@ -3328,6 +3325,31 @@
   "reason": null
  },
  {
+  "id": "simplify:cbf7d7ce-dde5-4b9b-a5e3-9663654dbc2e",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Graduate Software Engineer - TikTok Search Data Infra",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7675829388634392837",
+  "category": "SWE",
+  "posted": "2026-08-20",
+  "date_posted": 1787190346,
+  "active": true,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|graduate software engineer tiktok search data infra",
+  "in_feed": true,
+  "reason": null,
+  "last_seen": 1796968701
+ },
+ {
   "id": "simplify:03168c7d-a3ff-4da7-9e0a-378b83a7de04",
   "first_seen": 1792475283,
   "company": "Susquehanna International Group",
@@ -4596,6 +4618,31 @@
   "group": "bytedance|research scientist graduate ml recommendation systems",
   "in_feed": true,
   "reason": null
+ },
+ {
+  "id": "simplify:f555debe-b0d3-424f-b231-329a6d2df96a",
+  "first_seen": 1792475283,
+  "company": "TikTok",
+  "title": "Backend Software Engineer Graduate - Data Lifecycle Management",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7670391173613160757",
+  "category": "SWE",
+  "posted": "2026-08-07",
+  "date_posted": 1786065503,
+  "active": true,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|backend software engineer graduate data lifecycle management",
+  "in_feed": true,
+  "reason": null,
+  "last_seen": 1796968701
  },
  {
   "id": "simplify:65374907-a79c-4477-928a-78fd06e99828",
@@ -6147,6 +6194,32 @@
   "reason": "closed",
   "closed_at": 1793404423,
   "last_seen": 1793404423
+ },
+ {
+  "id": "simplify:4b410012-08f3-48f8-8a2a-d71ca89a4191",
+  "first_seen": 1793227338,
+  "company": "Amazon",
+  "title": "Software Developer Engineer - Product Knowledge Store",
+  "location": "Seattle, WA, United States",
+  "url": "https://amazon.jobs/en/jobs/10590471/software-dev-engineer-product-knowledge-store",
+  "category": "SWE",
+  "posted": "2026-10-28",
+  "date_posted": 1793226272,
+  "active": false,
+  "locations": [
+   "Seattle, WA",
+   "United States"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "amazon|software developer engineer product knowledge store",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797032685,
+  "last_seen": 1797032685
  },
  {
   "id": "simplify:d60a7b28-15b3-470d-b806-5a0f00d2746b",
@@ -8460,32 +8533,6 @@
   "last_seen": 1795574173
  },
  {
-  "id": "simplify:cbf7d7ce-dde5-4b9b-a5e3-9663654dbc2e",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Graduate Software Engineer - TikTok Search Data Infra",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7675829388634392837",
-  "category": "SWE",
-  "posted": "2026-08-20",
-  "date_posted": 1787190346,
-  "active": false,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|graduate software engineer tiktok search data infra",
-  "in_feed": false,
-  "reason": "closed",
-  "last_seen": 1796968701,
-  "closed_at": 1796968701
- },
- {
   "id": "simplify:c9dff2be-8f4e-4123-866d-9dac43703bd2",
   "first_seen": 1792475283,
   "company": "TikTok",
@@ -8663,32 +8710,6 @@
   "reason": "closed",
   "closed_at": 1792568905,
   "last_seen": 1792568905
- },
- {
-  "id": "simplify:f555debe-b0d3-424f-b231-329a6d2df96a",
-  "first_seen": 1792475283,
-  "company": "TikTok",
-  "title": "Backend Software Engineer Graduate - Data Lifecycle Management",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7670391173613160757",
-  "category": "SWE",
-  "posted": "2026-08-07",
-  "date_posted": 1786065503,
-  "active": false,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|backend software engineer graduate data lifecycle management",
-  "in_feed": false,
-  "reason": "closed",
-  "last_seen": 1796968701,
-  "closed_at": 1796968701
  },
  {
   "id": "simplify:da8a18fa-889f-40b2-aed8-e47cf70f8f15",

@@ -4,33 +4,33 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1796968701,
- "last_change": 1796968701,
+ "last_run": 1797032685,
+ "last_change": 1797032685,
  "last_result": "ok",
  "feed": {
-  "records": 18090,
-  "active": 3064,
-  "fetched_at": 1796968701,
+  "records": 18042,
+  "active": 3074,
+  "fetched_at": 1797032685,
   "attempts": 1
  },
  "counts": {
-  "active": 194,
-  "closed": 154,
+  "active": 196,
+  "closed": 153,
   "untracked": 0,
-  "groups": 163,
+  "groups": 165,
   "companies": 38,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 5,
+  "closed_this_run": 1,
   "untracked_this_run": 0
  },
  "rejects": {
   "category": 139,
-  "phd": 135,
+  "phd": 141,
   "title": 15,
-  "region": 37,
+  "region": 38,
   "sponsorship": 0,
-  "age": 125
+  "age": 130
  },
  "keywords": {
   "adobe": {
@@ -54,7 +54,7 @@
    "denied": 0
   },
   "amazon": {
-   "active": 27,
+   "active": 26,
    "all_time": 37,
    "names": [
     "Amazon"
@@ -808,8 +808,8 @@
    "denied": 0
   },
   "tesla": {
-   "active": 2,
-   "all_time": 4,
+   "active": 3,
+   "all_time": 5,
    "names": [
     "Tesla"
    ],
@@ -822,7 +822,7 @@
    "denied": 0
   },
   "tiktok": {
-   "active": 43,
+   "active": 45,
    "all_time": 51,
    "names": [
     "TikTok"
