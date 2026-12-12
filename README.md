@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[gaivic.github.io/jobwatch](https://gaivic.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_196 open new-grad roles at 38 companies · list last changed 2026-12-11 · scans every ~2 h_ · **[Open the tracker](https://gaivic.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 45 · Amazon 26 · ByteDance 23 · Apple 11 · Microsoft 9 · Shield AI 7 · Adobe 6 · Anduril 6 · …
+_193 open new-grad roles at 37 companies · list last changed 2026-12-12 · scans every ~2 h_ · **[Open the tracker](https://gaivic.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 45 · Amazon 25 · ByteDance 23 · Apple 11 · Microsoft 9 · Shield AI 7 · Adobe 6 · Anduril 6 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -244,7 +244,7 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details>
-<summary>Amazon (26)</summary>
+<summary>Amazon (25)</summary>
 
 - [Software Development Engineer - Robotics Manipulation and Automation](https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027) — Seattle, WA, North Reading, MA, Westborough, MA · posted 2026-12-10 · HW · BS/MS/PhD
 - [Forward Deployed Engineer - AWS SDE Early Career](https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) — Boston, MA, Seattle, WA, East Palo Alto, CA · posted 2026-12-09 · SWE · BS
@@ -253,7 +253,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 - [Front-End Engineer](https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us) — Seattle, WA · posted 2026-11-24 · SWE · BS
 - [Software Development Engineer - Robotics](https://amazon.jobs/en/jobs/10607764/software-development-engineer-robotics-2027) · [2](https://amazon.jobs/en/jobs/10567489/software-development-engineer-robotics-early-career-2027) — Austin, TX, North Reading, MA, Westborough, MA; Seattle, WA, Nashville, TN, Austin, TX · posted 2026-11-18 · SWE · BS
 - [Software Development Engineer Early Career - Amazon Dedicated Cloud](https://amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc) — Seattle, WA, Jessup, MD, Arlington County, Arlington, VA · posted 2026-11-11 · SWE · BS/MS/PhD
-- [Systems Development Engineer - AWS Commerce Platform-ADC](https://amazon.jobs/en/jobs/10598815/systems-development-engineer-aws-commerce-platform-adc) — Denver, CO · posted 2026-11-06 · SWE · BS/MS/PhD
 - [Software Development Engineer – Early Career](https://amazon.jobs/en/jobs/10597803/software-development-engineer-amazon-leo-early-career-2027-us) — Redmond, WA · posted 2026-11-05 · SWE · BS/MS
 - [Software Development Engineer – Early Career - Embedded Systems](https://amazon.jobs/en/jobs/10598021/software-development-engineer-embedded-systems-amazon-leo-early-career-2027-us) · [2](https://amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us) — Redmond, WA, Northridge, LA; Seattle, WA, Cupertino, CA, United States · posted 2026-11-05 · HW · BS/MS
 - [Software Developer Engineer 1 - Security Platform](https://amazon.jobs/en/jobs/10597112/software-dev-engineer-i-security-platform) — Seattle, WA, SF, Irvine, CA · posted 2026-11-05 · SWE · BS
@@ -314,8 +313,8 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 <details open>
 <summary>Microsoft (9)</summary>
 
+- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557098591) · [2](https://apply.careers.microsoft.com/careers/job/1970393557113820) · [3](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [4](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [5](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [6](https://apply.careers.microsoft.com/careers/job/1970393557053350) — Annapolis Junction, MD, Redmond, WA, Reston, VA; Annapolis Junction, MD; Redmond, WA; United States; Reston, VA · posted 2026-12-11 · SWE · BS/MS
 - [Software Engineer - Engineering Operations](https://apply.careers.microsoft.com/careers/job/1970393557113270) — United States · posted 2026-12-10 · SWE · BS/MS
-- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557113820) · [2](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [3](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [4](https://apply.careers.microsoft.com/careers/job/1970393556972217) · [5](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [6](https://apply.careers.microsoft.com/careers/job/1970393557053350) — Annapolis Junction, MD, Redmond, WA, Reston, VA; Annapolis Junction, MD; Redmond, WA; United States; Reston, VA · posted 2026-12-08 · SWE · BS/MS
 - [Software Engineering - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557114914) — United States · posted 2026-12-07 · SWE · BS/MS
 - [Firmware Engineer](https://apply.careers.microsoft.com/careers/job/1970393557039426) — Redmond, WA, Mountain View, CA · posted 2026-10-30 · HW · BS/MS
 
@@ -391,15 +390,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Applied Intuition (4)</summary>
-
-- [Forward Deployed Engineer New Grad](https://jobs.ashbyhq.com/applied/31140958-d768-452c-8498-0b1c7f403943/application?embed=true) — Sunnyvale, CA · posted 2026-09-03 · SWE · BS/MS
-- [Software Engineer New Grad - December 2026](https://jobs.ashbyhq.com/applied/a837cbd6-9fe4-4d74-a2dc-84f602c40694/application?embed=true) — Ann Arbor, MI, Sunnyvale, CA · posted 2026-08-15 · SWE · BS/MS
-- [Software Integration Engineer New Grad](https://jobs.ashbyhq.com/applied/250080bd-10a8-4e5f-82b8-506029292d19/application?embed=true) — Sunnyvale, CA · posted 2026-08-15 · HW · BS/MS
-- [Embedded Software Engineer New Grad](https://jobs.ashbyhq.com/applied/6971d533-1536-448b-96b8-544ad5383f44/application?embed=true) — Sunnyvale, CA · posted 2026-08-15 · HW · BS/MS/PhD
-
-</details>
-<details open>
 <summary>Atlassian (4)</summary>
 
 - [Data Engineer New Grad](https://campus-americas.icims.com/jobs/25998/data-engineer%2c-2027-graduate-u.s/job) — Seattle, WA · posted 2026-10-05 · ML · BS/MS
@@ -413,6 +403,14 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 - [C++ Software Engineer New Grad](https://wolve.pinpointhq.com/en/postings/33228344-bcc7-4bcd-b3cb-22b60aaee82c?ats=pinpointhq) — Chicago, IL · posted 2026-11-09 · SWE · BS/MS
 - [Entry Level C++ Software Engineer](https://wolve.pinpointhq.com/en/postings/2b2e514b-4709-4897-960d-77909fe33ab8?ats=pinpointhq) · [2](https://wolve.pinpointhq.com/en/postings/1f33c89b-2592-498d-b45a-1b2092cf944e?ats=pinpointhq) · [3](https://wolve.pinpointhq.com/en/postings/e03d9864-a128-40ff-91b5-dfc9fd1b59d6?ats=pinpointhq) — Chicago, IL · posted 2026-09-18 · SWE · BS/MS
+
+</details>
+<details open>
+<summary>Applied Intuition (3)</summary>
+
+- [Forward Deployed Engineer New Grad](https://jobs.ashbyhq.com/applied/31140958-d768-452c-8498-0b1c7f403943/application?embed=true) — Sunnyvale, CA · posted 2026-09-03 · SWE · BS/MS
+- [Software Engineer New Grad - December 2026](https://jobs.ashbyhq.com/applied/a837cbd6-9fe4-4d74-a2dc-84f602c40694/application?embed=true) — Ann Arbor, MI, Sunnyvale, CA · posted 2026-08-15 · SWE · BS/MS
+- [Embedded Software Engineer New Grad](https://jobs.ashbyhq.com/applied/6971d533-1536-448b-96b8-544ad5383f44/application?embed=true) — Sunnyvale, CA · posted 2026-08-15 · HW · BS/MS/PhD
 
 </details>
 <details open>
@@ -533,12 +531,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 <summary>Snap (1)</summary>
 
 - [Embedded Software Engineer - Camera - Level 3](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1) — San Diego, CA · posted 2026-12-04 · HW · BS
-
-</details>
-<details open>
-<summary>The Voleon Group (1)</summary>
-
-- [Software Engineer - University Hire 2027](https://jobs.ashbyhq.com/voleon/d732fd5a-ac98-4985-9e60-d1d59f02a66c/application?embed=true) — Berkeley, CA, NYC · posted 2026-08-25 · SWE · BS
 
 </details>
 <details open>

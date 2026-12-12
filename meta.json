@@ -4,30 +4,30 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1797032685,
- "last_change": 1797032685,
+ "last_run": 1797087324,
+ "last_change": 1797087324,
  "last_result": "ok",
  "feed": {
-  "records": 18042,
-  "active": 3074,
-  "fetched_at": 1797032685,
+  "records": 18018,
+  "active": 3056,
+  "fetched_at": 1797087324,
   "attempts": 1
  },
  "counts": {
-  "active": 196,
-  "closed": 153,
+  "active": 193,
+  "closed": 157,
   "untracked": 0,
-  "groups": 165,
-  "companies": 38,
+  "groups": 162,
+  "companies": 37,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 1,
+  "closed_this_run": 4,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 139,
-  "phd": 141,
-  "title": 15,
+  "category": 141,
+  "phd": 142,
+  "title": 16,
   "region": 38,
   "sponsorship": 0,
   "age": 130
@@ -54,7 +54,7 @@
    "denied": 0
   },
   "amazon": {
-   "active": 26,
+   "active": 25,
    "all_time": 37,
    "names": [
     "Amazon"
@@ -92,7 +92,7 @@
    "denied": 0
   },
   "applied intuition": {
-   "active": 4,
+   "active": 3,
    "all_time": 5,
    "names": [
     "Applied Intuition"
@@ -525,7 +525,7 @@
   },
   "microsoft": {
    "active": 9,
-   "all_time": 38,
+   "all_time": 39,
    "names": [
     "Microsoft"
    ],
@@ -888,11 +888,9 @@
    "denied": 0
   },
   "voleon": {
-   "active": 1,
+   "active": 0,
    "all_time": 1,
-   "names": [
-    "The Voleon Group"
-   ],
+   "names": [],
    "denied": 0
   },
   "waabi": {

@@ -1,5 +1,31 @@
 [
  {
+  "id": "simplify:79abb93c-c539-4c40-bad2-ceb6b9fb4102",
+  "first_seen": 1797087324,
+  "company": "Microsoft",
+  "title": "Software Engineer",
+  "location": "Annapolis Junction, MD, Redmond, WA, Reston, VA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
+  "category": "SWE",
+  "posted": "2026-12-11",
+  "date_posted": 1797032338,
+  "active": true,
+  "locations": [
+   "Annapolis Junction, MD",
+   "Redmond, WA",
+   "Reston, VA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:20da7626-fb21-4296-9403-2ab3cd9b0492",
   "first_seen": 1797032685,
   "company": "Tesla",
@@ -452,30 +478,6 @@
   ],
   "sponsorship": "Other",
   "group": "tesla|firmware software development engineer si hardware",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:8e0d5348-1daa-4067-bb02-d5f4da33e06a",
-  "first_seen": 1796247814,
-  "company": "Microsoft",
-  "title": "Software Engineer",
-  "location": "Redmond, WA",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
-  "category": "SWE",
-  "posted": "2026-12-02",
-  "date_posted": 1796197963,
-  "active": true,
-  "locations": [
-   "Redmond, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "microsoft|software engineer",
   "in_feed": true,
   "reason": null
  },
@@ -1126,35 +1128,6 @@
   "in_feed": true,
   "reason": null,
   "last_seen": 1794762949
- },
- {
-  "id": "simplify:e7b2cc70-862f-4045-bc00-627e408d80b1",
-  "first_seen": 1794016832,
-  "company": "Amazon",
-  "title": "Systems Development Engineer - AWS Commerce Platform-ADC",
-  "location": "Denver, CO",
-  "url": "https://amazon.jobs/en/jobs/10598815/systems-development-engineer-aws-commerce-platform-adc",
-  "category": "SWE",
-  "posted": "2026-11-06",
-  "date_posted": 1794008658,
-  "active": true,
-  "locations": [
-   "Denver, CO"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's",
-   "MBA",
-   "PharmD",
-   "PhD",
-   "Associate's"
-  ],
-  "sponsorship": "Other",
-  "group": "amazon|systems development engineer aws commerce platform adc",
-  "in_feed": true,
-  "reason": null,
-  "last_seen": 1795370027
  },
  {
   "id": "simplify:5b152919-6dd2-49e1-9338-9bec77d7fdd3",
@@ -3206,30 +3179,6 @@
   "last_seen": 1796382359
  },
  {
-  "id": "simplify:22286d2e-ab8f-421b-9e32-02038a5bffa4",
-  "first_seen": 1792475283,
-  "company": "The Voleon Group",
-  "title": "Software Engineer - University Hire 2027",
-  "location": "Berkeley, CA, NYC",
-  "url": "https://jobs.ashbyhq.com/voleon/d732fd5a-ac98-4985-9e60-d1d59f02a66c/application?embed=true",
-  "category": "SWE",
-  "posted": "2026-08-25",
-  "date_posted": 1787692907,
-  "active": true,
-  "locations": [
-   "Berkeley, CA",
-   "NYC"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "the voleon group|software engineer university hire 2027",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:157b6bc2-6368-407f-9ba7-8af25443d0be",
   "first_seen": 1792475283,
   "company": "Anduril",
@@ -3638,30 +3587,6 @@
   ],
   "sponsorship": "Other",
   "group": "applied intuition|software engineer new grad december 2026",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:549f3df3-0ef0-4157-8a32-ee4acfbb3080",
-  "first_seen": 1792475283,
-  "company": "Applied Intuition",
-  "title": "Software Integration Engineer New Grad",
-  "location": "Sunnyvale, CA",
-  "url": "https://jobs.ashbyhq.com/applied/250080bd-10a8-4e5f-82b8-506029292d19/application?embed=true",
-  "category": "HW",
-  "posted": "2026-08-15",
-  "date_posted": 1786754505,
-  "active": true,
-  "locations": [
-   "Sunnyvale, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "applied intuition|software integration engineer new grad",
   "in_feed": true,
   "reason": null
  },
@@ -4942,6 +4867,32 @@
   "closed_at": 1796851346
  },
  {
+  "id": "simplify:8e0d5348-1daa-4067-bb02-d5f4da33e06a",
+  "first_seen": 1796247814,
+  "company": "Microsoft",
+  "title": "Software Engineer",
+  "location": "Redmond, WA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393556972217",
+  "category": "SWE",
+  "posted": "2026-12-02",
+  "date_posted": 1796197963,
+  "active": false,
+  "locations": [
+   "Redmond, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797087324,
+  "last_seen": 1797087324
+ },
+ {
   "id": "simplify:cff3ff4e-4715-480b-b754-520ffd3968d5",
   "first_seen": 1796247814,
   "company": "Amazon",
@@ -5779,6 +5730,36 @@
   "reason": "closed",
   "closed_at": 1794344060,
   "last_seen": 1794344060
+ },
+ {
+  "id": "simplify:e7b2cc70-862f-4045-bc00-627e408d80b1",
+  "first_seen": 1794016832,
+  "company": "Amazon",
+  "title": "Systems Development Engineer - AWS Commerce Platform-ADC",
+  "location": "Denver, CO",
+  "url": "https://amazon.jobs/en/jobs/10598815/systems-development-engineer-aws-commerce-platform-adc",
+  "category": "SWE",
+  "posted": "2026-11-06",
+  "date_posted": 1794008658,
+  "active": false,
+  "locations": [
+   "Denver, CO"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "MBA",
+   "PharmD",
+   "PhD",
+   "Associate's"
+  ],
+  "sponsorship": "Other",
+  "group": "amazon|systems development engineer aws commerce platform adc",
+  "in_feed": false,
+  "reason": "closed",
+  "last_seen": 1797087324,
+  "closed_at": 1797087324
  },
  {
   "id": "simplify:8d9f37dc-7e91-4b54-8583-f266af7d0c8a",
@@ -8454,6 +8435,32 @@
   "last_seen": 1793896399
  },
  {
+  "id": "simplify:22286d2e-ab8f-421b-9e32-02038a5bffa4",
+  "first_seen": 1792475283,
+  "company": "The Voleon Group",
+  "title": "Software Engineer - University Hire 2027",
+  "location": "Berkeley, CA, NYC",
+  "url": "https://jobs.ashbyhq.com/voleon/d732fd5a-ac98-4985-9e60-d1d59f02a66c/application?embed=true",
+  "category": "SWE",
+  "posted": "2026-08-25",
+  "date_posted": 1787692907,
+  "active": false,
+  "locations": [
+   "Berkeley, CA",
+   "NYC"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "the voleon group|software engineer university hire 2027",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797087324,
+  "last_seen": 1797087324
+ },
+ {
   "id": "simplify:ce9b5601-f631-40d5-93f2-c131bea80fdd",
   "first_seen": 1792475283,
   "company": "AQR Capital Management",
@@ -8583,6 +8590,32 @@
   "reason": "closed",
   "closed_at": 1796706662,
   "last_seen": 1796706662
+ },
+ {
+  "id": "simplify:549f3df3-0ef0-4157-8a32-ee4acfbb3080",
+  "first_seen": 1792475283,
+  "company": "Applied Intuition",
+  "title": "Software Integration Engineer New Grad",
+  "location": "Sunnyvale, CA",
+  "url": "https://jobs.ashbyhq.com/applied/250080bd-10a8-4e5f-82b8-506029292d19/application?embed=true",
+  "category": "HW",
+  "posted": "2026-08-15",
+  "date_posted": 1786754505,
+  "active": false,
+  "locations": [
+   "Sunnyvale, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "applied intuition|software integration engineer new grad",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797087324,
+  "last_seen": 1797087324
  },
  {
   "id": "simplify:203b29e3-691b-4bd0-b6b9-67ee0cd10daf",
