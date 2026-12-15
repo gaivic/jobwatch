@@ -5613,5 +5613,21 @@
   "locations": [
    "Santa Clara"
   ]
+ },
+ {
+  "id": "manual:tnbh5lwzuye955",
+  "company": "TXSE",
+  "title": "Core Exchange Developer",
+  "url": "https://jobs.lever.co/txse/5853e3e9-24d2-4c36-b23f-d527fa911a21",
+  "location": "Dallas, TX",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797267600,
+  "active": true,
+  "manual": true,
+  "added": 1797267600,
+  "locations": [
+   "Dallas"
+  ]
  }
 ]
