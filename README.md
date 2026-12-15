@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[gaivic.github.io/jobwatch](https://gaivic.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_193 open new-grad roles at 37 companies · list last changed 2026-12-12 · scans every ~2 h_ · **[Open the tracker](https://gaivic.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 45 · Amazon 25 · ByteDance 23 · Apple 11 · Microsoft 9 · Shield AI 7 · Adobe 6 · Anduril 6 · …
+_193 open new-grad roles at 36 companies · list last changed 2026-12-15 · scans every ~2 h_ · **[Open the tracker](https://gaivic.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 45 · Amazon 25 · ByteDance 23 · Apple 12 · Microsoft 8 · Anduril 7 · Shield AI 7 · Adobe 6 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -296,8 +296,9 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Apple (11)</summary>
+<summary>Apple (12)</summary>
 
+- [Embedded Systems Engineer](https://jobs.apple.com/en-us/details/200698884) — Austin, TX · posted 2026-12-15 · HW · BS
 - [AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software](https://jobs.apple.com/en-us/details/200698930) — Sunnyvale, CA · posted 2026-12-11 · SWE · BS
 - [Home Energy Software Engineer](https://jobs.apple.com/en-us/details/200693245) — Cupertino, CA · posted 2026-12-07 · SWE · BS
 - [Engineer New Grad - Evolve - An Apple Services Rotation Program](https://jobs.apple.com/en-us/details/200695965) — Seattle, WA, NYC, Cupertino, CA · posted 2026-11-20 · SWE · BS/MS
@@ -311,12 +312,20 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Microsoft (9)</summary>
+<summary>Microsoft (8)</summary>
 
-- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557098591) · [2](https://apply.careers.microsoft.com/careers/job/1970393557113820) · [3](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [4](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [5](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [6](https://apply.careers.microsoft.com/careers/job/1970393557053350) — Annapolis Junction, MD, Redmond, WA, Reston, VA; Annapolis Junction, MD; Redmond, WA; United States; Reston, VA · posted 2026-12-11 · SWE · BS/MS
-- [Software Engineer - Engineering Operations](https://apply.careers.microsoft.com/careers/job/1970393557113270) — United States · posted 2026-12-10 · SWE · BS/MS
+- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557098591) · [2](https://apply.careers.microsoft.com/careers/job/1970393557113820) · [3](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [4](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [5](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [6](https://apply.careers.microsoft.com/careers/job/1970393557053350) · [7](https://apply.careers.microsoft.com/careers/job/1970393557025694) — Annapolis Junction, MD, Redmond, WA, Reston, VA; Annapolis Junction, MD; Redmond, WA; United States; Reston, VA; Redmond, WA, Reston, VA · posted 2026-12-11 · SWE · BS/MS
 - [Software Engineering - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557114914) — United States · posted 2026-12-07 · SWE · BS/MS
-- [Firmware Engineer](https://apply.careers.microsoft.com/careers/job/1970393557039426) — Redmond, WA, Mountain View, CA · posted 2026-10-30 · HW · BS/MS
+
+</details>
+<details open>
+<summary>Anduril (7)</summary>
+
+- [Early Career Business Operations Analyst - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5271811007) — Seattle, WA, Washington, DC, Costa Mesa, CA · posted 2026-10-21 · ML · BS/MS
+- [Early Career Firmware Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5246141007) — Costa Mesa, CA · posted 2026-09-22 · HW · BS/MS
+- [Software Engineer - Battlespace Awareness](https://boards.greenhouse.io/andurilindustries/jobs/5240165007) — Fort Collins, CO, Broomfield, CO · posted 2026-09-16 · SWE · BS
+- [Mission Software Engineer - Undersea Reconnaissance & Strike](https://boards.greenhouse.io/andurilindustries/jobs/5226473007) · [2](https://boards.greenhouse.io/andurilindustries/jobs/5226471007) · [3](https://boards.greenhouse.io/andurilindustries/jobs/5221253007) — Washington, DC; Boston, MA; Quincy, MA · posted 2026-09-01 · SWE
+- [Software Engineer - Tracking](https://boards.greenhouse.io/andurilindustries/jobs/5215629007) — Fort Collins, CO, Broomfield, CO · posted 2026-08-19 · SWE · BS
 
 </details>
 <details open>
@@ -338,15 +347,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 - [Machine Learning Engineer New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575) · [2](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085) — San Jose, CA; Seattle, WA, SF, Austin, TX · posted 2026-12-02 · ML · MS/PhD
 - [Research Scientist/Engineer New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589) · [2](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600) — San Jose, CA; SF · posted 2026-12-02 · ML · MS/PhD
 - [Software Engineer New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083) — Seattle, WA, SF, Austin, TX · posted 2026-09-24 · SWE · BS/MS
-
-</details>
-<details open>
-<summary>Anduril (6)</summary>
-
-- [Early Career Firmware Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5246141007) — Costa Mesa, CA · posted 2026-09-22 · HW · BS/MS
-- [Software Engineer - Battlespace Awareness](https://boards.greenhouse.io/andurilindustries/jobs/5240165007) — Fort Collins, CO, Broomfield, CO · posted 2026-09-16 · SWE · BS
-- [Mission Software Engineer - Undersea Reconnaissance & Strike](https://boards.greenhouse.io/andurilindustries/jobs/5226473007) · [2](https://boards.greenhouse.io/andurilindustries/jobs/5226471007) · [3](https://boards.greenhouse.io/andurilindustries/jobs/5221253007) — Washington, DC; Boston, MA; Quincy, MA · posted 2026-09-01 · SWE
-- [Software Engineer - Tracking](https://boards.greenhouse.io/andurilindustries/jobs/5215629007) — Fort Collins, CO, Broomfield, CO · posted 2026-08-19 · SWE · BS
 
 </details>
 <details open>
@@ -401,8 +401,8 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 <details open>
 <summary>Wolverine Trading (4)</summary>
 
+- [Entry Level C++ Software Engineer](https://wolve.pinpointhq.com/en/postings/942c46cb-5ba6-4902-b2e2-b982335603f7?ats=pinpointhq) · [2](https://wolve.pinpointhq.com/en/postings/2b2e514b-4709-4897-960d-77909fe33ab8?ats=pinpointhq) · [3](https://wolve.pinpointhq.com/en/postings/e03d9864-a128-40ff-91b5-dfc9fd1b59d6?ats=pinpointhq) — Chicago, IL · posted 2026-12-14 · SWE · BS/MS
 - [C++ Software Engineer New Grad](https://wolve.pinpointhq.com/en/postings/33228344-bcc7-4bcd-b3cb-22b60aaee82c?ats=pinpointhq) — Chicago, IL · posted 2026-11-09 · SWE · BS/MS
-- [Entry Level C++ Software Engineer](https://wolve.pinpointhq.com/en/postings/2b2e514b-4709-4897-960d-77909fe33ab8?ats=pinpointhq) · [2](https://wolve.pinpointhq.com/en/postings/1f33c89b-2592-498d-b45a-1b2092cf944e?ats=pinpointhq) · [3](https://wolve.pinpointhq.com/en/postings/e03d9864-a128-40ff-91b5-dfc9fd1b59d6?ats=pinpointhq) — Chicago, IL · posted 2026-09-18 · SWE · BS/MS
 
 </details>
 <details open>
@@ -411,14 +411,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 - [Forward Deployed Engineer New Grad](https://jobs.ashbyhq.com/applied/31140958-d768-452c-8498-0b1c7f403943/application?embed=true) — Sunnyvale, CA · posted 2026-09-03 · SWE · BS/MS
 - [Software Engineer New Grad - December 2026](https://jobs.ashbyhq.com/applied/a837cbd6-9fe4-4d74-a2dc-84f602c40694/application?embed=true) — Ann Arbor, MI, Sunnyvale, CA · posted 2026-08-15 · SWE · BS/MS
 - [Embedded Software Engineer New Grad](https://jobs.ashbyhq.com/applied/6971d533-1536-448b-96b8-544ad5383f44/application?embed=true) — Sunnyvale, CA · posted 2026-08-15 · HW · BS/MS/PhD
-
-</details>
-<details open>
-<summary>Tesla (3)</summary>
-
-- [Data Analyst - Production Control - Powerwall](https://www.tesla.com/careers/search/job/292493) — Sparks, NV · posted 2026-12-11 · ML
-- [Firmware Software Development Engineer - SI Hardware](https://www.tesla.com/careers/search/job/291734) — Austin, TX · posted 2026-12-02 · HW · BS
-- [Data Collection Coordinator - Optimus](https://www.tesla.com/careers/search/job/257533) — Fremont, CA · posted 2026-10-26 · ML
 
 </details>
 <details open>
@@ -436,10 +428,23 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
+<summary>Snap (2)</summary>
+
+- [Embedded Software Engineer - Camera - Level 3](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1) · [2](https://snapchat.wd1.myworkdayjobs.com/sourced/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694) — San Diego, CA · posted 2026-12-04 · HW · BS
+
+</details>
+<details open>
 <summary>Stripe (2)</summary>
 
 - [Product Manager New Grad](https://stripe.com/jobs/search?gh_jid=7737124) — Seattle, WA, SF, NYC · posted 2026-09-16 · SWE · BS
 - [Software Engineer New Grad](https://stripe.com/jobs/search?gh_jid=8128744) — Seattle, WA, SF, NYC · posted 2026-09-01 · SWE · BS/MS
+
+</details>
+<details open>
+<summary>Tesla (2)</summary>
+
+- [Firmware Software Development Engineer - SI Hardware](https://www.tesla.com/careers/search/job/291734) — Austin, TX · posted 2026-12-02 · HW · BS
+- [Data Collection Coordinator - Optimus](https://www.tesla.com/careers/search/job/257533) — Fremont, CA · posted 2026-10-26 · ML
 
 </details>
 <details open>
@@ -468,12 +473,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Bridgewater Associates (1)</summary>
-
-- [Trading Associate](https://job-boards.greenhouse.io/bridgewater89/jobs/8750718002) — Westport, CT · posted 2026-08-26 · Quant · BS
-
-</details>
-<details open>
 <summary>DoorDash (1)</summary>
 
 - [Software Engineer 1 - Entry-Level](https://job-boards.greenhouse.io/doordashusa/jobs/8163709) — Seattle, WA, SF, LA · posted 2026-09-04 · SWE · BS/MS
@@ -488,7 +487,7 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 <details open>
 <summary>Google (1)</summary>
 
-- [Research Engineer](https://www.google.com/about/careers/applications/jobs/results/114077679900074694) — Mountain View, CA · posted 2026-09-11 · ML
+- [Research Engineer - Polaris](https://www.google.com/about/careers/applications/jobs/results/93417524359504582) — Mountain View, CA · posted 2026-12-14 · ML
 
 </details>
 <details open>
@@ -525,12 +524,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 <summary>Perplexity AI (1)</summary>
 
 - [Member of Technical Staff - Software Engineer - AI Policy and Strategic Initiatives](https://jobs.ashbyhq.com/perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0/application?embed=true) — Washington, DC, SF · posted 2026-11-30 · SWE
-
-</details>
-<details open>
-<summary>Snap (1)</summary>
-
-- [Embedded Software Engineer - Camera - Level 3](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1) — San Diego, CA · posted 2026-12-04 · HW · BS
 
 </details>
 <details open>

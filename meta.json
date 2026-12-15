@@ -4,31 +4,31 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1797206057,
- "last_change": 1797087324,
- "last_result": "ok-no-change",
+ "last_run": 1797338902,
+ "last_change": 1797338902,
+ "last_result": "ok",
  "feed": {
-  "records": 17881,
-  "active": 3047,
-  "fetched_at": 1797206057,
+  "records": 17856,
+  "active": 3088,
+  "fetched_at": 1797338902,
   "attempts": 1
  },
  "counts": {
   "active": 193,
-  "closed": 157,
+  "closed": 162,
   "untracked": 0,
-  "groups": 162,
-  "companies": 37,
+  "groups": 160,
+  "companies": 36,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 0,
+  "closed_this_run": 6,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 141,
-  "phd": 140,
-  "title": 16,
-  "region": 38,
+  "category": 140,
+  "phd": 139,
+  "title": 17,
+  "region": 37,
   "sponsorship": 0,
   "age": 130
  },
@@ -62,8 +62,8 @@
    "denied": 0
   },
   "anduril": {
-   "active": 6,
-   "all_time": 10,
+   "active": 7,
+   "all_time": 11,
    "names": [
     "Anduril"
    ],
@@ -84,8 +84,8 @@
    "denied": 0
   },
   "apple": {
-   "active": 11,
-   "all_time": 19,
+   "active": 12,
+   "all_time": 20,
    "names": [
     "Apple"
    ],
@@ -160,11 +160,9 @@
    "denied": 0
   },
   "bridgewater": {
-   "active": 1,
+   "active": 0,
    "all_time": 2,
-   "names": [
-    "Bridgewater Associates"
-   ],
+   "names": [],
    "denied": 0
   },
   "bytedance": {
@@ -391,7 +389,7 @@
   },
   "google": {
    "active": 1,
-   "all_time": 2,
+   "all_time": 3,
    "names": [
     "Google"
    ],
@@ -524,7 +522,7 @@
    "denied": 0
   },
   "microsoft": {
-   "active": 9,
+   "active": 8,
    "all_time": 39,
    "names": [
     "Microsoft"
@@ -766,8 +764,8 @@
    "denied": 0
   },
   "snap": {
-   "active": 1,
-   "all_time": 1,
+   "active": 2,
+   "all_time": 2,
    "names": [
     "Snap"
    ],
@@ -808,7 +806,7 @@
    "denied": 0
   },
   "tesla": {
-   "active": 3,
+   "active": 2,
    "all_time": 5,
    "names": [
     "Tesla"
@@ -927,7 +925,7 @@
   },
   "wolverine": {
    "active": 4,
-   "all_time": 5,
+   "all_time": 6,
    "names": [
     "Wolverine Trading"
    ],
