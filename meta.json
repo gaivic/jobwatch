@@ -4,31 +4,31 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1797404530,
- "last_change": 1797404530,
+ "last_run": 1797447570,
+ "last_change": 1797447570,
  "last_result": "ok",
  "feed": {
-  "records": 17919,
-  "active": 3103,
-  "fetched_at": 1797404530,
+  "records": 17907,
+  "active": 3084,
+  "fetched_at": 1797447570,
   "attempts": 1
  },
  "counts": {
-  "active": 196,
-  "closed": 162,
+  "active": 194,
+  "closed": 164,
   "untracked": 0,
   "groups": 163,
-  "companies": 36,
+  "companies": 35,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 1,
+  "closed_this_run": 3,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 141,
-  "phd": 140,
-  "title": 17,
-  "region": 37,
+  "category": 139,
+  "phd": 141,
+  "title": 16,
+  "region": 38,
   "sponsorship": 0,
   "age": 131
  },
@@ -54,7 +54,7 @@
    "denied": 0
   },
   "amazon": {
-   "active": 25,
+   "active": 26,
    "all_time": 37,
    "names": [
     "Amazon"
@@ -62,7 +62,7 @@
    "denied": 0
   },
   "anduril": {
-   "active": 7,
+   "active": 5,
    "all_time": 11,
    "names": [
     "Anduril"
@@ -100,11 +100,9 @@
    "denied": 0
   },
   "aqr": {
-   "active": 1,
+   "active": 0,
    "all_time": 2,
-   "names": [
-    "AQR Capital Management"
-   ],
+   "names": [],
    "denied": 0
   },
   "atlassian": {
