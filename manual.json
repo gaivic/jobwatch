@@ -5629,5 +5629,21 @@
   "locations": [
    "Dallas"
   ]
+ },
+ {
+  "id": "manual:tns2610ku3tk17",
+  "company": "Harmonic",
+  "title": "Forward Deployed Engineer, Infrastructure",
+  "url": "https://jobs.ashbyhq.com/harmonic/fa042545-7707-46c1-a58d-0a1b6c96e767",
+  "location": "Palo Alto",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797440400,
+  "active": true,
+  "manual": true,
+  "added": 1797440400,
+  "locations": [
+   "Palo Alto"
+  ]
  }
 ]
