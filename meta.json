@@ -4,33 +4,33 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1797338902,
- "last_change": 1797338902,
+ "last_run": 1797404530,
+ "last_change": 1797404530,
  "last_result": "ok",
  "feed": {
-  "records": 17856,
-  "active": 3088,
-  "fetched_at": 1797338902,
+  "records": 17919,
+  "active": 3103,
+  "fetched_at": 1797404530,
   "attempts": 1
  },
  "counts": {
-  "active": 193,
+  "active": 196,
   "closed": 162,
   "untracked": 0,
-  "groups": 160,
+  "groups": 163,
   "companies": 36,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 6,
+  "closed_this_run": 1,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 140,
-  "phd": 139,
+  "category": 141,
+  "phd": 140,
   "title": 17,
   "region": 37,
   "sponsorship": 0,
-  "age": 130
+  "age": 131
  },
  "keywords": {
   "adobe": {
@@ -84,7 +84,7 @@
    "denied": 0
   },
   "apple": {
-   "active": 12,
+   "active": 13,
    "all_time": 20,
    "names": [
     "Apple"
@@ -582,11 +582,9 @@
    "denied": 0
   },
   "openai": {
-   "active": 1,
+   "active": 0,
    "all_time": 1,
-   "names": [
-    "OpenAI"
-   ],
+   "names": [],
    "denied": 0
   },
   "optiver": {
@@ -696,9 +694,11 @@
    "denied": 0
   },
   "roblox": {
-   "active": 0,
-   "all_time": 0,
-   "names": [],
+   "active": 3,
+   "all_time": 3,
+   "names": [
+    "Roblox"
+   ],
    "denied": 0
   },
   "safe superintelligence": {
