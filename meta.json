@@ -4,21 +4,21 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1797496562,
- "last_change": 1797496562,
+ "last_run": 1797525735,
+ "last_change": 1797525735,
  "last_result": "ok",
  "feed": {
-  "records": 17883,
-  "active": 3085,
-  "fetched_at": 1797496562,
+  "records": 17867,
+  "active": 3090,
+  "fetched_at": 1797525735,
   "attempts": 1
  },
  "counts": {
-  "active": 196,
-  "closed": 165,
+  "active": 197,
+  "closed": 166,
   "untracked": 0,
-  "groups": 165,
-  "companies": 34,
+  "groups": 166,
+  "companies": 35,
   "new_this_run": 0,
   "silent_known_this_run": 0,
   "closed_this_run": 1,
@@ -26,16 +26,16 @@
  },
  "rejects": {
   "category": 140,
-  "phd": 143,
-  "title": 15,
-  "region": 38,
+  "phd": 144,
+  "title": 14,
+  "region": 37,
   "sponsorship": 0,
   "age": 130
  },
  "keywords": {
   "adobe": {
-   "active": 6,
-   "all_time": 9,
+   "active": 7,
+   "all_time": 10,
    "names": [
     "Adobe"
    ],
@@ -84,7 +84,7 @@
    "denied": 0
   },
   "apple": {
-   "active": 14,
+   "active": 13,
    "all_time": 22,
    "names": [
     "Apple"
@@ -532,9 +532,11 @@
    "denied": 0
   },
   "mistral": {
-   "active": 0,
-   "all_time": 0,
-   "names": [],
+   "active": 1,
+   "all_time": 1,
+   "names": [
+    "Mistral AI"
+   ],
    "denied": 0
   },
   "mongodb": {
