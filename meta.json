@@ -4,30 +4,30 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1797447570,
- "last_change": 1797447570,
+ "last_run": 1797470850,
+ "last_change": 1797470850,
  "last_result": "ok",
  "feed": {
-  "records": 17907,
-  "active": 3084,
-  "fetched_at": 1797447570,
+  "records": 17887,
+  "active": 3092,
+  "fetched_at": 1797470850,
   "attempts": 1
  },
  "counts": {
-  "active": 194,
+  "active": 195,
   "closed": 164,
   "untracked": 0,
-  "groups": 163,
-  "companies": 35,
+  "groups": 164,
+  "companies": 34,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 3,
+  "closed_this_run": 1,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 139,
-  "phd": 141,
-  "title": 16,
+  "category": 140,
+  "phd": 143,
+  "title": 15,
   "region": 38,
   "sponsorship": 0,
   "age": 131
@@ -54,7 +54,7 @@
    "denied": 0
   },
   "amazon": {
-   "active": 26,
+   "active": 27,
    "all_time": 37,
    "names": [
     "Amazon"
@@ -132,11 +132,9 @@
    "denied": 0
   },
   "belvedere": {
-   "active": 1,
+   "active": 0,
    "all_time": 2,
-   "names": [
-    "Belvedere Trading"
-   ],
+   "names": [],
    "denied": 0
   },
   "bloomberg": {
@@ -520,8 +518,8 @@
    "denied": 0
   },
   "microsoft": {
-   "active": 8,
-   "all_time": 39,
+   "active": 9,
+   "all_time": 40,
    "names": [
     "Microsoft"
    ],
