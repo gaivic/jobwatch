@@ -4,24 +4,24 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1797545698,
- "last_change": 1797545698,
+ "last_run": 1797557575,
+ "last_change": 1797557575,
  "last_result": "ok",
  "feed": {
-  "records": 17891,
-  "active": 3100,
-  "fetched_at": 1797545698,
+  "records": 17858,
+  "active": 3116,
+  "fetched_at": 1797557575,
   "attempts": 1
  },
  "counts": {
-  "active": 198,
-  "closed": 166,
+  "active": 197,
+  "closed": 167,
   "untracked": 0,
-  "groups": 167,
+  "groups": 166,
   "companies": 35,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 0,
+  "closed_this_run": 1,
   "untracked_this_run": 0
  },
  "rejects": {
@@ -30,7 +30,7 @@
   "title": 14,
   "region": 36,
   "sponsorship": 0,
-  "age": 130
+  "age": 131
  },
  "keywords": {
   "adobe": {
@@ -92,7 +92,7 @@
    "denied": 0
   },
   "applied intuition": {
-   "active": 3,
+   "active": 2,
    "all_time": 5,
    "names": [
     "Applied Intuition"

@@ -3713,31 +3713,6 @@
   "reason": null
  },
  {
-  "id": "simplify:ee50e885-5709-43c5-adf1-bd280a6e8786",
-  "first_seen": 1792475283,
-  "company": "Applied Intuition",
-  "title": "Software Engineer New Grad - December 2026",
-  "location": "Ann Arbor, MI, Sunnyvale, CA",
-  "url": "https://jobs.ashbyhq.com/applied/a837cbd6-9fe4-4d74-a2dc-84f602c40694/application?embed=true",
-  "category": "SWE",
-  "posted": "2026-08-15",
-  "date_posted": 1786754505,
-  "active": true,
-  "locations": [
-   "Ann Arbor, MI",
-   "Sunnyvale, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "applied intuition|software engineer new grad december 2026",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:880f2a36-5a43-4a08-ba33-5d4e5a77f266",
   "first_seen": 1792475283,
   "company": "Applied Intuition",
@@ -8913,6 +8888,33 @@
   "reason": "closed",
   "closed_at": 1796706662,
   "last_seen": 1796706662
+ },
+ {
+  "id": "simplify:ee50e885-5709-43c5-adf1-bd280a6e8786",
+  "first_seen": 1792475283,
+  "company": "Applied Intuition",
+  "title": "Software Engineer New Grad - December 2026",
+  "location": "Ann Arbor, MI, Sunnyvale, CA",
+  "url": "https://jobs.ashbyhq.com/applied/a837cbd6-9fe4-4d74-a2dc-84f602c40694/application?embed=true",
+  "category": "SWE",
+  "posted": "2026-08-15",
+  "date_posted": 1786754505,
+  "active": false,
+  "locations": [
+   "Ann Arbor, MI",
+   "Sunnyvale, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "applied intuition|software engineer new grad december 2026",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797557575,
+  "last_seen": 1797557575
  },
  {
   "id": "simplify:549f3df3-0ef0-4157-8a32-ee4acfbb3080",
