@@ -5645,5 +5645,21 @@
   "locations": [
    "Palo Alto"
   ]
+ },
+ {
+  "id": "manual:tnppoyr9q74zpj",
+  "company": "Triumph Arcade",
+  "title": "Data Engineer",
+  "url": "https://jobs.ashbyhq.com/triumph-arcade/ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797526800,
+  "active": true,
+  "manual": true,
+  "added": 1797526800,
+  "locations": [
+   "San Francisco"
+  ]
  }
 ]
