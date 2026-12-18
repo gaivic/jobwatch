@@ -1,5 +1,28 @@
 [
  {
+  "id": "simplify:a12775f1-ae29-4ca7-8df8-242bdced05c3",
+  "first_seen": 1797626317,
+  "company": "Anthropic",
+  "title": "Associate Applied AI - Rotational Program",
+  "location": "SF",
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+  "category": "SWE",
+  "posted": "2026-12-18",
+  "date_posted": 1797616061,
+  "active": true,
+  "locations": [
+   "SF"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "anthropic|associate applied ai rotational program",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:9548272f-11ce-4e09-908a-bad97f0ca3ff",
   "first_seen": 1797582512,
   "company": "NVIDIA",
@@ -1483,31 +1506,6 @@
   "in_feed": true,
   "reason": null,
   "last_seen": 1794762949
- },
- {
-  "id": "simplify:5b152919-6dd2-49e1-9338-9bec77d7fdd3",
-  "first_seen": 1794016832,
-  "company": "Microsoft",
-  "title": "Software Engineer",
-  "location": "Reston, VA",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557053350",
-  "category": "SWE",
-  "posted": "2026-11-06",
-  "date_posted": 1794008282,
-  "active": true,
-  "locations": [
-   "Reston, VA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "microsoft|software engineer",
-  "in_feed": true,
-  "reason": null,
-  "last_seen": 1794669067
  },
  {
   "id": "simplify:02f41834-2a2e-4964-8780-2ad1148d6a18",
@@ -5864,6 +5862,32 @@
   "reason": "closed",
   "last_seen": 1797087324,
   "closed_at": 1797087324
+ },
+ {
+  "id": "simplify:5b152919-6dd2-49e1-9338-9bec77d7fdd3",
+  "first_seen": 1794016832,
+  "company": "Microsoft",
+  "title": "Software Engineer",
+  "location": "Reston, VA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557053350",
+  "category": "SWE",
+  "posted": "2026-11-06",
+  "date_posted": 1794008282,
+  "active": false,
+  "locations": [
+   "Reston, VA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer",
+  "in_feed": false,
+  "reason": "closed",
+  "last_seen": 1797626317,
+  "closed_at": 1797626317
  },
  {
   "id": "simplify:8d9f37dc-7e91-4b54-8583-f266af7d0c8a",

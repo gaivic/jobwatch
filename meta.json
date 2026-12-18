@@ -4,33 +4,33 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1797582512,
- "last_change": 1797582512,
+ "last_run": 1797626317,
+ "last_change": 1797626317,
  "last_result": "ok",
  "feed": {
-  "records": 17854,
-  "active": 3097,
-  "fetched_at": 1797582512,
+  "records": 17888,
+  "active": 3061,
+  "fetched_at": 1797626317,
   "attempts": 1
  },
  "counts": {
   "active": 197,
-  "closed": 169,
+  "closed": 170,
   "untracked": 0,
-  "groups": 166,
+  "groups": 167,
   "companies": 36,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 2,
+  "closed_this_run": 1,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 141,
-  "phd": 144,
+  "category": 139,
+  "phd": 145,
   "title": 14,
-  "region": 35,
+  "region": 36,
   "sponsorship": 0,
-  "age": 131
+  "age": 130
  },
  "keywords": {
   "adobe": {
@@ -70,8 +70,8 @@
    "denied": 0
   },
   "anthropic": {
-   "active": 1,
-   "all_time": 1,
+   "active": 2,
+   "all_time": 2,
    "names": [
     "Anthropic"
    ],
@@ -519,7 +519,7 @@
    "denied": 0
   },
   "microsoft": {
-   "active": 9,
+   "active": 8,
    "all_time": 40,
    "names": [
     "Microsoft"
