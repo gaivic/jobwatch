@@ -5805,5 +5805,102 @@
   "locations": [
    "New York"
   ]
+ },
+ {
+  "id": "manual:tnxjldd7l60s7u",
+  "company": "Inngest",
+  "title": "Systems Engineer - Distributed Systems (Golang)",
+  "url": "https://jobs.ashbyhq.com/inngest/37d1d560-465b-40eb-8add-493894ab268d",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797613200,
+  "active": true,
+  "manual": true,
+  "added": 1797613200,
+  "locations": [
+   "San Francisco",
+   "US"
+  ]
+ },
+ {
+  "id": "manual:tnd8wzsl6wdiwq",
+  "company": "Forus",
+  "title": "Research Engineer",
+  "url": "https://jobs.ashbyhq.com/forus/bf912127-f3f7-4d87-990c-46db7df333bb",
+  "location": "New York NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797613200,
+  "active": true,
+  "manual": true,
+  "added": 1797613200,
+  "locations": [
+   "New York"
+  ]
+ },
+ {
+  "id": "manual:tn0pc78ub6sxay",
+  "company": "WorldEngine",
+  "title": "Software Engineer, GPU Compute Platform",
+  "url": "https://jobs.ashbyhq.com/worldengine/5b720473-3a98-4ca5-b03a-09c69d065089",
+  "location": "SF Bay Area",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797613200,
+  "active": true,
+  "manual": true,
+  "added": 1797613200,
+  "locations": [
+   "SF Bay Area"
+  ]
+ },
+ {
+  "id": "manual:tn0choktd4b9vw",
+  "company": "Physical Intelligence",
+  "title": "ML Infra Engineer, Compute",
+  "url": "https://jobs.ashbyhq.com/physicalintelligence/e81c8b57-4a6c-4d24-a166-e2c881718fdc",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797613200,
+  "active": true,
+  "manual": true,
+  "added": 1797613200,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tnjggbvvlabwjq",
+  "company": "Black Forest Labs",
+  "title": "Machine Learning Engineer - Trust and Safety",
+  "url": "https://jobs.ashbyhq.com/black-forest-labs/f83d3aee-d270-4ef6-b7a4-845a38afb3aa",
+  "location": "San Francisco, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1797613200,
+  "active": true,
+  "manual": true,
+  "added": 1797613200,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tn0o2rq8qv5sgp",
+  "company": "Path Robotics",
+  "title": "Software Engineer, C++",
+  "url": "https://job-boards.greenhouse.io/pathrobotics/jobs/8926017002",
+  "location": "Columbus, OH",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797613200,
+  "active": true,
+  "manual": true,
+  "added": 1797613200,
+  "locations": [
+   "Columbus"
+  ]
  }
 ]
