@@ -5677,5 +5677,21 @@
   "locations": [
    "San Francisco"
   ]
+ },
+ {
+  "id": "manual:tnebbotxiwt5cn",
+  "company": "Pulse",
+  "title": "Software Engineer",
+  "url": "https://jobs.ashbyhq.com/pulse/b952467f-30db-4941-afaf-ae2b6d729b2d",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797613200,
+  "active": true,
+  "manual": true,
+  "added": 1797613200,
+  "locations": [
+   "San Francisco"
+  ]
  }
 ]
