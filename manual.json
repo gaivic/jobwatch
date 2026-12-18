@@ -5661,5 +5661,21 @@
   "locations": [
    "San Francisco"
   ]
+ },
+ {
+  "id": "manual:tnornxjfq5fkmw",
+  "company": "Thunder Compute",
+  "title": "Software Engineer (C++ Systems)",
+  "url": "https://jobs.ashbyhq.com/thundercompute/2efae53b-817c-43e7-9da3-72694813f608",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797613200,
+  "active": true,
+  "manual": true,
+  "added": 1797613200,
+  "locations": [
+   "San Francisco"
+  ]
  }
 ]
