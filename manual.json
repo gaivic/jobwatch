@@ -5918,5 +5918,72 @@
   "locations": [
    "Cambridge"
   ]
+ },
+ {
+  "id": "manual:tni5477ehld15v",
+  "company": "UnitX",
+  "title": "Machine Learning Engineer",
+  "url": "https://jobs.ashbyhq.com/unitxlabs/57b8f961-2d2a-4f7b-b47f-a132dbef96b1",
+  "location": "Milpitas, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1797699600,
+  "active": true,
+  "manual": true,
+  "added": 1797699600,
+  "locations": [
+   "Milpitas"
+  ]
+ },
+ {
+  "id": "manual:tn3a3jr7vp6la1",
+  "company": "Generalist",
+  "title": "Software Engineer, ML Data Infrastructure",
+  "url": "https://jobs.ashbyhq.com/generalist/cf400821-47b3-48a5-b128-a3d27f10b614",
+  "location": "San Mateo, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797699600,
+  "active": true,
+  "manual": true,
+  "added": 1797699600,
+  "locations": [
+   "San Mateo"
+  ]
+ },
+ {
+  "id": "manual:tnn95qhdmpdloz",
+  "company": "Fluidstack",
+  "title": "Machine Learning Engineer",
+  "url": "https://jobs.ashbyhq.com/fluidstack/cfe88c41-c069-49b3-81be-3a7cc9141e58",
+  "location": "Austin, TX / New York, NY / San Francisco, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1797699600,
+  "active": true,
+  "manual": true,
+  "added": 1797699600,
+  "locations": [
+   "Austin",
+   "New York",
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tntc84txs673rf",
+  "company": "Notion",
+  "title": "Research Engineer, Notion Labs",
+  "url": "https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da",
+  "location": "San Francisco, CA / New York, NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797699600,
+  "active": true,
+  "manual": true,
+  "added": 1797699600,
+  "locations": [
+   "San Francisco",
+   "New York"
+  ]
  }
 ]
