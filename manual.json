@@ -6082,5 +6082,85 @@
   "locations": [
    "SF Bay Area"
   ]
+ },
+ {
+  "id": "manual:tn62e5xpx8dg7l",
+  "company": "Nimble Robotics",
+  "title": "Software Engineer, Nimble Brain",
+  "url": "https://job-boards.greenhouse.io/nimblerobotics/jobs/4472953009",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797699600,
+  "active": true,
+  "manual": true,
+  "added": 1797699600,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tn8zi4islgvyti",
+  "company": "Verkada",
+  "title": "Software Engineer, Platform Infrastructure",
+  "url": "https://job-boards.greenhouse.io/verkada/jobs/4759062007",
+  "location": "San Mateo, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797699600,
+  "active": true,
+  "manual": true,
+  "added": 1797699600,
+  "locations": [
+   "San Mateo"
+  ]
+ },
+ {
+  "id": "manual:tnks62o96upgrc",
+  "company": "DRW",
+  "title": "Software Engineer, Research – Cumberland Systematic",
+  "url": "https://job-boards.greenhouse.io/drweng/jobs/7743648",
+  "location": "New York NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797699600,
+  "active": true,
+  "manual": true,
+  "added": 1797699600,
+  "locations": [
+   "New York"
+  ]
+ },
+ {
+  "id": "manual:tnwmp3dzkwil3z",
+  "company": "Optiver",
+  "title": "Software Engineer - Digital Assets",
+  "url": "https://job-boards.greenhouse.io/optiverus/jobs/8937609002",
+  "location": "London, UK",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797699600,
+  "active": true,
+  "manual": true,
+  "added": 1797699600,
+  "locations": [
+   "London"
+  ]
+ },
+ {
+  "id": "manual:tnows9n56m74gh",
+  "company": "Tower Research Capital",
+  "title": "Research Platform Engineer",
+  "url": "https://job-boards.greenhouse.io/towerresearchcapital/jobs/8095925",
+  "location": "New York NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797699600,
+  "active": true,
+  "manual": true,
+  "added": 1797699600,
+  "locations": [
+   "New York"
+  ]
  }
 ]
