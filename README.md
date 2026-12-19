@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[gaivic.github.io/jobwatch](https://gaivic.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_197 open new-grad roles at 36 companies · list last changed 2026-12-18 · scans every ~2 h_ · **[Open the tracker](https://gaivic.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 45 · Amazon 28 · ByteDance 23 · Apple 13 · Microsoft 8 · Adobe 7 · NVIDIA 7 · Shield AI 7 · …
+_198 open new-grad roles at 36 companies · list last changed 2026-12-19 · scans every ~2 h_ · **[Open the tracker](https://gaivic.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 45 · Amazon 30 · ByteDance 23 · Apple 13 · Microsoft 8 · Adobe 7 · NVIDIA 7 · Shield AI 7 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -244,8 +244,10 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details>
-<summary>Amazon (28)</summary>
+<summary>Amazon (30)</summary>
 
+- [Software Development Engineer](https://amazon.jobs/en/jobs/10508336/software-development-engineer) — Seattle, WA, Cupertino, CA · posted 2026-12-18 · SWE · BS
+- [Software Development Engineer New Grad - Product Knowledge Store](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) — Seattle, WA · posted 2026-12-18 · SWE · BS
 - [Software Development Engineer - SoC HAL](https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal) — Cupertino, CA · posted 2026-12-17 · SWE · BS
 - [Software Development Engineer - Robotics Manipulation and Automation](https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027) — Seattle, WA, North Reading, MA, Westborough, MA · posted 2026-12-10 · HW · BS/MS/PhD
 - [Forward Deployed Engineer - AWS SDE Early Career](https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) — Boston, MA, Seattle, WA, East Palo Alto, CA · posted 2026-12-09 · SWE · BS
@@ -448,13 +450,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Tesla (2)</summary>
-
-- [Firmware Software Development Engineer - SI Hardware](https://www.tesla.com/careers/search/job/291734) — Austin, TX · posted 2026-12-02 · HW · BS
-- [Data Collection Coordinator - Optimus](https://www.tesla.com/careers/search/job/257533) — Fremont, CA · posted 2026-10-26 · ML
-
-</details>
-<details open>
 <summary>Two Sigma (2)</summary>
 
 - [Quantitative Trader](https://twosigma.avature.net/careers/JobDetail/14440) — NYC · posted 2026-11-25 · Quant · BS
@@ -531,6 +526,12 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 <summary>Scale AI (1)</summary>
 
 - [Software Engineer New Grad](https://job-boards.greenhouse.io/scaleai/jobs/4730836005) — SF · posted 2026-09-04 · SWE · BS
+
+</details>
+<details open>
+<summary>Tesla (1)</summary>
+
+- [Data Collection Coordinator - Optimus](https://www.tesla.com/careers/search/job/257533) — Fremont, CA · posted 2026-10-26 · ML
 
 </details>
 <details open>
