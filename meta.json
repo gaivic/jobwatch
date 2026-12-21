@@ -4,24 +4,24 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1797832460,
- "last_change": 1797667560,
- "last_result": "ok-no-change",
+ "last_run": 1797868036,
+ "last_change": 1797868036,
+ "last_result": "ok",
  "feed": {
-  "records": 17689,
-  "active": 3044,
-  "fetched_at": 1797832460,
+  "records": 17696,
+  "active": 3037,
+  "fetched_at": 1797868036,
   "attempts": 1
  },
  "counts": {
-  "active": 199,
-  "closed": 171,
+  "active": 197,
+  "closed": 173,
   "untracked": 0,
-  "groups": 169,
-  "companies": 36,
+  "groups": 167,
+  "companies": 35,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 0,
+  "closed_this_run": 2,
   "untracked_this_run": 0
  },
  "rejects": {
@@ -505,11 +505,9 @@
    "denied": 0
   },
   "marshall wace": {
-   "active": 1,
+   "active": 0,
    "all_time": 1,
-   "names": [
-    "Marshall Wace"
-   ],
+   "names": [],
    "denied": 0
   },
   "meta": {
@@ -519,7 +517,7 @@
    "denied": 0
   },
   "microsoft": {
-   "active": 8,
+   "active": 7,
    "all_time": 40,
    "names": [
     "Microsoft"
