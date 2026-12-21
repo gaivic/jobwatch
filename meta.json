@@ -4,24 +4,24 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1797868036,
- "last_change": 1797868036,
+ "last_run": 1797894406,
+ "last_change": 1797894406,
  "last_result": "ok",
  "feed": {
-  "records": 17696,
-  "active": 3037,
-  "fetched_at": 1797868036,
+  "records": 17720,
+  "active": 3026,
+  "fetched_at": 1797894406,
   "attempts": 1
  },
  "counts": {
-  "active": 197,
-  "closed": 173,
+  "active": 198,
+  "closed": 172,
   "untracked": 0,
-  "groups": 167,
-  "companies": 35,
+  "groups": 168,
+  "companies": 36,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 2,
+  "closed_this_run": 0,
   "untracked_this_run": 0
  },
  "rejects": {
@@ -30,7 +30,7 @@
   "title": 14,
   "region": 36,
   "sponsorship": 0,
-  "age": 129
+  "age": 130
  },
  "keywords": {
   "adobe": {
@@ -505,9 +505,11 @@
    "denied": 0
   },
   "marshall wace": {
-   "active": 0,
+   "active": 1,
    "all_time": 1,
-   "names": [],
+   "names": [
+    "Marshall Wace"
+   ],
    "denied": 0
   },
   "meta": {
