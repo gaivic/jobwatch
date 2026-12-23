@@ -6645,5 +6645,22 @@
   "locations": [
    "San Mateo"
   ]
+ },
+ {
+  "id": "manual:tnml3qaxsq12re",
+  "company": "Databricks",
+  "title": "AI FDE (Forward Deployed Engineer), Master's/PhD New Grad (2027)",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+  "location": "New York City, NY; San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798045200,
+  "active": true,
+  "manual": true,
+  "added": 1798045200,
+  "locations": [
+   "New York",
+   "San Francisco"
+  ]
  }
 ]
