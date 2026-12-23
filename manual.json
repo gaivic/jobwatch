@@ -6485,5 +6485,117 @@
   "locations": [
    "New York"
   ]
+ },
+ {
+  "id": "manual:tnpbj4iodod4gp",
+  "company": "Phantom",
+  "title": "AI Engineer",
+  "url": "https://jobs.ashbyhq.com/phantom/f4fcc35e-bdc0-498b-a5f0-ac553d146531",
+  "location": "Remote US",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798045200,
+  "active": true,
+  "manual": true,
+  "added": 1798045200,
+  "locations": [
+   "Remote"
+  ]
+ },
+ {
+  "id": "manual:tn1tv0cygfxtct",
+  "company": "QuEra Computing Inc.",
+  "title": "Scientific Software Engineer - Developer Experience",
+  "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5369462008",
+  "location": "Boston, MA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798045200,
+  "active": true,
+  "manual": true,
+  "added": 1798045200,
+  "locations": [
+   "Boston"
+  ]
+ },
+ {
+  "id": "manual:tnujqztfpujpmx",
+  "company": "Glydways",
+  "title": "Localization Systems Engineer",
+  "url": "https://job-boards.greenhouse.io/glydways/jobs/5238232007",
+  "location": "Remote US",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798045200,
+  "active": true,
+  "manual": true,
+  "added": 1798045200,
+  "locations": [
+   "Remote"
+  ]
+ },
+ {
+  "id": "manual:tniewcavxov2xu",
+  "company": "Multiply",
+  "title": "Early Software Engineer - AI-Native",
+  "url": "https://jobs.ashbyhq.com/multiplyai/5b30aa69-b2a6-480b-b5b9-3ad5d67f1a55",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798045200,
+  "active": true,
+  "manual": true,
+  "added": 1798045200,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tn4uzo28rljrh8",
+  "company": "Liquid AI",
+  "title": "Member of Technical Staff - Research Engineer, Omni",
+  "url": "https://jobs.ashbyhq.com/liquid-ai/d3522c8d-a2ec-498e-b8d7-02fdf5211f2c",
+  "location": "Boston, MA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798045200,
+  "active": true,
+  "manual": true,
+  "added": 1798045200,
+  "locations": [
+   "Boston"
+  ]
+ },
+ {
+  "id": "manual:tn5nf2zxqi7q3w",
+  "company": "Fuku",
+  "title": "Software Engineer / Member of Technical Staff",
+  "url": "https://apply.workable.com/fuku/j/3B9E64FF33/",
+  "location": "Austin, TX",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798045200,
+  "active": true,
+  "manual": true,
+  "added": 1798045200,
+  "locations": [
+   "Austin"
+  ]
+ },
+ {
+  "id": "manual:tncabj1d40ae7h",
+  "company": "EQL Tech",
+  "title": "Founding Full Stack Engineer (FinTech & EdTech)",
+  "url": "https://apply.workable.com/eqltech/j/E001CE3E7F/",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798045200,
+  "active": true,
+  "manual": true,
+  "added": 1798045200,
+  "locations": [
+   "San Francisco"
+  ]
  }
 ]
