@@ -6258,5 +6258,136 @@
   "locations": [
    "New York"
   ]
+ },
+ {
+  "id": "manual:tncjina43zb5h8",
+  "company": "Lambda",
+  "title": "Software Engineer",
+  "url": "https://jobs.ashbyhq.com/Lambda/71f8e821-03ca-4740-94c6-85e38b063406",
+  "location": "San Francisco, CA / Bellevue, WA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797958800,
+  "active": true,
+  "manual": true,
+  "added": 1797958800,
+  "locations": [
+   "San Francisco",
+   "Bellevue"
+  ]
+ },
+ {
+  "id": "manual:tn6e6iqull89rr",
+  "company": "Thinking Machines Lab",
+  "title": "Software Engineer, Infrastructure",
+  "url": "https://jobs.ashbyhq.com/ThinkingMachines/998becdd-611f-44e5-a36d-bbfc13328ed9",
+  "location": "San Francisco, CA / New York, NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797958800,
+  "active": true,
+  "manual": true,
+  "added": 1797958800,
+  "locations": [
+   "San Francisco",
+   "New York"
+  ]
+ },
+ {
+  "id": "manual:tndtizzd1iiqy0",
+  "company": "Namespace",
+  "title": "Infrastructure Software Engineer",
+  "url": "https://jobs.ashbyhq.com/namespace/168f6c0b-a28c-4b04-9432-228a297aeedc",
+  "location": "New York, NY / San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797958800,
+  "active": true,
+  "manual": true,
+  "added": 1797958800,
+  "locations": [
+   "New York",
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tnsd6hvtttfebk",
+  "company": "Discernis",
+  "title": "Founding AI Engineer",
+  "url": "https://jobs.ashbyhq.com/Discernis/9c895c1a-95f6-4396-b5a7-f0a42d6d6ed4",
+  "location": "New York, NY",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1797958800,
+  "active": true,
+  "manual": true,
+  "added": 1797958800,
+  "locations": [
+   "New York"
+  ]
+ },
+ {
+  "id": "manual:tn3c1gj52fhc3l",
+  "company": "Interface AI",
+  "title": "Applied AI Engineer, Business Automation",
+  "url": "https://jobs.ashbyhq.com/interface-ai/c4d8b111-8084-4e02-86d5-c28591439612",
+  "location": "San Francisco, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1797958800,
+  "active": true,
+  "manual": true,
+  "added": 1797958800,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tncpilnms34l8o",
+  "company": "Quadric",
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/quadric/2c309aeb-cd3d-4b25-8c08-c0cfd5e35a6a",
+  "location": "USA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797958800,
+  "active": true,
+  "manual": true,
+  "added": 1797958800,
+  "locations": [
+   "USA"
+  ]
+ },
+ {
+  "id": "manual:tnbc80jxhzki1d",
+  "company": "Ramp",
+  "title": "Software Engineer, Backend, AI Ventures",
+  "url": "https://jobs.ashbyhq.com/ramp/3cfbf693-58e3-423f-87a8-a93dbd0839b0",
+  "location": "New York, NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797958800,
+  "active": true,
+  "manual": true,
+  "added": 1797958800,
+  "locations": [
+   "New York"
+  ]
+ },
+ {
+  "id": "manual:tn1p861mm1tinj",
+  "company": "Ema",
+  "title": "Software Engineer, Machine Learning",
+  "url": "https://jobs.ashbyhq.com/ema/9728a171-9617-4533-9f03-10c14c3b6ca5",
+  "location": "Mountain View, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1797958800,
+  "active": true,
+  "manual": true,
+  "added": 1797958800,
+  "locations": [
+   "Mountain View"
+  ]
  }
 ]
