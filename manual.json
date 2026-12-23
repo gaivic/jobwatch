@@ -6389,5 +6389,37 @@
   "locations": [
    "Mountain View"
   ]
+ },
+ {
+  "id": "manual:tn933dkpumozo3",
+  "company": "Raydar",
+  "title": "Machine Learning Engineer",
+  "url": "https://apply.workable.com/raydar/j/B4B389F0C9/",
+  "location": "San Francisco, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798045200,
+  "active": true,
+  "manual": true,
+  "added": 1798045200,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tnajtqn1fh5yme",
+  "company": "Raydar",
+  "title": "Full-Stack AI Engineer",
+  "url": "https://apply.workable.com/raydar/j/26702B2A53/",
+  "location": "New York, NY",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798045200,
+  "active": true,
+  "manual": true,
+  "added": 1798045200,
+  "locations": [
+   "New York"
+  ]
  }
 ]
