@@ -4,20 +4,20 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1797993330,
- "last_change": 1797993330,
+ "last_run": 1798025931,
+ "last_change": 1798025931,
  "last_result": "ok",
  "feed": {
-  "records": 17789,
-  "active": 3041,
-  "fetched_at": 1797993330,
+  "records": 17791,
+  "active": 3025,
+  "fetched_at": 1798025931,
   "attempts": 1
  },
  "counts": {
-  "active": 200,
-  "closed": 173,
+  "active": 199,
+  "closed": 174,
   "untracked": 0,
-  "groups": 170,
+  "groups": 169,
   "companies": 36,
   "new_this_run": 0,
   "silent_known_this_run": 0,
@@ -25,9 +25,9 @@
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 138,
+  "category": 137,
   "phd": 145,
-  "title": 15,
+  "title": 13,
   "region": 36,
   "sponsorship": 0,
   "age": 131
@@ -62,7 +62,7 @@
    "denied": 0
   },
   "anduril": {
-   "active": 4,
+   "active": 3,
    "all_time": 11,
    "names": [
     "Anduril"

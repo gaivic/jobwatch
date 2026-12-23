@@ -3668,30 +3668,6 @@
   "reason": null
  },
  {
-  "id": "simplify:62751ae8-bd05-4fa8-8629-d50f034fcc04",
-  "first_seen": 1792475283,
-  "company": "Anduril",
-  "title": "Software Engineer - Tracking",
-  "location": "Fort Collins, CO, Broomfield, CO",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5215629007",
-  "category": "SWE",
-  "posted": "2026-08-19",
-  "date_posted": 1787103087,
-  "active": true,
-  "locations": [
-   "Fort Collins, CO",
-   "Broomfield, CO"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "anduril|software engineer tracking",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:20a58aca-229f-4e97-b6ae-6ffb0759e594",
   "first_seen": 1792475283,
   "company": "TikTok",
@@ -9041,6 +9017,32 @@
   "reason": "closed",
   "last_seen": 1795617385,
   "closed_at": 1795617385
+ },
+ {
+  "id": "simplify:62751ae8-bd05-4fa8-8629-d50f034fcc04",
+  "first_seen": 1792475283,
+  "company": "Anduril",
+  "title": "Software Engineer - Tracking",
+  "location": "Fort Collins, CO, Broomfield, CO",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5215629007",
+  "category": "SWE",
+  "posted": "2026-08-19",
+  "date_posted": 1787103087,
+  "active": false,
+  "locations": [
+   "Fort Collins, CO",
+   "Broomfield, CO"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "anduril|software engineer tracking",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1798025931,
+  "last_seen": 1798025931
  },
  {
   "id": "simplify:13e63ccc-9879-4a3a-a29a-f10688ec7ba6",
