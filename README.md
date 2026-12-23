@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[gaivic.github.io/jobwatch](https://gaivic.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_199 open new-grad roles at 36 companies · list last changed 2026-12-22 · scans every ~2 h_ · **[Open the tracker](https://gaivic.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 45 · Amazon 30 · ByteDance 23 · Apple 14 · NVIDIA 8 · Adobe 7 · Microsoft 7 · Shield AI 7 · …
+_200 open new-grad roles at 36 companies · list last changed 2026-12-23 · scans every ~2 h_ · **[Open the tracker](https://gaivic.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 45 · Amazon 31 · ByteDance 23 · Apple 14 · NVIDIA 9 · Adobe 7 · Microsoft 7 · Shield AI 7 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -244,8 +244,9 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details>
-<summary>Amazon (30)</summary>
+<summary>Amazon (31)</summary>
 
+- [Software Engineer Early Career - AWS Data Services](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) — Boston, MA, Seattle, WA, Austin, TX · posted 2026-12-22 · SWE · BS
 - [Software Development Engineer](https://amazon.jobs/en/jobs/10508336/software-development-engineer) — Seattle, WA, Cupertino, CA · posted 2026-12-18 · SWE · BS
 - [Software Development Engineer New Grad - Product Knowledge Store](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) — Seattle, WA · posted 2026-12-18 · SWE · BS
 - [Software Development Engineer - SoC HAL](https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal) — Cupertino, CA · posted 2026-12-17 · SWE · BS
@@ -319,8 +320,9 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>NVIDIA (8)</summary>
+<summary>NVIDIA (9)</summary>
 
+- [Software Engineer New Grad - Full Stack](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572) — United States · posted 2026-12-22 · SWE · BS
 - [System Software Engineer New Grad](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573) — United States · posted 2026-12-21 · SWE · BS/MS/PhD
 - [Developer Technology Engineer New Grad - AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) — Salt Lake City, UT, Austin, TX, Redmond, WA · posted 2026-12-18 · ML · MS/PhD
 - [AI and Quant Devtech Engineer New Grad](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894) — California, NYC · posted 2026-12-03 · SWE · MS/PhD
@@ -370,16 +372,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Anduril (5)</summary>
-
-- [Early Career Business Operations Analyst - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5271811007) — Seattle, WA, Washington, DC, Costa Mesa, CA · posted 2026-10-21 · ML · BS/MS
-- [Early Career Firmware Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5246141007) — Costa Mesa, CA · posted 2026-09-22 · HW · BS/MS
-- [Software Engineer - Battlespace Awareness](https://boards.greenhouse.io/andurilindustries/jobs/5240165007) — Fort Collins, CO, Broomfield, CO · posted 2026-09-16 · SWE · BS
-- [Mission Software Engineer - Undersea Reconnaissance & Strike](https://boards.greenhouse.io/andurilindustries/jobs/5226471007) — Boston, MA · posted 2026-09-01 · SWE
-- [Software Engineer - Tracking](https://boards.greenhouse.io/andurilindustries/jobs/5215629007) — Fort Collins, CO, Broomfield, CO · posted 2026-08-19 · SWE · BS
-
-</details>
-<details open>
 <summary>SambaNova Systems (5)</summary>
 
 - [Machine Learning Engineer New Grad](https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004) — Austin, TX, San Jose, CA · posted 2026-11-03 · ML · BS/MS/PhD
@@ -397,6 +389,15 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 - [Market Surveillance Data and Technology Analyst](https://careers-sig.icims.com/jobs/11693/job?mobile=true&needsRedirect=false) — Bala Cynwyd, PA · posted 2026-11-04 · ML · BS
 - [Trading System Engineer New Grad](https://careers-sig.icims.com/jobs/11349/job?mobile=true&needsRedirect=false) — Bala Cynwyd, PA · posted 2026-08-21 · Quant · BS/MS
 - [Quantitative Strategy Developer New Grad](https://careers-sig.icims.com/jobs/11321/job?mobile=true&needsRedirect=false) — Bala Cynwyd, PA · posted 2026-08-19 · Quant · BS/MS
+
+</details>
+<details open>
+<summary>Anduril (4)</summary>
+
+- [Early Career Business Operations Analyst - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5271811007) — Seattle, WA, Washington, DC, Costa Mesa, CA · posted 2026-10-21 · ML · BS/MS
+- [Early Career Firmware Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5246141007) — Costa Mesa, CA · posted 2026-09-22 · HW · BS/MS
+- [Mission Software Engineer - Undersea Reconnaissance & Strike](https://boards.greenhouse.io/andurilindustries/jobs/5226471007) — Boston, MA · posted 2026-09-01 · SWE
+- [Software Engineer - Tracking](https://boards.greenhouse.io/andurilindustries/jobs/5215629007) — Fort Collins, CO, Broomfield, CO · posted 2026-08-19 · SWE · BS
 
 </details>
 <details open>
