@@ -6662,5 +6662,22 @@
    "New York",
    "San Francisco"
   ]
+ },
+ {
+  "id": "manual:tnfdy3fgkyup88",
+  "company": "Artos AI",
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/artosai/9e9582ca-2b61-4a25-b7d9-6726d8f708d7",
+  "location": "San Francisco, CA (Hybrid / Remote)",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798045200,
+  "active": true,
+  "manual": true,
+  "added": 1798045200,
+  "locations": [
+   "San Francisco",
+   "Remote"
+  ]
  }
 ]
