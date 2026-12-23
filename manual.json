@@ -6162,5 +6162,101 @@
   "locations": [
    "New York"
   ]
+ },
+ {
+  "id": "manual:tnzm0dsohry42n",
+  "company": "Clera",
+  "title": "AI Researcher / Engineer",
+  "url": "https://jobs.ashbyhq.com/Clera/f00face0-0366-4970-b76f-25a04ffd0728",
+  "location": "Remote US",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1797958800,
+  "active": true,
+  "manual": true,
+  "added": 1797958800,
+  "locations": [
+   "Remote"
+  ]
+ },
+ {
+  "id": "manual:tnkyyq6a7d3k0a",
+  "company": "Mudflap",
+  "title": "Software Engineer, Ruby on Rails",
+  "url": "https://jobs.ashbyhq.com/mudflap/f1b645f3-b214-40d0-88d1-4ca7a5df93ce",
+  "location": "San Francisco, CA / Palo Alto, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797958800,
+  "active": true,
+  "manual": true,
+  "added": 1797958800,
+  "locations": [
+   "San Francisco",
+   "Palo Alto"
+  ]
+ },
+ {
+  "id": "manual:tnmxz30gzqv811",
+  "company": "Raydar",
+  "title": "Forward Deployed Robotics Engineer",
+  "url": "https://apply.workable.com/raydar/j/C650E08046/",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797958800,
+  "active": true,
+  "manual": true,
+  "added": 1797958800,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tnno1tov1wylwc",
+  "company": "Charta Health",
+  "title": "Software Engineer",
+  "url": "https://jobs.ashbyhq.com/chartahealth/bf18af86-1742-4c1a-93f8-4edbf3b15bd7",
+  "location": "San Francisco, CA / New York, NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797958800,
+  "active": true,
+  "manual": true,
+  "added": 1797958800,
+  "locations": [
+   "San Francisco",
+   "New York"
+  ]
+ },
+ {
+  "id": "manual:tnlt1m2pxy88ce",
+  "company": "Commure",
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/Commure/faeeff7f-b1f9-4db2-93ff-99da570f85b0",
+  "location": "",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797958800,
+  "active": true,
+  "manual": true,
+  "added": 1797958800,
+  "locations": []
+ },
+ {
+  "id": "manual:tny1sdy18ayfw2",
+  "company": "January",
+  "title": "Software Engineer",
+  "url": "https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f",
+  "location": "New York NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1797958800,
+  "active": true,
+  "manual": true,
+  "added": 1797958800,
+  "locations": [
+   "New York"
+  ]
  }
 ]
