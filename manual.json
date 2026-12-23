@@ -6597,5 +6597,37 @@
   "locations": [
    "San Francisco"
   ]
+ },
+ {
+  "id": "manual:tndd146i92tn32",
+  "company": "Pony.ai",
+  "title": "Software Engineer - Evaluation",
+  "url": "https://apply.workable.com/pony-dot-ai/j/95D88E76BE/",
+  "location": "Fremont, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798045200,
+  "active": true,
+  "manual": true,
+  "added": 1798045200,
+  "locations": [
+   "Fremont"
+  ]
+ },
+ {
+  "id": "manual:tndwdbyyt0t8lh",
+  "company": "Pony.ai",
+  "title": "Machine Learning Engineer - Reinforcement Learning",
+  "url": "https://apply.workable.com/pony-dot-ai/j/B61A865299/",
+  "location": "Fremont, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798045200,
+  "active": true,
+  "manual": true,
+  "added": 1798045200,
+  "locations": [
+   "Fremont"
+  ]
  }
 ]
