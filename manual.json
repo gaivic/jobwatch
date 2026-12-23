@@ -6421,5 +6421,69 @@
   "locations": [
    "New York"
   ]
+ },
+ {
+  "id": "manual:tn3cpqyp3uzecl",
+  "company": "Teza Technologies",
+  "title": "Quantitative Developer",
+  "url": "https://jobs.ashbyhq.com/teza-technologies/508534c6-ec5e-4b50-9d84-84d812102853",
+  "location": "Austin, TX",
+  "category": "Quant",
+  "posted": "added by you",
+  "date_posted": 1798045200,
+  "active": true,
+  "manual": true,
+  "added": 1798045200,
+  "locations": [
+   "Austin"
+  ]
+ },
+ {
+  "id": "manual:tnkfhodhelhq02",
+  "company": "Armadin",
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/armadin/a9a8c8e2-3b1b-43fc-811a-e54a2a5a8c2b",
+  "location": "Palo Alto, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798045200,
+  "active": true,
+  "manual": true,
+  "added": 1798045200,
+  "locations": [
+   "Palo Alto"
+  ]
+ },
+ {
+  "id": "manual:tn1qjlde6gaqj9",
+  "company": "MangoDesk",
+  "title": "Founding Engineer",
+  "url": "https://jobs.ashbyhq.com/mangodesk/ad4f871b-d704-4227-b72e-6418210c0ef9",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798045200,
+  "active": true,
+  "manual": true,
+  "added": 1798045200,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tn94nlzlr0a5s5",
+  "company": "Gecko Robotics",
+  "title": "Software Engineer, Infrastructure",
+  "url": "https://jobs.ashbyhq.com/gecko-robotics/4f0d1bca-72e2-4d51-81c1-b6a67a8fcad9",
+  "location": "New York, NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798045200,
+  "active": true,
+  "manual": true,
+  "added": 1798045200,
+  "locations": [
+   "New York"
+  ]
  }
 ]
