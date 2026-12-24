@@ -6924,5 +6924,21 @@
   "locations": [
    "San Jose"
   ]
+ },
+ {
+  "id": "manual:tn27pq2ofm8ao6",
+  "company": "Lilac Solutions",
+  "title": "Applied AI Engineer",
+  "url": "https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56",
+  "location": "Berkeley, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798131600,
+  "active": true,
+  "manual": true,
+  "added": 1798131600,
+  "locations": [
+   "Berkeley"
+  ]
  }
 ]
