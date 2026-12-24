@@ -4,21 +4,21 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1798025931,
- "last_change": 1798025931,
+ "last_run": 1798072185,
+ "last_change": 1798072185,
  "last_result": "ok",
  "feed": {
-  "records": 17791,
-  "active": 3025,
-  "fetched_at": 1798025931,
+  "records": 17726,
+  "active": 3018,
+  "fetched_at": 1798072185,
   "attempts": 1
  },
  "counts": {
   "active": 199,
-  "closed": 174,
+  "closed": 175,
   "untracked": 0,
   "groups": 169,
-  "companies": 36,
+  "companies": 37,
   "new_this_run": 0,
   "silent_known_this_run": 0,
   "closed_this_run": 1,
@@ -28,9 +28,9 @@
   "category": 137,
   "phd": 145,
   "title": 13,
-  "region": 36,
+  "region": 37,
   "sponsorship": 0,
-  "age": 131
+  "age": 130
  },
  "keywords": {
   "adobe": {
@@ -255,9 +255,11 @@
    "denied": 0
   },
   "databricks": {
-   "active": 0,
-   "all_time": 2,
-   "names": [],
+   "active": 1,
+   "all_time": 3,
+   "names": [
+    "Databricks"
+   ],
    "denied": 0
   },
   "datadog": {
@@ -743,7 +745,7 @@
    "denied": 0
   },
   "shield ai": {
-   "active": 7,
+   "active": 6,
    "all_time": 37,
    "names": [
     "Shield AI"
