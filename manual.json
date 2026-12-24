@@ -6679,5 +6679,119 @@
    "San Francisco",
    "Remote"
   ]
+ },
+ {
+  "id": "manual:tnh3iwsyxb569l",
+  "company": "Mistral AI",
+  "title": "Research Engineer, Reinforcement Learning Systems",
+  "url": "https://jobs.ashbyhq.com/mistral.ai/74b8a9d7-f014-4a57-86aa-42be4896bf57",
+  "location": "Palo Alto, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798131600,
+  "active": true,
+  "manual": true,
+  "added": 1798131600,
+  "locations": [
+   "Palo Alto"
+  ]
+ },
+ {
+  "id": "manual:tnnm488loz8p61",
+  "company": "Factory",
+  "title": "Infrastructure Engineer",
+  "url": "https://jobs.ashbyhq.com/factory/14449619-5d7a-48e9-8419-d8097657955e",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798131600,
+  "active": true,
+  "manual": true,
+  "added": 1798131600,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tn4vrk76amefly",
+  "company": "Bot Auto",
+  "title": "Software Engineer, Data Infrastructure (C++)",
+  "url": "https://job-boards.greenhouse.io/botauto/jobs/5491569008",
+  "location": "Houston, TX",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798131600,
+  "active": true,
+  "manual": true,
+  "added": 1798131600,
+  "locations": [
+   "Houston"
+  ]
+ },
+ {
+  "id": "manual:tn2sljuhmbxpwf",
+  "company": "Buildkite",
+  "title": "Forward Deployed Engineer",
+  "url": "https://job-boards.greenhouse.io/buildkite/jobs/5462954008",
+  "location": "Remote (US)",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798131600,
+  "active": true,
+  "manual": true,
+  "added": 1798131600,
+  "locations": [
+   "Remote"
+  ]
+ },
+ {
+  "id": "manual:tnvl5azrn4wcou",
+  "company": "Invisible Technologies",
+  "title": "Research Engineer",
+  "url": "https://job-boards.greenhouse.io/invisibletech/jobs/4981967101",
+  "location": "New York, NY; San Francisco, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798131600,
+  "active": true,
+  "manual": true,
+  "added": 1798131600,
+  "locations": [
+   "New York",
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tns2zk0kbhiruv",
+  "company": "SharkNinja",
+  "title": "Forward Deployed Engineer",
+  "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4723152006",
+  "location": "Needham, MA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798131600,
+  "active": true,
+  "manual": true,
+  "added": 1798131600,
+  "locations": [
+   "Needham"
+  ]
+ },
+ {
+  "id": "manual:tn95q6cudpqzbt",
+  "company": "Path Robotics",
+  "title": "Machine Learning Engineer - Robot Learning (Reinforcement Learning)",
+  "url": "https://job-boards.greenhouse.io/pathrobotics/jobs/8116143002",
+  "location": "Columbus, OH; San Francisco, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798131600,
+  "active": true,
+  "manual": true,
+  "added": 1798131600,
+  "locations": [
+   "Columbus",
+   "San Francisco"
+  ]
  }
 ]
