@@ -6793,5 +6793,136 @@
    "Columbus",
    "San Francisco"
   ]
+ },
+ {
+  "id": "manual:tnw4nragim3i1e",
+  "company": "Fluidstack",
+  "title": "Security Software Engineer, Detection & Response",
+  "url": "https://jobs.ashbyhq.com/fluidstack/eabc6d0d-c105-469d-8a58-7c05811fece5",
+  "location": "",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798131600,
+  "active": true,
+  "manual": true,
+  "added": 1798131600,
+  "locations": []
+ },
+ {
+  "id": "manual:tn48gmbnf4yqxw",
+  "company": "DiDi",
+  "title": "Machine Learning Engineer - Agentic AI",
+  "url": "https://job-boards.greenhouse.io/didi/jobs/8512535",
+  "location": "San Jose, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798131600,
+  "active": true,
+  "manual": true,
+  "added": 1798131600,
+  "locations": [
+   "San Jose"
+  ]
+ },
+ {
+  "id": "manual:tn7onqf5it2elb",
+  "company": "HeyGen",
+  "title": "Software Engineer, GPU Performance",
+  "url": "https://job-boards.greenhouse.io/heygen/jobs/5250979007",
+  "location": "Los Angeles, Palo Alto, San Francisco, Toronto, Singapore",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798131600,
+  "active": true,
+  "manual": true,
+  "added": 1798131600,
+  "locations": [
+   "Los Angeles",
+   "Palo Alto",
+   "San Francisco",
+   "Toronto",
+   "Singapore"
+  ]
+ },
+ {
+  "id": "manual:tnec9rhasslgd4",
+  "company": "Figure AI",
+  "title": "Helix AI Engineer, Video Pretraining",
+  "url": "https://job-boards.greenhouse.io/figureai/jobs/4671703006",
+  "location": "San Jose, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798131600,
+  "active": true,
+  "manual": true,
+  "added": 1798131600,
+  "locations": [
+   "San Jose"
+  ]
+ },
+ {
+  "id": "manual:tn99k66i0vuo35",
+  "company": "Pony.ai",
+  "title": "Software Engineer, Behavior",
+  "url": "https://apply.workable.com/pony-dot-ai/j/38035832EE/",
+  "location": "Fremont, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798131600,
+  "active": true,
+  "manual": true,
+  "added": 1798131600,
+  "locations": [
+   "Fremont"
+  ]
+ },
+ {
+  "id": "manual:tnqvtkv1fcchu4",
+  "company": "Atoms",
+  "title": "Back-End Engineer - Fleet Management",
+  "url": "https://job-boards.greenhouse.io/atoms/jobs/8980605002",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798131600,
+  "active": true,
+  "manual": true,
+  "added": 1798131600,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tnpk3hzod34487",
+  "company": "Notion",
+  "title": "Software Engineer, Infrastructure Security",
+  "url": "https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d",
+  "location": "San Francisco, CA; New York, NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798131600,
+  "active": true,
+  "manual": true,
+  "added": 1798131600,
+  "locations": [
+   "San Francisco",
+   "New York"
+  ]
+ },
+ {
+  "id": "manual:tnevhr1ayf44po",
+  "company": "Etched",
+  "title": "Systems Engineer, Deployment and Automation",
+  "url": "https://jobs.ashbyhq.com/Etched/37798f2c-d2d8-4911-bd5a-41b0f6f7c238",
+  "location": "San Jose, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798131600,
+  "active": true,
+  "manual": true,
+  "added": 1798131600,
+  "locations": [
+   "San Jose"
+  ]
  }
 ]
