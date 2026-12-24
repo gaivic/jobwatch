@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[gaivic.github.io/jobwatch](https://gaivic.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_201 open new-grad roles at 37 companies · list last changed 2026-12-24 · scans every ~2 h_ · **[Open the tracker](https://gaivic.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 45 · Amazon 33 · ByteDance 23 · Apple 14 · NVIDIA 9 · Adobe 7 · Microsoft 7 · Salesforce 6 · …
+_202 open new-grad roles at 37 companies · list last changed 2026-12-24 · scans every ~2 h_ · **[Open the tracker](https://gaivic.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 45 · Amazon 34 · ByteDance 23 · Apple 14 · NVIDIA 9 · Adobe 7 · Microsoft 7 · Salesforce 6 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -244,8 +244,9 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details>
-<summary>Amazon (33)</summary>
+<summary>Amazon (34)</summary>
 
+- [Software Development Engineer - Machine Learning/Automated Reasoning](https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) — Seattle, WA, Arlington County, Arlington, VA, NYC · posted 2026-12-24 · SWE · BS
 - [Software Engineer Early Career - AWS Data Services](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) — Boston, MA, Seattle, WA, Austin, TX · posted 2026-12-22 · SWE · BS
 - [Software Development Engineer](https://amazon.jobs/en/jobs/10508336/software-development-engineer) — Seattle, WA, Cupertino, CA · posted 2026-12-18 · SWE · BS
 - [Software Development Engineer New Grad - Product Knowledge Store](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) — Seattle, WA · posted 2026-12-18 · SWE · BS
