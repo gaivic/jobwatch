@@ -6940,5 +6940,21 @@
   "locations": [
    "Berkeley"
   ]
+ },
+ {
+  "id": "manual:tnhkfzm4q4h7in",
+  "company": "Bot Auto",
+  "title": "Software Engineer, Simulation & Reinforcement Learning",
+  "url": "https://job-boards.greenhouse.io/botauto/jobs/5478642008",
+  "location": "Houston, TX",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798131600,
+  "active": true,
+  "manual": true,
+  "added": 1798131600,
+  "locations": [
+   "Houston"
+  ]
  }
 ]
