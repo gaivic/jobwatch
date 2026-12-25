@@ -4,33 +4,33 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1798153511,
- "last_change": 1798153511,
+ "last_run": 1798180008,
+ "last_change": 1798180008,
  "last_result": "ok",
  "feed": {
-  "records": 17648,
-  "active": 3032,
-  "fetched_at": 1798153511,
+  "records": 17655,
+  "active": 3036,
+  "fetched_at": 1798180008,
   "attempts": 1
  },
  "counts": {
-  "active": 202,
-  "closed": 175,
+  "active": 201,
+  "closed": 176,
   "untracked": 0,
-  "groups": 172,
+  "groups": 171,
   "companies": 37,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 0,
+  "closed_this_run": 1,
   "untracked_this_run": 0
  },
  "rejects": {
   "category": 138,
-  "phd": 143,
+  "phd": 144,
   "title": 13,
   "region": 37,
   "sponsorship": 0,
-  "age": 129
+  "age": 128
  },
  "keywords": {
   "adobe": {
@@ -84,7 +84,7 @@
    "denied": 0
   },
   "apple": {
-   "active": 15,
+   "active": 14,
    "all_time": 24,
    "names": [
     "Apple",
