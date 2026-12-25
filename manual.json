@@ -7073,5 +7073,135 @@
   "locations": [
    "Remote"
   ]
+ },
+ {
+  "id": "manual:tn8mkdaz6xo4fe",
+  "company": "Mercor",
+  "title": "Software Engineer, Agents",
+  "url": "https://jobs.ashbyhq.com/mercor/f6035e89-f820-482c-9500-efb70226b134",
+  "location": "New York, NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798218000,
+  "active": true,
+  "manual": true,
+  "added": 1798218000,
+  "locations": [
+   "New York"
+  ]
+ },
+ {
+  "id": "manual:tnakey3azkkqs8",
+  "company": "Render",
+  "title": "Software Engineer, Platform Security (All Levels)",
+  "url": "https://jobs.ashbyhq.com/render/566c3a20-bfc3-4ba0-a6f4-d378e05a5525",
+  "location": "Remote (US)",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798218000,
+  "active": true,
+  "manual": true,
+  "added": 1798218000,
+  "locations": [
+   "Remote"
+  ]
+ },
+ {
+  "id": "manual:tnbu024mi4zco8",
+  "company": "Generalist",
+  "title": "Software Engineer: ML Optimization",
+  "url": "https://jobs.ashbyhq.com/generalist/3ba35425-3f45-4cdd-820f-c1126177f832",
+  "location": "Boston, MA; Somerville, MA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798218000,
+  "active": true,
+  "manual": true,
+  "added": 1798218000,
+  "locations": [
+   "Boston",
+   "Somerville"
+  ]
+ },
+ {
+  "id": "manual:tnm0mturh4imj7",
+  "company": "1X",
+  "title": "Researcher — Applied AI",
+  "url": "https://jobs.ashbyhq.com/1x/0ac33259-1b12-447c-95a3-d2d0c6b1a996",
+  "location": "San Carlos, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798218000,
+  "active": true,
+  "manual": true,
+  "added": 1798218000,
+  "locations": [
+   "San Carlos"
+  ]
+ },
+ {
+  "id": "manual:tn3zkog0jlvnlg",
+  "company": "Notion",
+  "title": "Software Engineer, Collections Infra",
+  "url": "https://jobs.ashbyhq.com/notion/0fb1f7e2-ffe4-433c-a27d-62fa7f1d880f",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798218000,
+  "active": true,
+  "manual": true,
+  "added": 1798218000,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tndjnpp95ybunx",
+  "company": "Reddit",
+  "title": "Full-Stack Software Engineer, Signals",
+  "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139",
+  "location": "Remote (US)",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798218000,
+  "active": true,
+  "manual": true,
+  "added": 1798218000,
+  "locations": [
+   "Remote"
+  ]
+ },
+ {
+  "id": "manual:tnmq9hicj119ca",
+  "company": "Render",
+  "title": "Software Engineer, Application Security (all levels)",
+  "url": "https://jobs.ashbyhq.com/render/9c7e862a-c9fe-48a8-aaf8-26f8e25c66f5",
+  "location": "San Francisco, CA; Remote (US)",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798218000,
+  "active": true,
+  "manual": true,
+  "added": 1798218000,
+  "locations": [
+   "San Francisco",
+   "Remote"
+  ]
+ },
+ {
+  "id": "manual:tnnyhrcy1odg2p",
+  "company": "Robinhood",
+  "title": "Software Engineer",
+  "url": "https://job-boards.greenhouse.io/robinhood/jobs/8469399",
+  "location": "Menlo Park, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798218000,
+  "active": true,
+  "manual": true,
+  "added": 1798218000,
+  "locations": [
+   "Menlo Park"
+  ]
  }
 ]
