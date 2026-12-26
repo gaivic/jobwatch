@@ -7334,5 +7334,133 @@
   "locations": [
    "San Francisco"
   ]
+ },
+ {
+  "id": "manual:tnb12r4z2j13nj",
+  "company": "AfterQuery",
+  "title": "Software Engineer - Applied AI",
+  "url": "https://jobs.ashbyhq.com/AfterQuery/f9055979-9c2d-4b5d-a0ec-f248205b1d16",
+  "location": "San Francisco, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798304400,
+  "active": true,
+  "manual": true,
+  "added": 1798304400,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tngfpmjko5lka2",
+  "company": "Auctor",
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/auctor/73648a39-a671-469d-aa7d-f7bb8b3b6d46",
+  "location": "New York, NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798304400,
+  "active": true,
+  "manual": true,
+  "added": 1798304400,
+  "locations": [
+   "New York"
+  ]
+ },
+ {
+  "id": "manual:tndy59q4avutgo",
+  "company": "Secureframe",
+  "title": "Software Engineer",
+  "url": "https://jobs.ashbyhq.com/secureframe/d0eab30c-d693-4fa7-8cae-597cc052c2ac",
+  "location": "New York, NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798304400,
+  "active": true,
+  "manual": true,
+  "added": 1798304400,
+  "locations": [
+   "New York"
+  ]
+ },
+ {
+  "id": "manual:tnoqmv1x44l4un",
+  "company": "Paradigm",
+  "title": "Infrastructure Engineer, Applied AI",
+  "url": "https://jobs.ashbyhq.com/paradigm/c18c1fb4-9ad7-4657-8366-bc0f5078d3ca",
+  "location": "San Francisco, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798304400,
+  "active": true,
+  "manual": true,
+  "added": 1798304400,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tn59bcawcdbeg3",
+  "company": "Sieve",
+  "title": "Forward Deployed Engineer, Physical AI",
+  "url": "https://jobs.ashbyhq.com/sieve/d294868e-1b94-425c-934b-b1cf806e05aa",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798304400,
+  "active": true,
+  "manual": true,
+  "added": 1798304400,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tnqhb7e5udxbx5",
+  "company": "Numeric",
+  "title": "Software Engineer, Applied AI",
+  "url": "https://jobs.ashbyhq.com/numeric/f2db141e-1548-48ed-98ba-63ea0f7549e4",
+  "location": "San Francisco, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798304400,
+  "active": true,
+  "manual": true,
+  "added": 1798304400,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tn565esymngvzw",
+  "company": "Clay",
+  "title": "Software Engineer, Developer Experience (AI)",
+  "url": "https://jobs.ashbyhq.com/claylabs/9b008b26-189b-45cf-83d8-fee117d32874",
+  "location": "New York, NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798304400,
+  "active": true,
+  "manual": true,
+  "added": 1798304400,
+  "locations": [
+   "New York"
+  ]
+ },
+ {
+  "id": "manual:tnnvqqklo282w3",
+  "company": "Composio",
+  "title": "Infrastructure Engineer",
+  "url": "https://jobs.ashbyhq.com/composio/bfb59e2d-a92c-46e9-8d67-3a09208a7e5e",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798304400,
+  "active": true,
+  "manual": true,
+  "added": 1798304400,
+  "locations": [
+   "San Francisco"
+  ]
  }
 ]
