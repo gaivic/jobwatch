@@ -4994,5 +4994,16 @@
   "s": "applied",
   "t": 1798304400,
   "note": "Applied 2026-12-26 (~1:41 AM ET) via Ashby (composio / bfb59e2d-a92c-46e9-8d67-3a09208a7e5e), resume v6, ATS + Gmail confirmed."
+ },
+ "manual:tn2dso0t5zoaqe": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1798304400
+   }
+  ],
+  "s": "applied",
+  "t": 1798304400,
+  "note": "Applied 2026-12-26 (~7:45 AM ET) via Ashby (FlowGen Labs / 515a1d76-85d8-472d-9a38-26e0362af44c), resume v6, ATS confirmed (no Gmail receipt noted yet)."
  }
 }
