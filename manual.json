@@ -7510,5 +7510,21 @@
   "locations": [
    "San Francisco"
   ]
+ },
+ {
+  "id": "manual:tnwl13x4e4nnts",
+  "company": "Clera",
+  "title": "Software Engineer, Video Pipeline",
+  "url": "https://jobs.ashbyhq.com/clera/242842ef-92a4-44fd-81e7-c3bafdaeabb3",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798477200,
+  "active": true,
+  "manual": true,
+  "added": 1798477200,
+  "locations": [
+   "San Francisco"
+  ]
  }
 ]
