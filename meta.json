@@ -4,24 +4,24 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1798390794,
- "last_change": 1798213773,
- "last_result": "ok-no-change",
+ "last_run": 1798441027,
+ "last_change": 1798441027,
+ "last_result": "ok",
  "feed": {
-  "records": 17905,
-  "active": 3414,
-  "fetched_at": 1798390794,
+  "records": 17864,
+  "active": 3419,
+  "fetched_at": 1798441027,
   "attempts": 1
  },
  "counts": {
-  "active": 199,
-  "closed": 178,
+  "active": 198,
+  "closed": 179,
   "untracked": 0,
-  "groups": 169,
+  "groups": 168,
   "companies": 37,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 0,
+  "closed_this_run": 1,
   "untracked_this_run": 0
  },
  "rejects": {
@@ -561,7 +561,7 @@
    "denied": 0
   },
   "nvidia": {
-   "active": 9,
+   "active": 8,
    "all_time": 18,
    "names": [
     "NVIDIA"
