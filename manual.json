@@ -7627,5 +7627,101 @@
    "US",
    "Canada"
   ]
+ },
+ {
+  "id": "manual:tn9fa4jg7u0ynb",
+  "company": "Lindy",
+  "title": "Full Stack Software Engineer (Early Career)",
+  "url": "https://careers.lindy.ai/jobs/613760-full-stack-software-engineer-early-career",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798563600,
+  "active": true,
+  "manual": true,
+  "added": 1798563600,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tn81onujmzk7ud",
+  "company": "Novig",
+  "title": "Software Engineer",
+  "url": "https://jobs.ashbyhq.com/novig/ff741902-a4e7-4d91-8d1d-e6d7af599043",
+  "location": "New York, NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798563600,
+  "active": true,
+  "manual": true,
+  "added": 1798563600,
+  "locations": [
+   "New York"
+  ]
+ },
+ {
+  "id": "manual:tnyo3u2jj46adk",
+  "company": "Genesis AI",
+  "title": "Software Engineer, Core Infrastructure & Operations Platform",
+  "url": "https://jobs.ashbyhq.com/genesis/d0bb483d-e0ed-4fee-8b54-b1694e4391c4",
+  "location": "San Carlos, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798563600,
+  "active": true,
+  "manual": true,
+  "added": 1798563600,
+  "locations": [
+   "San Carlos"
+  ]
+ },
+ {
+  "id": "manual:tnxr1ggbrudfb9",
+  "company": "Baseten",
+  "title": "Software Engineer - Dedicated Inference",
+  "url": "https://jobs.ashbyhq.com/baseten/fc6e5f2e-eb2d-4a6c-8a51-8422e8662bde",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798563600,
+  "active": true,
+  "manual": true,
+  "added": 1798563600,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tn03p9epigsvzj",
+  "company": "HUD",
+  "title": "Forward Deployed Research Engineer",
+  "url": "https://jobs.ashbyhq.com/hud/4d61c93c-d17e-4ea1-9e17-85ca66a8db79",
+  "location": "San Francisco, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798563600,
+  "active": true,
+  "manual": true,
+  "added": 1798563600,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tno2qif7w69th5",
+  "company": "OpenBots",
+  "title": "Junior AI Engineer",
+  "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454",
+  "location": "Sunrise, FL",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798563600,
+  "active": true,
+  "manual": true,
+  "added": 1798563600,
+  "locations": [
+   "Sunrise"
+  ]
  }
 ]
