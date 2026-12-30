@@ -5203,5 +5203,16 @@
   "s": "applied",
   "t": 1798650000,
   "note": "Applied Dec 30, 2026 ~10:52 AM ET via Rippling (confirmation reported by offer-come-applier); New York posting only"
+ },
+ "manual:tnyv7drjh9qya1": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1798650000
+   }
+  ],
+  "s": "applied",
+  "t": 1798650000,
+  "note": "Applied Dec 30, 2026 ~1:41 PM ET via Lever (confirmation reported by offer-come-applier)"
  }
 }

@@ -7771,5 +7771,21 @@
   "locations": [
    "New York"
   ]
+ },
+ {
+  "id": "manual:tnyv7drjh9qya1",
+  "company": "RainFocus",
+  "title": "CloudOps Engineer (Remote)",
+  "url": "https://jobs.lever.co/rainfocus/18437c65-1f98-4017-bb26-6daaff59f03d",
+  "location": "Remote (US)",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798650000,
+  "active": true,
+  "manual": true,
+  "added": 1798650000,
+  "locations": [
+   "Remote"
+  ]
  }
 ]
