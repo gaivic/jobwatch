@@ -4,13 +4,13 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1798513382,
+ "last_run": 1798598848,
  "last_change": 1798513382,
- "last_result": "ok",
+ "last_result": "ok-no-change",
  "feed": {
-  "records": 17969,
-  "active": 3504,
-  "fetched_at": 1798513382,
+  "records": 17998,
+  "active": 3490,
+  "fetched_at": 1798598848,
   "attempts": 1
  },
  "counts": {
@@ -21,16 +21,16 @@
   "companies": 37,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 2,
+  "closed_this_run": 0,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 137,
+  "category": 136,
   "phd": 145,
   "title": 12,
-  "region": 37,
+  "region": 38,
   "sponsorship": 0,
-  "age": 125
+  "age": 126
  },
  "keywords": {
   "adobe": {
