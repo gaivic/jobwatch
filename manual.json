@@ -7526,5 +7526,69 @@
   "locations": [
    "San Francisco"
   ]
+ },
+ {
+  "id": "manual:tnvhoyi574wy2o",
+  "company": "Goaly",
+  "title": "AI Infra Engineer, Early Career",
+  "url": "https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265",
+  "location": "Palo Alto, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798563600,
+  "active": true,
+  "manual": true,
+  "added": 1798563600,
+  "locations": [
+   "Palo Alto"
+  ]
+ },
+ {
+  "id": "manual:tny27l9a8agzpc",
+  "company": "Coco Robotics",
+  "title": "System Software Engineer",
+  "url": "https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64",
+  "location": "Palo Alto, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798563600,
+  "active": true,
+  "manual": true,
+  "added": 1798563600,
+  "locations": [
+   "Palo Alto"
+  ]
+ },
+ {
+  "id": "manual:tn2x2lw0gx5hwy",
+  "company": "Netic",
+  "title": "Forward Deployed Engineer (New Grad)",
+  "url": "https://jobs.ashbyhq.com/netic/6cf904cf-6859-447d-a6c8-69cdc22ed717",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798563600,
+  "active": true,
+  "manual": true,
+  "added": 1798563600,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tnafr7i0q1is8c",
+  "company": "Netic",
+  "title": "Software Engineer, Product (New Grad)",
+  "url": "https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798563600,
+  "active": true,
+  "manual": true,
+  "added": 1798563600,
+  "locations": [
+   "San Francisco"
+  ]
  }
 ]
