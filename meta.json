@@ -4,20 +4,20 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1798598848,
- "last_change": 1798513382,
- "last_result": "ok-no-change",
+ "last_run": 1798631968,
+ "last_change": 1798631968,
+ "last_result": "ok",
  "feed": {
-  "records": 17998,
-  "active": 3490,
-  "fetched_at": 1798598848,
+  "records": 17994,
+  "active": 3480,
+  "fetched_at": 1798631968,
   "attempts": 1
  },
  "counts": {
-  "active": 199,
-  "closed": 181,
+  "active": 200,
+  "closed": 180,
   "untracked": 0,
-  "groups": 167,
+  "groups": 168,
   "companies": 37,
   "new_this_run": 0,
   "silent_known_this_run": 0,
@@ -25,7 +25,7 @@
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 136,
+  "category": 135,
   "phd": 145,
   "title": 12,
   "region": 38,
@@ -821,7 +821,7 @@
    "denied": 0
   },
   "tiktok": {
-   "active": 43,
+   "active": 44,
    "all_time": 51,
    "names": [
     "TikTok"
