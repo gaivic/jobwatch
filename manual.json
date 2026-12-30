@@ -7590,5 +7590,42 @@
   "locations": [
    "San Francisco"
   ]
+ },
+ {
+  "id": "manual:tn4fsuie4kdoqz",
+  "company": "Gauntlet",
+  "title": "Software Engineer (Early Career)",
+  "url": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565",
+  "location": "New York, NY; San Francisco, CA; Los Angeles, CA; Remote",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798563600,
+  "active": true,
+  "manual": true,
+  "added": 1798563600,
+  "locations": [
+   "New York",
+   "San Francisco",
+   "Los Angeles",
+   "Remote"
+  ]
+ },
+ {
+  "id": "manual:tnea7iylniecrx",
+  "company": "neurohire.ai",
+  "title": "AI & ML Engineer",
+  "url": "https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F",
+  "location": "Remote (US & Canada)",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798563600,
+  "active": true,
+  "manual": true,
+  "added": 1798563600,
+  "locations": [
+   "Remote",
+   "US",
+   "Canada"
+  ]
  }
 ]
