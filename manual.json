@@ -7804,5 +7804,21 @@
    "San Francisco",
    "Seattle"
   ]
+ },
+ {
+  "id": "manual:tnyn5vuxywji6h",
+  "company": "Sieve",
+  "title": "Member of Technical Staff, Internal Platform",
+  "url": "https://jobs.ashbyhq.com/sieve/e7073694-b2de-4dd1-bcc7-e78ba942d638",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798650000,
+  "active": true,
+  "manual": true,
+  "added": 1798650000,
+  "locations": [
+   "San Francisco"
+  ]
  }
 ]
