@@ -4,13 +4,13 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1798631968,
+ "last_run": 1798709772,
  "last_change": 1798631968,
- "last_result": "ok",
+ "last_result": "ok-no-change",
  "feed": {
-  "records": 17994,
-  "active": 3480,
-  "fetched_at": 1798631968,
+  "records": 17968,
+  "active": 3457,
+  "fetched_at": 1798709772,
   "attempts": 1
  },
  "counts": {
@@ -25,7 +25,7 @@
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 135,
+  "category": 136,
   "phd": 145,
   "title": 12,
   "region": 38,
