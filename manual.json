@@ -7787,5 +7787,22 @@
   "locations": [
    "Remote"
   ]
+ },
+ {
+  "id": "manual:tngghm6kmablqv",
+  "company": "Liquid AI",
+  "title": "Member of Technical Staff - Distributed ML Systems & Algorithms",
+  "url": "https://jobs.ashbyhq.com/liquid-ai/2a3d0db8-e6d3-4f1d-98a3-eb7a8cd4920e",
+  "location": "San Francisco, CA; Seattle, WA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798650000,
+  "active": true,
+  "manual": true,
+  "added": 1798650000,
+  "locations": [
+   "San Francisco",
+   "Seattle"
+  ]
  }
 ]
