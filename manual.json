@@ -7884,5 +7884,37 @@
   "locations": [
    "Remote"
   ]
+ },
+ {
+  "id": "manual:tnt7fdcbuvo2d7",
+  "company": "Ludo Robotics",
+  "title": "ML/AI Engineer",
+  "url": "https://job-boards.greenhouse.io/ludorobotics/jobs/8451758002",
+  "location": "Palo Alto, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798736400,
+  "active": true,
+  "manual": true,
+  "added": 1798736400,
+  "locations": [
+   "Palo Alto"
+  ]
+ },
+ {
+  "id": "manual:tnqpf8soqbw9fv",
+  "company": "MongoDB",
+  "title": "Software Engineer 2, Atlas Growth Partner Integrations",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8383896",
+  "location": "New York, NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798736400,
+  "active": true,
+  "manual": true,
+  "added": 1798736400,
+  "locations": [
+   "New York"
+  ]
  }
 ]

@@ -5280,5 +5280,27 @@
   "s": "applied",
   "t": 1798736400,
   "note": "Applied Dec 31, 2026 ~1:30 AM ET via Ashby (confirmation reported by offer-come-applier)"
+ },
+ "manual:tnt7fdcbuvo2d7": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1798736400
+   }
+  ],
+  "s": "applied",
+  "t": 1798736400,
+  "note": "Applied Dec 31, 2026 ~1:34 AM ET via Greenhouse (confirmation reported by offer-come-applier)"
+ },
+ "manual:tnqpf8soqbw9fv": {
+  "h": [
+   {
+    "s": "applied",
+    "t": 1798736400
+   }
+  ],
+  "s": "applied",
+  "t": 1798736400,
+  "note": "Applied Dec 31, 2026 ~1:34 AM ET via Greenhouse (confirmation reported by offer-come-applier)"
  }
 }
