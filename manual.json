@@ -7820,5 +7820,69 @@
   "locations": [
    "San Francisco"
   ]
+ },
+ {
+  "id": "manual:tnekdywc839yjn",
+  "company": "HappyRobot",
+  "title": "Machine Learning Systems Engineer - Training & Inference",
+  "url": "https://jobs.ashbyhq.com/happyrobot.ai/5c4a3dce-db0d-42ff-b86b-adca9abaac99",
+  "location": "San Francisco, CA",
+  "category": "ML",
+  "posted": "added by you",
+  "date_posted": 1798736400,
+  "active": true,
+  "manual": true,
+  "added": 1798736400,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tnriqz4u02cwbv",
+  "company": "Harper",
+  "title": "Platform Engineer",
+  "url": "https://jobs.ashbyhq.com/harperinsure/c37d14bd-d7ae-4002-b814-ff31ce125f0b",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798736400,
+  "active": true,
+  "manual": true,
+  "added": 1798736400,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tnqtfz6xuim5aq",
+  "company": "Thinking Machines Lab",
+  "title": "Software Engineer, Systems Generalist",
+  "url": "https://jobs.ashbyhq.com/ThinkingMachines/61e7846c-afc3-41a1-93f5-37642f6a72a6",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798736400,
+  "active": true,
+  "manual": true,
+  "added": 1798736400,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tnnrod6wv10uv2",
+  "company": "Braintrust",
+  "title": "Software Engineer, Client Infrastructure",
+  "url": "https://jobs.ashbyhq.com/Braintrust/6f10c118-8268-49ec-8ba6-80dc5adaa4f8",
+  "location": "Remote",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798736400,
+  "active": true,
+  "manual": true,
+  "added": 1798736400,
+  "locations": [
+   "Remote"
+  ]
  }
 ]
