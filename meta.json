@@ -4,28 +4,28 @@
  "repo": "gaivic/jobwatch",
  "branch": "main",
  "pages_url": "https://gaivic.github.io/jobwatch/",
- "last_run": 1798739854,
- "last_change": 1798739854,
+ "last_run": 1798787705,
+ "last_change": 1798787705,
  "last_result": "ok",
  "feed": {
-  "records": 17966,
-  "active": 3451,
-  "fetched_at": 1798739854,
+  "records": 17907,
+  "active": 3441,
+  "fetched_at": 1798787705,
   "attempts": 1
  },
  "counts": {
-  "active": 198,
-  "closed": 182,
+  "active": 197,
+  "closed": 183,
   "untracked": 0,
-  "groups": 167,
+  "groups": 166,
   "companies": 37,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 2,
+  "closed_this_run": 1,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 137,
+  "category": 139,
   "phd": 145,
   "title": 12,
   "region": 37,
@@ -54,7 +54,7 @@
    "denied": 0
   },
   "amazon": {
-   "active": 34,
+   "active": 33,
    "all_time": 44,
    "names": [
     "Amazon"
