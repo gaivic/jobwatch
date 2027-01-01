@@ -7996,5 +7996,53 @@
   "locations": [
    "San Francisco"
   ]
+ },
+ {
+  "id": "manual:tnbrzetmnkhh1m",
+  "company": "Genesis AI",
+  "title": "Deployment Platform Engineer",
+  "url": "https://jobs.ashbyhq.com/genesis/b0852329-0862-4a02-85d1-e1806282b246",
+  "location": "San Carlos, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798822800,
+  "active": true,
+  "manual": true,
+  "added": 1798822800,
+  "locations": [
+   "San Carlos"
+  ]
+ },
+ {
+  "id": "manual:tn96gtyo1r6ktb",
+  "company": "Notion",
+  "title": "Software Engineer, Product Infrastructure",
+  "url": "https://jobs.ashbyhq.com/notion/ca74504a-9b91-4ce3-b0df-97919b46e749",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798822800,
+  "active": true,
+  "manual": true,
+  "added": 1798822800,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tnwdl34dkkccoq",
+  "company": "Garage",
+  "title": "Software Engineer",
+  "url": "https://jobs.ashbyhq.com/garage/f4018670-2c66-4da9-acac-2aa0af432abb",
+  "location": "New York, NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798822800,
+  "active": true,
+  "manual": true,
+  "added": 1798822800,
+  "locations": [
+   "New York"
+  ]
  }
 ]
