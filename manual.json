@@ -7932,5 +7932,69 @@
   "locations": [
    "Remote"
   ]
+ },
+ {
+  "id": "manual:tnexbfx9lbqjlf",
+  "company": "Physical Intelligence",
+  "title": "ML Infra Engineer, Modeling",
+  "url": "https://jobs.ashbyhq.com/physicalintelligence/96bf6ea8-fb8d-4a76-bec7-878a8c224cea",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798822800,
+  "active": true,
+  "manual": true,
+  "added": 1798822800,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tnhn3op5myupnx",
+  "company": "LatchBio",
+  "title": "Software Engineer, Infrastructure",
+  "url": "https://jobs.ashbyhq.com/latchbio/9e1ee863-c1d7-45af-99be-e92a123c2211",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798822800,
+  "active": true,
+  "manual": true,
+  "added": 1798822800,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tn5rgb22tfeh6p",
+  "company": "Temporal",
+  "title": "Software Engineer II, Open Source Server",
+  "url": "https://jobs.ashbyhq.com/temporal/81cc8698-59f8-418a-85fd-1fc154b33ee4",
+  "location": "Remote (US)",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798822800,
+  "active": true,
+  "manual": true,
+  "added": 1798822800,
+  "locations": [
+   "Remote"
+  ]
+ },
+ {
+  "id": "manual:tnj10zfl4da6ff",
+  "company": "Baseten",
+  "title": "Software Engineer - Core Platform (Agent Infra)",
+  "url": "https://jobs.ashbyhq.com/baseten/a3f47901-a5e9-40f8-ae6b-8695f3e3528c",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798822800,
+  "active": true,
+  "manual": true,
+  "added": 1798822800,
+  "locations": [
+   "San Francisco"
+  ]
  }
 ]
