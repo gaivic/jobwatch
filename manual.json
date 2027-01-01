@@ -8108,5 +8108,53 @@
   "locations": [
    "Remote"
   ]
+ },
+ {
+  "id": "manual:tnz4xj0mx5v26w",
+  "company": "Brain Co.",
+  "title": "Machine Learning Engineer, Platform",
+  "url": "https://jobs.ashbyhq.com/brainco/61b10a68-9cf6-47d9-b19b-ca9b817fc264",
+  "location": "New York, NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798822800,
+  "active": true,
+  "manual": true,
+  "added": 1798822800,
+  "locations": [
+   "New York"
+  ]
+ },
+ {
+  "id": "manual:tnukvsv9va5r4n",
+  "company": "Together AI",
+  "title": "Research Engineer, Large-Scale Training",
+  "url": "https://job-boards.greenhouse.io/togetherai/jobs/5199554007",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798822800,
+  "active": true,
+  "manual": true,
+  "added": 1798822800,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tnagqo2kfjk6oe",
+  "company": "ElastixAI",
+  "title": "AI Compiler and Performance Engineer",
+  "url": "https://jobs.ashbyhq.com/elastix/8b02999e-38dd-4d7e-a7c2-869d61199188",
+  "location": "Seattle, WA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798822800,
+  "active": true,
+  "manual": true,
+  "added": 1798822800,
+  "locations": [
+   "Seattle"
+  ]
  }
 ]
