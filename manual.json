@@ -8044,5 +8044,69 @@
   "locations": [
    "New York"
   ]
+ },
+ {
+  "id": "manual:tni47quwba5ty9",
+  "company": "Baseten",
+  "title": "Software Engineer - Inference Performance",
+  "url": "https://jobs.ashbyhq.com/baseten/7cb19a05-8e5b-44cf-b3e7-19949e2eff04",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798822800,
+  "active": true,
+  "manual": true,
+  "added": 1798822800,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tnnbljna20wgwu",
+  "company": "Prime Intellect",
+  "title": "Research Engineer - RL Infrastructure",
+  "url": "https://jobs.ashbyhq.com/primeintellect/07f6f7bc-5f5b-4565-8897-9876763198dd",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798822800,
+  "active": true,
+  "manual": true,
+  "added": 1798822800,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tn05tovje7srz0",
+  "company": "Railway",
+  "title": "Infrastructure Engineer",
+  "url": "https://jobs.ashbyhq.com/railway/b8072f95-043f-404d-a313-f0bdf8dd3c81",
+  "location": "Global",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798822800,
+  "active": true,
+  "manual": true,
+  "added": 1798822800,
+  "locations": [
+   "Global"
+  ]
+ },
+ {
+  "id": "manual:tn4mbmyvoj97es",
+  "company": "Nascent",
+  "title": "Applied ML Engineer - Model R&D",
+  "url": "https://jobs.ashbyhq.com/nascent/c9482147-5f04-45c1-85b1-40a2a8e6f0e4",
+  "location": "Remote (US)",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798822800,
+  "active": true,
+  "manual": true,
+  "added": 1798822800,
+  "locations": [
+   "Remote"
+  ]
  }
 ]
