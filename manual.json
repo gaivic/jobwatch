@@ -8252,5 +8252,85 @@
   "locations": [
    "San Francisco"
   ]
+ },
+ {
+  "id": "manual:tnv5mcoklaywno",
+  "company": "Fluency",
+  "title": "Software Engineer, AI Platform",
+  "url": "https://jobs.ashbyhq.com/fluency/c6aceb26-9658-48c2-ac07-6cdf8bbb38df",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798909200,
+  "active": true,
+  "manual": true,
+  "added": 1798909200,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tnrn21smymwx7x",
+  "company": "Polymath",
+  "title": "Software Engineer",
+  "url": "https://jobs.ashbyhq.com/polymath/44812b4a-b41c-4288-8232-e0131da6eefe",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798909200,
+  "active": true,
+  "manual": true,
+  "added": 1798909200,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tngygdrmgpjlk3",
+  "company": "Abundant",
+  "title": "Member of Technical Staff, Platform Engineering",
+  "url": "https://jobs.ashbyhq.com/abundant/5304659b-c31f-409a-84a1-0c6fca69f18a",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798909200,
+  "active": true,
+  "manual": true,
+  "added": 1798909200,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tn7ino57fsv0v9",
+  "company": "Armadin",
+  "title": "Member of Technical Staff - Distributed Systems",
+  "url": "https://jobs.ashbyhq.com/armadin/ad08ec3f-c29d-4b02-873e-73e06d16aa52",
+  "location": "Palo Alto, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798909200,
+  "active": true,
+  "manual": true,
+  "added": 1798909200,
+  "locations": [
+   "Palo Alto"
+  ]
+ },
+ {
+  "id": "manual:tnz8o3m9qj1nsw",
+  "company": "Dome Systems",
+  "title": "Product Engineer (Core Platform)",
+  "url": "https://jobs.ashbyhq.com/dome-systems-inc/798fe999-e7db-4e78-bd74-0e51097ce72a",
+  "location": "Redwood City, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798909200,
+  "active": true,
+  "manual": true,
+  "added": 1798909200,
+  "locations": [
+   "Redwood City"
+  ]
  }
 ]
