@@ -8332,5 +8332,87 @@
   "locations": [
    "Redwood City"
   ]
+ },
+ {
+  "id": "manual:tnn6q1154n92zy",
+  "company": "Sola",
+  "title": "Software Engineer, Backend",
+  "url": "https://jobs.ashbyhq.com/sola/8ae775b2-e137-4d93-8d54-4ce876c7afe0",
+  "location": "New York, NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798909200,
+  "active": true,
+  "manual": true,
+  "added": 1798909200,
+  "locations": [
+   "New York"
+  ]
+ },
+ {
+  "id": "manual:tne81t3kxxoozi",
+  "company": "Leland",
+  "title": "Software Engineer",
+  "url": "https://jobs.ashbyhq.com/leland/b447fec5-42cd-48b2-aed3-8d62c777019c",
+  "location": "Lehi, UT",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798909200,
+  "active": true,
+  "manual": true,
+  "added": 1798909200,
+  "locations": [
+   "Lehi"
+  ]
+ },
+ {
+  "id": "manual:tnum6a6sx5lyf5",
+  "company": "Mithril",
+  "title": "Software Engineer - Member of Technical Staff (Platform)",
+  "url": "https://job-boards.greenhouse.io/mithril/jobs/5117511007",
+  "location": "Palo Alto, CA; San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798909200,
+  "active": true,
+  "manual": true,
+  "added": 1798909200,
+  "locations": [
+   "Palo Alto",
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tnko2ic70flhxo",
+  "company": "SESCO Enterprises",
+  "title": "Software Engineer",
+  "url": "https://job-boards.greenhouse.io/sesco/jobs/4420781009",
+  "location": "Pittsburgh, PA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798909200,
+  "active": true,
+  "manual": true,
+  "added": 1798909200,
+  "locations": [
+   "Pittsburgh"
+  ]
+ },
+ {
+  "id": "manual:tnx77hxeaoi45t",
+  "company": "Mithril",
+  "title": "Software Engineer - Member of Technical Staff (Consumption Team)",
+  "url": "https://job-boards.greenhouse.io/mithril/jobs/5124438007",
+  "location": "Palo Alto, CA; San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798909200,
+  "active": true,
+  "manual": true,
+  "added": 1798909200,
+  "locations": [
+   "Palo Alto",
+   "San Francisco"
+  ]
  }
 ]
