@@ -8172,5 +8172,85 @@
   "locations": [
    "Remote"
   ]
+ },
+ {
+  "id": "manual:tntplszlq3ecyc",
+  "company": "Frec",
+  "title": "Backend Engineer",
+  "url": "https://jobs.ashbyhq.com/frec/3251b1c3-d6dd-4654-af14-38eb1570137c",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798909200,
+  "active": true,
+  "manual": true,
+  "added": 1798909200,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tn5e52gaj5jgml",
+  "company": "Modal",
+  "title": "Member of Technical Staff - Inference Runtime",
+  "url": "https://jobs.ashbyhq.com/modal/6195f552-ca6f-4540-b7f6-e7e6054e47ad",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798909200,
+  "active": true,
+  "manual": true,
+  "added": 1798909200,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tn6hvxv9ohibqv",
+  "company": "Modal",
+  "title": "Member of Technical Staff - Research, Inference",
+  "url": "https://jobs.ashbyhq.com/modal/73c97bbc-8e27-4c5d-b38b-90b3afdb0d93",
+  "location": "New York, NY",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798909200,
+  "active": true,
+  "manual": true,
+  "added": 1798909200,
+  "locations": [
+   "New York"
+  ]
+ },
+ {
+  "id": "manual:tnsolehjvxvmt6",
+  "company": "Simile",
+  "title": "ML Systems - Member of Technical Staff",
+  "url": "https://jobs.ashbyhq.com/simile/9acc73e4-7f77-49dc-b0f6-1a9d26b33b04",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798909200,
+  "active": true,
+  "manual": true,
+  "added": 1798909200,
+  "locations": [
+   "San Francisco"
+  ]
+ },
+ {
+  "id": "manual:tnxc6rh9yhvhn0",
+  "company": "Lucid Computing",
+  "title": "Member of Technical Staff, ML Performance Engineer",
+  "url": "https://jobs.ashbyhq.com/lucidcomputing/2ca2fd07-cb94-49aa-bb4e-186f724c8ce4",
+  "location": "San Francisco, CA",
+  "category": "SWE",
+  "posted": "added by you",
+  "date_posted": 1798909200,
+  "active": true,
+  "manual": true,
+  "added": 1798909200,
+  "locations": [
+   "San Francisco"
+  ]
  }
 ]
